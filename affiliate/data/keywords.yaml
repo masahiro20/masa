@@ -2,22 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: リスキリング 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: 失業手当 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練休暇給付金 教育訓練給付金 併用
   intent: informational
   category: school
@@ -969,6 +953,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 失業手当 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shitsugyou-teate-kyufukin-heiyou
 - keyword: 教育訓練給付金 追加給付 期限
   intent: informational
   category: school
@@ -1944,6 +1937,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事wordpress-blog-start-server-domain-stepsと検索意図が重複
+- keyword: リスキリング 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事programming-school-kyufukin-heiyo-agentと検索意図が重複
 - keyword: claude code 何ができる
   intent: informational
   category: learning
