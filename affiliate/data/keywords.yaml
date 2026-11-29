@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練休暇給付金 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 確定申告
   intent: informational
   category: school
@@ -937,6 +929,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練休暇給付金 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyouiku-kunren-kyuka-kyufukin-heiyou
 - keyword: 失業手当 教育訓練給付金 併用
   intent: informational
   category: school
