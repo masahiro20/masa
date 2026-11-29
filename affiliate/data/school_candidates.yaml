@@ -56,16 +56,16 @@ candidates:
   checked: '2026-11-28'
 - name: WEBMARKS
   url: https://webmarks.co.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載
+  status: added
+  checked: '2026-11-29'
 - name: ウィルフォワード（AI REBOOT）
   url: https://ai-reboot.io/academy
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載
+  status: added
+  checked: '2026-11-29'
 - name: if（tech-mentor）
   url: https://tech-mentor.dev/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（Webエンジニア育成・生成AI活用の講座）
+  status: added
+  checked: '2026-11-29'
 - name: D4cアカデミー（AI CONNECT）
   url: https://ai-c.net/
   status: todo
