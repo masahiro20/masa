@@ -34,14 +34,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: ブログ 確定申告 いくらから
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: ブログ 確定申告 経費
   intent: informational
   category: fukugyo
@@ -1369,6 +1361,15 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
+- keyword: ブログ 確定申告 いくらから
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: blog-kakutei-shinkoku-ikurakara
 - keyword: 未経験 職種 向いている仕事 わからない 診断
   intent: informational
   category: career
