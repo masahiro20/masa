@@ -34,14 +34,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: canva 資格
-  intent: commercial
-  category: fukugyo
-  program: learning-canva
-  score: 9000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: ブログ 確定申告 いくらから
   intent: informational
   category: fukugyo
@@ -1204,6 +1196,15 @@ keywords:
   score: 9600.0
   status: published
   slug: programming-school-kyufukin-heiyo-agent
+- keyword: canva 資格
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 9000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: canva-shikaku
 - keyword: 30代 転職 迷う 相談 どこ
   intent: commercial
   category: career
