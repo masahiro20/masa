@@ -222,3 +222,4 @@
 {"ts": "2026-11-28T09:49:29+00:00", "source": "routine", "published": ["kyufukin-tsuika-kyufu-kigen"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-11-28T21:49:13+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["リスキリング 教育訓練給付金 併用"], "errors": ["既存記事programming-school-kyufukin-heiyo-agentと検索意図が重複"]}
 {"ts": "2026-11-28T21:51:55+00:00", "source": "routine", "published": ["shitsugyou-teate-kyufukin-heiyou"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-11-29T03:50:33+00:00", "source": "routine", "published": ["canva-shikaku"], "refreshed": [], "rejected": [], "errors": []}
