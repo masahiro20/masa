@@ -17,9 +17,10 @@ programs:
 - learning-books
 - career-it-agent
 published: '2026-11-08'
-updated: '2026-11-08'
+updated: '2026-11-29'
 origin: ai
 editor_score: null
+voice: 2
 sources:
 - title: クイックスタート｜React
   url: https://ja.react.dev/learn
@@ -51,7 +52,7 @@ ReactのコンポーネントはJavaScriptの関数として書かれます。�
 - HTMLとCSSの基本的な書き方が分かる
 :::
 
-公式ドキュメントでも、JavaScriptの構文で分からない部分があればMDNやjavascript.infoのリファレンスを参照するよう案内されています。**全部を完璧にしてから進む必要はありませんが、関数と配列の扱いだけは先に慣れておく**と、Reactの理解がぐっと楽になります。
+公式ドキュメントでも、JavaScriptの構文で分からない部分があればMDNやjavascript.infoのリファレンスを参照するよう案内されています。**全部を完璧にしてから進む必要はありませんが、関数と配列の扱いだけは先に慣れておく**と、Reactの理解がぐっと楽になります。チェック項目がすべて埋まらなくても、焦らなくて大丈夫です。
 
 HTML・CSS・JavaScriptを学ぶ順番は {{link:html-css-javascript-dokugaku|HTML・CSS・JavaScriptを独学する順番は？}}、JavaScriptでつまずきやすいところは {{link:javascript-dokugaku-muzukashii|JavaScriptの独学が難しいと感じる理由は？}} で整理しています。
 
