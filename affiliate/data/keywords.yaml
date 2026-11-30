@@ -2,6 +2,86 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: runteq 評判
+  intent: transactional
+  category: school
+  program: school-runteq-claude
+  score: 105000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: runteq 給付金
+  intent: transactional
+  category: school
+  program: school-runteq-claude
+  score: 105000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: tech mentor 評判
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: webmarks 評判
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: coachtech 給付金
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: テックキャンプ 給付金
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: famm スクール 評判
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: エンジニア 実務経験2年 転職
+  intent: commercial
+  category: career
+  program: career-techgo
+  score: 84000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: myvision aiキャリア診断
+  intent: transactional
+  category: career
+  program: career-myvision
+  score: 60000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: canva デジタルハリウッド
+  intent: transactional
+  category: learning
+  program: learning-canva
+  score: 22500.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: 教育訓練給付金 確定申告
   intent: informational
   category: school

@@ -1,7 +1,7 @@
 ---
-title: AIコーディング初心者の学習ロードマップ｜ゼロから始める6ステップ
+title: AIコーディングのやり方｜初心者がゼロから学ぶ6ステップ
 slug: ai-coding-shoshinsha-roadmap
-description: AIコーディングをゼロから学びたい初心者の方へ。AIコーディングを初心者がゼロから学ぶためのロードマップを6ステップで整理。プログラミングの基礎をどこまで学ぶか、ターミナルやGitの準備、AIコーディングツールの始め方、無料で使える公的な学習サイト、つまずきやすい点と講座・研修の選び方を解説します。
+description: AIコーディングをゼロから学びたい初心者の方へ。やり方を6ステップで整理します。プログラミングの基礎をどこまで学ぶか、ターミナルやGitの準備、AIコーディングツールの始め方、無料で使える公的な学習サイト、つまずきやすい点と講座・研修の選び方を解説します。
 audience: AIコーディングをゼロから学びたい初心者の方へ
 category: learning
 tags:
@@ -16,7 +16,7 @@ programs:
 - learning-ai-coding
 - learning-online-course
 published: '2026-10-16'
-updated: '2026-11-06'
+updated: '2026-11-30'
 origin: ai
 editor_score: null
 voice: 2
