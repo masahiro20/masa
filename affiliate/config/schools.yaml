@@ -244,7 +244,11 @@ schools:
         source: https://techis.jp/benefit/
         checked: '2026-11-26'
         note: 経済産業省の「第四次産業革命スキル習得講座」に認定された講座。初めて使う人は雇用保険の加入期間が通算2年以上（在職中か、離職から1年以内）。
-
+      - system: reskilling
+        course: 一部の学習コース（コース名は公式ページに記載なし）
+        source: https://techis.jp/re-skill/
+        checked: '2026-11-30'
+        note: 入会時に企業等に雇用されていて、転職を希望し、個人名義で入会する人が対象。受講修了で50%、転職後1年間の継続就業でさらに20%（最大70%・最大56万円）。入学式、キャリアカウンセリング2回、特定プログラム15時間の受講、本人確認書類の提出が必要。初回キャリアカウンセリング時に雇用されていることが必須。
   - id: skillupai
     short: スキルアップAI
     name: スキルアップAI（E資格対応のAI講座）
@@ -334,3 +338,16 @@ schools:
         source: https://tech-mentor.dev/reskill
         checked: '2026-11-29'
         note: 雇用契約のある在職者が対象（パート・アルバイト可、役員・フリーランスは対象外）。受講修了で50%、同スクール紹介企業へ転職して1年以上在籍で追加20%（最大70%）。公式ページでは、最終締切が12月26日と案内されている。
+  - id: ai-connect
+    short: AI CONNECT
+    name: AI CONNECT（D4cアカデミー）
+    official: https://ai-c.net/
+    fields: [ai, data]
+    format: []
+    summary: セールス・バックオフィス・企画・エンジニア/制作職向けに、AIスキル（データ分析・プログラミング・生成AI活用）を学べる全14コースの講座。
+    subsidies:
+      - system: reskilling
+        course: AI CONNECT 学習コース（AIスキル基礎・実践・分析業務効率化実践の全14コース。通常料金の例は30万〜80万円・税抜）
+        source: https://ai-c.net/curriculum/
+        checked: '2026-11-30'
+        note: 企業等と雇用契約を締結している人が対象。講座の受講修了時に税抜き受講費用の50%（上限40万円）、転職後1年間の継続就業の確認後に20%（上限16万円）。定価で受講することも可能。公式ページには、これとは別にスクール独自の補助（30%）が記載されている。

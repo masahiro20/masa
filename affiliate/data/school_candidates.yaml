@@ -42,8 +42,8 @@ candidates:
   checked: '2026-11-28'
 - name: テックアイエス（リスキル）
   url: https://techis.jp/re-skill/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。schools.yaml の techis と重なるか確かめる
+  status: added
+  checked: '2026-11-30'
 - name: HER TECH
   url: https://her-tech.jp/
   status: skipped
@@ -68,9 +68,10 @@ candidates:
   checked: '2026-11-29'
 - name: D4cアカデミー（AI CONNECT）
   url: https://ai-c.net/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（データサイエンス）
+  status: added
+  checked: '2026-11-30'
 - name: bgagent（AWS資格・IT転職）
   url: https://bgagent.jp/reskilling
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（AWS資格・IT転職）
+  status: retry
+  reason: https://bgagent.jp/reskilling が404で開けなかった（経産省の一覧のURLは末尾が途切れており、公式ページの場所を確かめられない）
+  checked: '2026-11-30'
