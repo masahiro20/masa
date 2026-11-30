@@ -17,9 +17,10 @@ programs:
 - learning-books
 - learning-online-course
 published: '2026-11-09'
-updated: '2026-11-09'
+updated: '2026-11-30'
 origin: ai
 editor_score: null
+voice: 2
 sources:
 - title: 【改訂版】組込みソフトウェア開発向けコーディング作法ガイド［C言語版］ESCR Ver.3.0｜IPA
   url: https://www.ipa.go.jp/archive/publish/secbooks20180629.html
@@ -131,6 +132,7 @@ IPAには、組み込みシステムの開発に関する高度な国家試験�
 
 ## 迷ったときの次の一歩
 
+難しそうだと感じても、それは自然なことです。
 迷ったら、まずはパソコンでC言語の簡単なプログラムを一つ書いて動かしてみてください。画面に文字を表示するだけでも構いません。そこから少しずつポインタやマイコンへと進んでいけば、組み込み開発の難しさも一つずつ小さくなっていきます。
 
 教材や相談サービスは、自分に合わなければ見送って構いません。自分のペースで、続けられる学び方を選びましょう。
