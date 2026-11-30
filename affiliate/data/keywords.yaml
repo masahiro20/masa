@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: runteq 評判
-  intent: transactional
-  category: school
-  program: school-runteq-claude
-  score: 105000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: runteq 給付金
   intent: transactional
   category: school
@@ -281,6 +273,15 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: conoha-wing-xserver-hikaku
+- keyword: runteq 評判
+  intent: transactional
+  category: school
+  program: school-runteq-claude
+  score: 105000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: runteq-hyouban
 - keyword: runteq claude code コース
   intent: transactional
   category: school
