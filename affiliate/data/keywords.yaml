@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 3.0
   source: google-suggest
-- keyword: tech mentor 評判
-  intent: commercial
-  category: school
-  program: school-general
-  score: 90000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: webmarks 評判
   intent: commercial
   category: school
@@ -291,6 +283,15 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: runteq-claude-code-course
+- keyword: tech mentor 評判
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: tech-mentor-hyouban
 - keyword: 転職エージェント おすすめ 30代 未経験
   intent: commercial
   category: career
