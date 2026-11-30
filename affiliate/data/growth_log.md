@@ -26,3 +26,4 @@
 - 2026-11-30: 内部リンク3本（→ kyufukin-denshi-shinsei-yarikata〈表示180回・リンク1本〉、tenshoku-agent-line-henshin〈表示176回・リンク3本〉、kyufukin-jukyu-shikaku-kakuninhyo〈表示236回・リンク4本〉）
 - 2026-11-30: テーマ別ガイドの振り分けを調整（会計ソフト・個人事業主の記事2本を「ITスキルで副業」へ）
 - 2026-11-30: 提案：Search Consoleの取り込みが11-21のまま。再実行してほしい（施策Bの候補が古い数字のため）
+- 2026-11-30: スクール追加 1校（AI CONNECT）と既存1校への制度追加（TECH I.S. にリスキリング事業を追加）。再確認1校（bgagent：公式ページが404）
