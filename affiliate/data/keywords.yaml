@@ -42,14 +42,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: エンジニア 実務経験2年 転職
-  intent: commercial
-  category: career
-  program: career-techgo
-  score: 84000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: myvision aiキャリア診断
   intent: transactional
   category: career
@@ -499,6 +491,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: programming-school-yametoke
+- keyword: エンジニア 実務経験2年 転職
+  intent: commercial
+  category: career
+  program: career-techgo
+  score: 84000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-jitsumu-2nen-tenshoku
 - keyword: kredo it留学 評判
   intent: transactional
   category: school
