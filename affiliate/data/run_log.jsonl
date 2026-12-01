@@ -233,3 +233,4 @@
 {"ts": "2026-12-01T03:52:39+00:00", "source": "routine", "published": ["webmarks-hyouban"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-01T09:48:22+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva デジタルハリウッド"], "errors": ["既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）"]}
 {"ts": "2026-12-01T09:49:56+00:00", "source": "routine", "published": ["kyufukin-kakutei-shinkoku"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-01T21:50:53+00:00", "source": "routine", "published": ["daini-shinsotsu-agent-neo-chiebukuro"], "refreshed": [], "rejected": [], "errors": []}
