@@ -1,5 +1,5 @@
 {
- "imported": "2026-11-10",
+ "imported": "2026-12-01",
  "rows": {
   "2026-09-29": {
    "clicks": 0.0,
@@ -192,6 +192,186 @@
    "impressions": 133.0,
    "ctr": 0.0226,
    "position": 27.0
+  },
+  "2026-10-31": {
+   "clicks": 3.0,
+   "impressions": 81.0,
+   "ctr": 0.037000000000000005,
+   "position": 19.7
+  },
+  "2026-11-01": {
+   "clicks": 6.0,
+   "impressions": 127.0,
+   "ctr": 0.0472,
+   "position": 21.8
+  },
+  "2026-11-02": {
+   "clicks": 2.0,
+   "impressions": 115.0,
+   "ctr": 0.0174,
+   "position": 20.7
+  },
+  "2026-11-03": {
+   "clicks": 7.0,
+   "impressions": 176.0,
+   "ctr": 0.0398,
+   "position": 20.9
+  },
+  "2026-11-04": {
+   "clicks": 8.0,
+   "impressions": 164.0,
+   "ctr": 0.048799999999999996,
+   "position": 17.1
+  },
+  "2026-11-05": {
+   "clicks": 2.0,
+   "impressions": 143.0,
+   "ctr": 0.013999999999999999,
+   "position": 13.3
+  },
+  "2026-11-06": {
+   "clicks": 6.0,
+   "impressions": 153.0,
+   "ctr": 0.0392,
+   "position": 14.6
+  },
+  "2026-11-07": {
+   "clicks": 6.0,
+   "impressions": 163.0,
+   "ctr": 0.0368,
+   "position": 12.8
+  },
+  "2026-11-08": {
+   "clicks": 5.0,
+   "impressions": 273.0,
+   "ctr": 0.0183,
+   "position": 13.4
+  },
+  "2026-11-09": {
+   "clicks": 6.0,
+   "impressions": 241.0,
+   "ctr": 0.024900000000000002,
+   "position": 15.1
+  },
+  "2026-11-10": {
+   "clicks": 4.0,
+   "impressions": 239.0,
+   "ctr": 0.0167,
+   "position": 16.4
+  },
+  "2026-11-11": {
+   "clicks": 6.0,
+   "impressions": 247.0,
+   "ctr": 0.024300000000000002,
+   "position": 19.4
+  },
+  "2026-11-12": {
+   "clicks": 2.0,
+   "impressions": 227.0,
+   "ctr": 0.0088,
+   "position": 16.4
+  },
+  "2026-11-13": {
+   "clicks": 3.0,
+   "impressions": 198.0,
+   "ctr": 0.0152,
+   "position": 23.6
+  },
+  "2026-11-14": {
+   "clicks": 4.0,
+   "impressions": 208.0,
+   "ctr": 0.0192,
+   "position": 35.4
+  },
+  "2026-11-15": {
+   "clicks": 6.0,
+   "impressions": 236.0,
+   "ctr": 0.0254,
+   "position": 21.9
+  },
+  "2026-11-16": {
+   "clicks": 3.0,
+   "impressions": 214.0,
+   "ctr": 0.013999999999999999,
+   "position": 23.0
+  },
+  "2026-11-17": {
+   "clicks": 2.0,
+   "impressions": 249.0,
+   "ctr": 0.008,
+   "position": 21.3
+  },
+  "2026-11-18": {
+   "clicks": 4.0,
+   "impressions": 219.0,
+   "ctr": 0.0183,
+   "position": 17.8
+  },
+  "2026-11-19": {
+   "clicks": 4.0,
+   "impressions": 209.0,
+   "ctr": 0.0191,
+   "position": 25.1
+  },
+  "2026-11-20": {
+   "clicks": 3.0,
+   "impressions": 171.0,
+   "ctr": 0.0175,
+   "position": 20.1
+  },
+  "2026-11-21": {
+   "clicks": 1.0,
+   "impressions": 156.0,
+   "ctr": 0.0064,
+   "position": 27.1
+  },
+  "2026-11-22": {
+   "clicks": 4.0,
+   "impressions": 165.0,
+   "ctr": 0.0242,
+   "position": 28.3
+  },
+  "2026-11-23": {
+   "clicks": 5.0,
+   "impressions": 253.0,
+   "ctr": 0.019799999999999998,
+   "position": 27.0
+  },
+  "2026-11-24": {
+   "clicks": 4.0,
+   "impressions": 218.0,
+   "ctr": 0.0183,
+   "position": 20.7
+  },
+  "2026-11-25": {
+   "clicks": 6.0,
+   "impressions": 253.0,
+   "ctr": 0.023700000000000002,
+   "position": 18.7
+  },
+  "2026-11-26": {
+   "clicks": 4.0,
+   "impressions": 222.0,
+   "ctr": 0.018000000000000002,
+   "position": 28.1
+  },
+  "2026-11-27": {
+   "clicks": 2.0,
+   "impressions": 180.0,
+   "ctr": 0.0111,
+   "position": 20.1
+  },
+  "2026-11-28": {
+   "clicks": 5.0,
+   "impressions": 207.0,
+   "ctr": 0.0242,
+   "position": 20.0
+  },
+  "2026-11-29": {
+   "clicks": 2.0,
+   "impressions": 328.0,
+   "ctr": 0.0060999999999999995,
+   "position": 26.1
   }
  }
 }
