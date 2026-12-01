@@ -231,3 +231,5 @@
 {"ts": "2026-12-01T03:49:35+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["myvision aiキャリア診断"], "errors": ["公式サイトでAIキャリア診断の機能・内容を確認できず（登録画面と利用規約のみ公開）、根拠のある記事が書けないため"]}
 {"ts": "2026-12-01T03:49:44+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["runteq 給付金"], "errors": ["既存記事runteq-hyoubanと検索意図が重複（給付金の条件・実質負担を詳しく扱い済み）"]}
 {"ts": "2026-12-01T03:52:39+00:00", "source": "routine", "published": ["webmarks-hyouban"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-01T09:48:22+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva デジタルハリウッド"], "errors": ["既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）"]}
+{"ts": "2026-12-01T09:49:56+00:00", "source": "routine", "published": ["kyufukin-kakutei-shinkoku"], "refreshed": [], "rejected": [], "errors": []}

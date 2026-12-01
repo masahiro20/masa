@@ -26,22 +26,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: canva デジタルハリウッド
-  intent: transactional
-  category: learning
-  program: learning-canva
-  score: 22500.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: 教育訓練給付金 確定申告
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 支給要件照会
   intent: informational
   category: school
@@ -997,6 +981,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練給付金 確定申告
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-kakutei-shinkoku
 - keyword: 教育訓練休暇給付金 教育訓練給付金 併用
   intent: informational
   category: school
@@ -2028,6 +2021,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事wordpress-blog-start-server-domain-stepsと検索意図が重複
+- keyword: canva デジタルハリウッド
+  intent: transactional
+  category: learning
+  program: learning-canva
+  score: 22500.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）
 - keyword: リスキリング 教育訓練給付金 併用
   intent: informational
   category: school
