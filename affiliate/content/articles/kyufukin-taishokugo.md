@@ -16,9 +16,10 @@ programs:
 - school-kyufukin
 - career-coaching
 published: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-12-01'
 origin: ai
 editor_score: null
+voice: 2
 sources:
 - title: 教育訓練給付金｜ハローワークインターネットサービス
   url: https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html
@@ -61,6 +62,8 @@ sources:
 - **一般教育訓練**：その他の雇用の安定・就職の促進に資する教育訓練。修了後に教育訓練経費の20％（上限10万円）
 
 **退職後に学び直して再就職を目指す場合、資格取得と就職によって給付率が上がる仕組みがある**ことも覚えておきましょう。対象講座は、厚生労働大臣の指定を受けた講座の中から、教育訓練講座検索システムで探せます。
+
+3種類もあると難しく感じますが、まずは「自分の講座がどれにあたるか」だけ確かめれば、順番に整理できます。
 
 ## 受講前の手続きの期限に注意
 
