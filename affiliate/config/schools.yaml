@@ -351,3 +351,47 @@ schools:
         source: https://ai-c.net/curriculum/
         checked: '2026-11-30'
         note: 企業等と雇用契約を締結している人が対象。講座の受講修了時に税抜き受講費用の50%（上限40万円）、転職後1年間の継続就業の確認後に20%（上限16万円）。定価で受講することも可能。公式ページには、これとは別にスクール独自の補助（30%）が記載されている。
+  - id: advan-school
+    short: アドバンスクール
+    name: アドバンスクール（オンラインITスクール・ITエンジニア養成コース）
+    official: https://advan-school.jp/reskilling/
+    fields: [programming]
+    format: [online, school]
+    summary: ワールドホールディングスの100%子会社が運営するITスクール。オンラインの相談のほか、校舎での対面相談もできる。
+    subsidies:
+      - system: reskilling
+        course: ITエンジニア養成コース（Java・Linux・AWS、3ヶ月。定価767,180円、70%還付で実質負担230,154円・税抜）
+        source: https://advan-school.jp/reskilling/
+        checked: '2026-12-01'
+        note: 受講料の最大70%が還付。2027年3月31日までに修了が必須。申請手続きや条件は無料カウンセリングで説明されると公式ページに書かれている。
+      - system: ippan
+        course: Office4科目取得コース（通常価格221,440円・税込）、Office2科目取得コース（通常価格123,220円・税込）など
+        source: https://advan-school.jp/reskilling/
+        checked: '2026-12-01'
+        note: 厚生労働省の教育訓練給付制度の対象講座。受講料の20%（最大10万円）が支給される。Word・Excelなどのオフィスソフトのコースが中心。
+  - id: softcampus
+    short: ソフトキャンパス
+    name: ソフトキャンパス（パソコン・IT講座のリスキリング認定コース）
+    official: https://softcampus.co.jp/reskilling
+    fields: [programming]
+    format: []
+    summary: 創業28年のパソコン・IT講座のスクール。100%完全マンツーマンの講座と、定期的なキャリアカウンセリングがある。
+    subsidies:
+      - system: reskilling
+        course: リスキリングを通じたキャリアアップ支援事業の認定コース（全6コース。公式ページに経理・ビジネス統計・VBA・CAD・プログラミング・デザインのコース紹介あり）
+        source: https://softcampus.co.jp/reskilling
+        checked: '2026-12-01'
+        note: 在職者で、雇用主の変更を伴う転職を目指す人が対象（正社員・契約・派遣・パート・アルバイトで在職中の人。公務員は対象外）。講座修了時に受講費用の50%（上限40万円）、転職後1年以上の継続就業で20%（上限16万円）。支給の対象条件があり、詳細は相談で確認する。
+  - id: ms-engineer
+    short: Ms.Engineer
+    name: Ms.Engineer（女性のためのAIエンジニア養成スクール）
+    official: https://ms-engineer.jp/
+    fields: [programming, ai]
+    format: [online]
+    summary: 女性向けのAIエンジニア養成スクール。全オンラインで、AIコーディングのブートキャンプを提供している。
+    subsidies:
+      - system: senmon
+        course: AIコーディングブートキャンプ 超集中コース（6ヶ月以内、一括595,000円）、集中コース（9ヶ月以内、一括680,000円）。入会金55,000円（税込）が別にかかる
+        source: https://ms-engineer.jp/
+        checked: '2026-12-01'
+        note: 受講修了で50%、修了後に雇用保険に加入して就業で20%、修了・就職後1年以内に賃金が5%以上上がった場合に10%（最大80%）。対象は、雇用保険に加入中または退職して1年以内で、過去に給付金を受けたことがなく、雇用保険の加入期間が2年以上の人。公式ページでは「経産省・厚労省の指定講座に採択」と書かれている。
