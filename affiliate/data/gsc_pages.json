@@ -1,119 +1,149 @@
 {
- "imported": "2026-11-21",
+ "imported": "2026-12-01",
  "rows": {
   "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/": {
-   "clicks": 27.0,
-   "impressions": 269.0,
-   "ctr": 0.10039999999999999,
-   "position": 13.34
+   "clicks": 39.0,
+   "impressions": 362.0,
+   "ctr": 0.10769999999999999,
+   "position": 11.28
   },
   "https://skill-compass.jp/articles/kyoiku-kunren-kyufukin-shinsei-nagare/": {
    "clicks": 13.0,
-   "impressions": 812.0,
-   "ctr": 0.016,
-   "position": 9.43
+   "impressions": 928.0,
+   "ctr": 0.013999999999999999,
+   "position": 9.51
   },
   "https://skill-compass.jp/about/": {
    "clicks": 12.0,
-   "impressions": 93.0,
-   "ctr": 0.129,
-   "position": 6.0
+   "impressions": 94.0,
+   "ctr": 0.1277,
+   "position": 6.01
   },
   "https://skill-compass.jp/articles/kyufukin-denshi-shinsei-yarikata/": {
    "clicks": 10.0,
-   "impressions": 180.0,
-   "ctr": 0.0556,
-   "position": 6.84
+   "impressions": 188.0,
+   "ctr": 0.053200000000000004,
+   "position": 6.91
+  },
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/": {
+   "clicks": 7.0,
+   "impressions": 441.0,
+   "ctr": 0.0159,
+   "position": 7.16
   },
   "https://skill-compass.jp/articles/tenshoku-soudan-muryo-chat/": {
    "clicks": 7.0,
-   "impressions": 141.0,
-   "ctr": 0.0496,
-   "position": 15.67
+   "impressions": 165.0,
+   "ctr": 0.0424,
+   "position": 15.9
   },
   "https://skill-compass.jp/": {
-   "clicks": 6.0,
-   "impressions": 48.0,
-   "ctr": 0.125,
-   "position": 7.46
+   "clicks": 7.0,
+   "impressions": 65.0,
+   "ctr": 0.10769999999999999,
+   "position": 7.98
   },
   "https://skill-compass.jp/articles/tenshoku-agent-line-henshin/": {
-   "clicks": 5.0,
-   "impressions": 176.0,
-   "ctr": 0.028399999999999998,
-   "position": 9.82
+   "clicks": 6.0,
+   "impressions": 380.0,
+   "ctr": 0.0158,
+   "position": 9.8
   },
-  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/": {
+  "https://skill-compass.jp/articles/kyufukin-daigakuin-jouken/": {
+   "clicks": 5.0,
+   "impressions": 205.0,
+   "ctr": 0.024399999999999998,
+   "position": 7.38
+  },
+  "https://skill-compass.jp/articles/ai-coding-shoshinsha-roadmap/": {
    "clicks": 4.0,
-   "impressions": 236.0,
-   "ctr": 0.0169,
-   "position": 7.53
+   "impressions": 121.0,
+   "ctr": 0.0331,
+   "position": 9.83
   },
   "https://skill-compass.jp/articles/ai-coding-muryo-osusume/": {
    "clicks": 4.0,
-   "impressions": 102.0,
-   "ctr": 0.0392,
-   "position": 29.18
+   "impressions": 113.0,
+   "ctr": 0.0354,
+   "position": 27.28
+  },
+  "https://skill-compass.jp/articles/reskilling-hojokin-shufu/": {
+   "clicks": 4.0,
+   "impressions": 101.0,
+   "ctr": 0.039599999999999996,
+   "position": 21.12
+  },
+  "https://skill-compass.jp/articles/eigo-programming-douji-manabu/": {
+   "clicks": 4.0,
+   "impressions": 40.0,
+   "ctr": 0.1,
+   "position": 10.18
   },
   "https://skill-compass.jp/articles/it-career-change-40s-inexperienced-strategy/": {
    "clicks": 3.0,
-   "impressions": 164.0,
-   "ctr": 0.0183,
-   "position": 20.88
+   "impressions": 185.0,
+   "ctr": 0.016200000000000003,
+   "position": 25.21
   },
-  "https://skill-compass.jp/articles/reskilling-hojokin-shufu/": {
+  "https://skill-compass.jp/articles/html-css-javascript-dokugaku/": {
    "clicks": 3.0,
-   "impressions": 56.0,
-   "ctr": 0.0536,
-   "position": 13.64
+   "impressions": 30.0,
+   "ctr": 0.1,
+   "position": 5.73
   },
   "https://skill-compass.jp/contact/": {
    "clicks": 3.0,
-   "impressions": 6.0,
-   "ctr": 0.5,
-   "position": 19.33
-  },
-  "https://skill-compass.jp/articles/ai-coding-shoshinsha-roadmap/": {
-   "clicks": 2.0,
-   "impressions": 84.0,
-   "ctr": 0.023799999999999998,
-   "position": 9.08
+   "impressions": 7.0,
+   "ctr": 0.4286,
+   "position": 17.14
   },
   "https://skill-compass.jp/articles/fukugyo-engineer-donichi/": {
    "clicks": 2.0,
-   "impressions": 50.0,
-   "ctr": 0.04,
-   "position": 39.04
+   "impressions": 97.0,
+   "ctr": 0.0206,
+   "position": 45.07
+  },
+  "https://skill-compass.jp/articles/react-benkyou-houhou/": {
+   "clicks": 2.0,
+   "impressions": 94.0,
+   "ctr": 0.0213,
+   "position": 18.9
   },
   "https://skill-compass.jp/articles/kyufukin-taishokugo/": {
    "clicks": 2.0,
-   "impressions": 49.0,
-   "ctr": 0.0408,
-   "position": 13.47
+   "impressions": 83.0,
+   "ctr": 0.0241,
+   "position": 13.34
   },
-  "https://skill-compass.jp/articles/eigo-programming-douji-manabu/": {
+  "https://skill-compass.jp/articles/engineer-eigo-benkyouhou-shakaijin/": {
    "clicks": 2.0,
-   "impressions": 28.0,
-   "ctr": 0.07139999999999999,
-   "position": 6.96
+   "impressions": 57.0,
+   "ctr": 0.0351,
+   "position": 31.49
   },
   "https://skill-compass.jp/articles/ai-kudou-kaihatsu-manabikata-engineer/": {
    "clicks": 2.0,
-   "impressions": 24.0,
-   "ctr": 0.0833,
-   "position": 5.38
+   "impressions": 37.0,
+   "ctr": 0.0541,
+   "position": 6.89
   },
-  "https://skill-compass.jp/articles/html-css-javascript-dokugaku/": {
+  "https://skill-compass.jp/articles/php-dokugaku-muzukashii/": {
    "clicks": 2.0,
-   "impressions": 20.0,
-   "ctr": 0.1,
-   "position": 5.7
+   "impressions": 15.0,
+   "ctr": 0.1333,
+   "position": 8.0
   },
   "https://skill-compass.jp/articles/programming-school-shakaijin-muryo/": {
    "clicks": 2.0,
    "impressions": 12.0,
    "ctr": 0.16670000000000001,
    "position": 23.92
+  },
+  "https://skill-compass.jp/articles/linux-dokugaku-sankousho/": {
+   "clicks": 2.0,
+   "impressions": 7.0,
+   "ctr": 0.2857,
+   "position": 11.86
   },
   "https://skill-compass.jp/articles/engineer-portfolio-tsukurikata/": {
    "clicks": 2.0,
@@ -123,21 +153,27 @@
   },
   "https://skill-compass.jp/articles/programming-school-ryokin-souba-bunkatsu/": {
    "clicks": 1.0,
-   "impressions": 191.0,
-   "ctr": 0.0052,
-   "position": 38.21
-  },
-  "https://skill-compass.jp/articles/hello-training-hyouban/": {
-   "clicks": 1.0,
-   "impressions": 68.0,
-   "ctr": 0.0147,
-   "position": 9.09
+   "impressions": 221.0,
+   "ctr": 0.0045000000000000005,
+   "position": 42.76
   },
   "https://skill-compass.jp/articles/kyufukin-2kaime-jouken/": {
    "clicks": 1.0,
-   "impressions": 51.0,
-   "ctr": 0.0196,
-   "position": 8.0
+   "impressions": 148.0,
+   "ctr": 0.0068000000000000005,
+   "position": 6.36
+  },
+  "https://skill-compass.jp/articles/hello-training-hyouban/": {
+   "clicks": 1.0,
+   "impressions": 93.0,
+   "ctr": 0.0108,
+   "position": 9.25
+  },
+  "https://skill-compass.jp/articles/yaritaikoto-wakaranai-tenshoku-20dai/": {
+   "clicks": 1.0,
+   "impressions": 91.0,
+   "ctr": 0.011000000000000001,
+   "position": 25.05
   },
   "https://skill-compass.jp/articles/wordpress-portfolio-tsukurikata-mikeiken/": {
    "clicks": 1.0,
@@ -157,11 +193,11 @@
    "ctr": 0.027000000000000003,
    "position": 7.92
   },
-  "https://skill-compass.jp/articles/yaritaikoto-wakaranai-tenshoku-20dai/": {
+  "https://skill-compass.jp/articles/javascript-dokugaku-muzukashii/": {
    "clicks": 1.0,
-   "impressions": 35.0,
-   "ctr": 0.0286,
-   "position": 31.89
+   "impressions": 33.0,
+   "ctr": 0.030299999999999997,
+   "position": 8.64
   },
   "https://skill-compass.jp/articles/python-dokugaku-roadmap-shakaijin/": {
    "clicks": 1.0,
@@ -181,35 +217,53 @@
    "ctr": 0.047599999999999996,
    "position": 11.19
   },
-  "https://skill-compass.jp/articles/php-dokugaku-muzukashii/": {
+  "https://skill-compass.jp/articles/shanai-se-shiboudouki-mikeiken/": {
    "clicks": 1.0,
-   "impressions": 12.0,
-   "ctr": 0.0833,
-   "position": 8.42
+   "impressions": 21.0,
+   "ctr": 0.047599999999999996,
+   "position": 41.48
   },
   "https://skill-compass.jp/articles/freelance-engineer-shu3-anken/": {
    "clicks": 1.0,
-   "impressions": 12.0,
-   "ctr": 0.0833,
-   "position": 35.75
+   "impressions": 13.0,
+   "ctr": 0.07690000000000001,
+   "position": 35.69
+  },
+  "https://skill-compass.jp/articles/kyufukin-part/": {
+   "clicks": 1.0,
+   "impressions": 10.0,
+   "ctr": 0.1,
+   "position": 4.3
+  },
+  "https://skill-compass.jp/category/learning/": {
+   "clicks": 1.0,
+   "impressions": 10.0,
+   "ctr": 0.1,
+   "position": 16.5
   },
   "https://skill-compass.jp/articles/webdesigner-shufu-mikeiken/": {
    "clicks": 1.0,
-   "impressions": 7.0,
-   "ctr": 0.1429,
-   "position": 35.14
-  },
-  "https://skill-compass.jp/articles/linux-dokugaku-sankousho/": {
-   "clicks": 1.0,
-   "impressions": 6.0,
-   "ctr": 0.16670000000000001,
-   "position": 12.17
+   "impressions": 8.0,
+   "ctr": 0.125,
+   "position": 36.62
   },
   "https://skill-compass.jp/articles/data-scientist-mikeiken-30dai/": {
    "clicks": 1.0,
-   "impressions": 3.0,
-   "ctr": 0.3333,
-   "position": 6.0
+   "impressions": 4.0,
+   "ctr": 0.25,
+   "position": 6.5
+  },
+  "https://skill-compass.jp/articles/rental-server-norikae-iko-tejun/": {
+   "clicks": 1.0,
+   "impressions": 4.0,
+   "ctr": 0.25,
+   "position": 58.75
+  },
+  "https://skill-compass.jp/articles/linux-shoshinsha-benkyou-houhou/": {
+   "clicks": 1.0,
+   "impressions": 2.0,
+   "ctr": 0.5,
+   "position": 7.5
   },
   "https://skill-compass.jp/articles/online-course-vs-programming-school/": {
    "clicks": 0.0,
@@ -217,17 +271,41 @@
    "ctr": 0.0,
    "position": 32.18
   },
+  "https://skill-compass.jp/articles/tenshoku-agent-mendan-fukusou-online/": {
+   "clicks": 0.0,
+   "impressions": 180.0,
+   "ctr": 0.0,
+   "position": 43.59
+  },
   "https://skill-compass.jp/articles/rental-server-hiyou-kanjoukamoku/": {
    "clicks": 0.0,
-   "impressions": 158.0,
+   "impressions": 168.0,
    "ctr": 0.0,
-   "position": 10.35
+   "position": 10.1
+  },
+  "https://skill-compass.jp/articles/programming-fukugyo-mikeiken-muzukashii/": {
+   "clicks": 0.0,
+   "impressions": 168.0,
+   "ctr": 0.0,
+   "position": 44.08
+  },
+  "https://skill-compass.jp/articles/20dai-kousotsu-tenshoku-agent/": {
+   "clicks": 0.0,
+   "impressions": 163.0,
+   "ctr": 0.0,
+   "position": 47.25
+  },
+  "https://skill-compass.jp/articles/reskilling-recurrent-chigai/": {
+   "clicks": 0.0,
+   "impressions": 136.0,
+   "ctr": 0.0,
+   "position": 39.41
   },
   "https://skill-compass.jp/articles/mukiteiru-shigoto-wakaranai-shindan/": {
    "clicks": 0.0,
-   "impressions": 105.0,
+   "impressions": 125.0,
    "ctr": 0.0,
-   "position": 10.68
+   "position": 10.59
   },
   "https://skill-compass.jp/articles/it-tenshoku-agent-multiple-registration/": {
    "clicks": 0.0,
@@ -235,17 +313,35 @@
    "ctr": 0.0,
    "position": 59.58
   },
-  "https://skill-compass.jp/articles/reskilling-recurrent-chigai/": {
+  "https://skill-compass.jp/articles/kyufukin-taisho-koza-it/": {
+   "clicks": 0.0,
+   "impressions": 91.0,
+   "ctr": 0.0,
+   "position": 21.69
+  },
+  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-42a9ae64": {
    "clicks": 0.0,
    "impressions": 86.0,
    "ctr": 0.0,
-   "position": 35.35
+   "position": 2.58
+  },
+  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-3b6dd99d": {
+   "clicks": 0.0,
+   "impressions": 79.0,
+   "ctr": 0.0,
+   "position": 2.56
   },
   "https://skill-compass.jp/articles/web-designer-mikeiken-school-hitsuyou/": {
    "clicks": 0.0,
-   "impressions": 77.0,
+   "impressions": 78.0,
    "ctr": 0.0,
-   "position": 22.81
+   "position": 23.19
+  },
+  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-38cb540c": {
+   "clicks": 0.0,
+   "impressions": 76.0,
+   "ctr": 0.0,
+   "position": 2.66
   },
   "https://skill-compass.jp/articles/programming-school-kayoi-houdai/": {
    "clicks": 0.0,
@@ -253,17 +349,17 @@
    "ctr": 0.0,
    "position": 26.47
   },
+  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-2886ea94": {
+   "clicks": 0.0,
+   "impressions": 73.0,
+   "ctr": 0.0,
+   "position": 2.6
+  },
   "https://skill-compass.jp/guide/dokugaku/": {
    "clicks": 0.0,
    "impressions": 71.0,
    "ctr": 0.0,
    "position": 49.0
-  },
-  "https://skill-compass.jp/articles/programming-fukugyo-mikeiken-muzukashii/": {
-   "clicks": 0.0,
-   "impressions": 69.0,
-   "ctr": 0.0,
-   "position": 36.07
   },
   "https://skill-compass.jp/articles/career-coaching-muryo-yuryo-chigai/": {
    "clicks": 0.0,
@@ -277,47 +373,17 @@
    "ctr": 0.0,
    "position": 17.31
   },
-  "https://skill-compass.jp/articles/react-benkyou-houhou/": {
-   "clicks": 0.0,
-   "impressions": 59.0,
-   "ctr": 0.0,
-   "position": 19.03
-  },
-  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-42a9ae64": {
-   "clicks": 0.0,
-   "impressions": 58.0,
-   "ctr": 0.0,
-   "position": 2.67
-  },
   "https://skill-compass.jp/articles/programming-school-yametoke/": {
    "clicks": 0.0,
    "impressions": 57.0,
    "ctr": 0.0,
    "position": 46.74
   },
-  "https://skill-compass.jp/articles/tenshoku-agent-mendan-fukusou-online/": {
-   "clicks": 0.0,
-   "impressions": 56.0,
-   "ctr": 0.0,
-   "position": 40.46
-  },
-  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-3b6dd99d": {
-   "clicks": 0.0,
-   "impressions": 55.0,
-   "ctr": 0.0,
-   "position": 2.6
-  },
-  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-38cb540c": {
+  "https://skill-compass.jp/articles/conoha-wing-hyouban/": {
    "clicks": 0.0,
    "impressions": 52.0,
    "ctr": 0.0,
-   "position": 2.75
-  },
-  "https://skill-compass.jp/articles/reskilling-hojokin-itsu-moraeru/#h-2886ea94": {
-   "clicks": 0.0,
-   "impressions": 51.0,
-   "ctr": 0.0,
-   "position": 2.65
+   "position": 45.35
   },
   "https://skill-compass.jp/articles/it-passport-sankousho-osusume/": {
    "clicks": 0.0,
@@ -331,35 +397,35 @@
    "ctr": 0.0,
    "position": 31.7
   },
-  "https://skill-compass.jp/articles/kyufukin-daigakuin-jouken/": {
-   "clicks": 0.0,
-   "impressions": 46.0,
-   "ctr": 0.0,
-   "position": 7.85
-  },
   "https://skill-compass.jp/articles/web-seisaku-fukugyo-kasegenai/": {
    "clicks": 0.0,
    "impressions": 45.0,
    "ctr": 0.0,
    "position": 35.64
   },
-  "https://skill-compass.jp/articles/20dai-kousotsu-tenshoku-agent/": {
-   "clicks": 0.0,
-   "impressions": 45.0,
-   "ctr": 0.0,
-   "position": 52.51
-  },
-  "https://skill-compass.jp/articles/kyufukin-taisho-koza-it/": {
-   "clicks": 0.0,
-   "impressions": 43.0,
-   "ctr": 0.0,
-   "position": 16.51
-  },
-  "https://skill-compass.jp/articles/conoha-wing-hyouban/": {
+  "https://skill-compass.jp/articles/c-gengo-muzukashii-riyuu/": {
    "clicks": 0.0,
    "impressions": 41.0,
    "ctr": 0.0,
-   "position": 39.83
+   "position": 8.0
+  },
+  "https://skill-compass.jp/articles/blog-rental-server-hitsuyou/": {
+   "clicks": 0.0,
+   "impressions": 38.0,
+   "ctr": 0.0,
+   "position": 15.39
+  },
+  "https://skill-compass.jp/articles/kaikei-soft-kojinjigyounushi-shoshinsha/": {
+   "clicks": 0.0,
+   "impressions": 35.0,
+   "ctr": 0.0,
+   "position": 48.03
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/": {
+   "clicks": 0.0,
+   "impressions": 33.0,
+   "ctr": 0.0,
+   "position": 31.52
   },
   "https://skill-compass.jp/articles/dokuji-domain-torikata-shoshinsha/": {
    "clicks": 0.0,
@@ -367,17 +433,23 @@
    "ctr": 0.0,
    "position": 41.88
   },
-  "https://skill-compass.jp/articles/blog-rental-server-hitsuyou/": {
+  "https://skill-compass.jp/articles/wordpress-dokugaku-nanido/": {
    "clicks": 0.0,
-   "impressions": 30.0,
+   "impressions": 31.0,
    "ctr": 0.0,
-   "position": 9.8
+   "position": 22.1
+  },
+  "https://skill-compass.jp/articles/claude-code-school-osusume/": {
+   "clicks": 0.0,
+   "impressions": 31.0,
+   "ctr": 0.0,
+   "position": 46.19
   },
   "https://skill-compass.jp/articles/python-dokugaku-nanjikan/": {
    "clicks": 0.0,
-   "impressions": 29.0,
+   "impressions": 30.0,
    "ctr": 0.0,
-   "position": 13.86
+   "position": 14.5
   },
   "https://skill-compass.jp/articles/it-engineer-shokushu-shurui-chigai/": {
    "clicks": 0.0,
@@ -385,41 +457,65 @@
    "ctr": 0.0,
    "position": 79.55
   },
-  "https://skill-compass.jp/articles/javascript-dokugaku-muzukashii/": {
+  "https://skill-compass.jp/articles/programming-school-taimen-online-chigai/": {
    "clicks": 0.0,
-   "impressions": 26.0,
+   "impressions": 27.0,
    "ctr": 0.0,
-   "position": 9.12
-  },
-  "https://skill-compass.jp/articles/engineer-eigo-benkyouhou-shakaijin/": {
-   "clicks": 0.0,
-   "impressions": 25.0,
-   "ctr": 0.0,
-   "position": 41.08
+   "position": 4.81
   },
   "https://skill-compass.jp/articles/programming-school-loan-shinsa/": {
    "clicks": 0.0,
-   "impressions": 23.0,
+   "impressions": 27.0,
    "ctr": 0.0,
-   "position": 11.13
-  },
-  "https://skill-compass.jp/articles/programming-school-taimen-online-chigai/": {
-   "clicks": 0.0,
-   "impressions": 22.0,
-   "ctr": 0.0,
-   "position": 5.41
+   "position": 11.48
   },
   "https://skill-compass.jp/articles/programming-school-kyufukin-conditions/": {
    "clicks": 0.0,
+   "impressions": 23.0,
+   "ctr": 0.0,
+   "position": 11.83
+  },
+  "https://skill-compass.jp/category/career/": {
+   "clicks": 0.0,
+   "impressions": 23.0,
+   "ctr": 0.0,
+   "position": 26.7
+  },
+  "https://skill-compass.jp/guide/it-fukugyo/": {
+   "clicks": 0.0,
+   "impressions": 23.0,
+   "ctr": 0.0,
+   "position": 63.7
+  },
+  "https://skill-compass.jp/articles/webdesign-school-shakaijin/": {
+   "clicks": 0.0,
    "impressions": 22.0,
    "ctr": 0.0,
-   "position": 12.05
+   "position": 46.59
   },
-  "https://skill-compass.jp/articles/wordpress-dokugaku-nanido/": {
+  "https://skill-compass.jp/articles/sql-dokugaku-hon/": {
    "clicks": 0.0,
-   "impressions": 21.0,
+   "impressions": 19.0,
    "ctr": 0.0,
-   "position": 20.0
+   "position": 14.84
+  },
+  "https://skill-compass.jp/articles/claude-code-ryokin/": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 16.42
+  },
+  "https://skill-compass.jp/articles/freelance-engineer-30dai/": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 37.32
+  },
+  "https://skill-compass.jp/articles/career-coaching-towa/": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 44.42
   },
   "https://skill-compass.jp/articles/it-passport-benkyou-jikan-shakaijin/": {
    "clicks": 0.0,
@@ -433,17 +529,59 @@
    "ctr": 0.0,
    "position": 69.33
   },
-  "https://skill-compass.jp/guide/it-fukugyo/": {
+  "https://skill-compass.jp/articles/ai-kudou-kaihatsu-vibe-coding-chigai/": {
    "clicks": 0.0,
    "impressions": 17.0,
    "ctr": 0.0,
-   "position": 68.18
+   "position": 10.88
   },
-  "https://skill-compass.jp/articles/claude-code-ryokin/": {
+  "https://skill-compass.jp/articles/it-tenshoku-mikeiken-30dai-josei/": {
+   "clicks": 0.0,
+   "impressions": 17.0,
+   "ctr": 0.0,
+   "position": 11.94
+  },
+  "https://skill-compass.jp/articles/kredo-it-ryugaku-hyouban/": {
+   "clicks": 0.0,
+   "impressions": 17.0,
+   "ctr": 0.0,
+   "position": 18.06
+  },
+  "https://skill-compass.jp/articles/seisei-ai-school-hikaku/": {
+   "clicks": 0.0,
+   "impressions": 17.0,
+   "ctr": 0.0,
+   "position": 51.18
+  },
+  "https://skill-compass.jp/articles/java-dokugaku-muzukashii/": {
+   "clicks": 0.0,
+   "impressions": 16.0,
+   "ctr": 0.0,
+   "position": 10.69
+  },
+  "https://skill-compass.jp/articles/ai-programming-school-osusume/": {
+   "clicks": 0.0,
+   "impressions": 16.0,
+   "ctr": 0.0,
+   "position": 48.88
+  },
+  "https://skill-compass.jp/articles/shakaijin-programming-zasetsu-taisaku/": {
+   "clicks": 0.0,
+   "impressions": 16.0,
+   "ctr": 0.0,
+   "position": 74.56
+  },
+  "https://skill-compass.jp/articles/typescript-muzukashii/": {
    "clicks": 0.0,
    "impressions": 15.0,
    "ctr": 0.0,
-   "position": 9.53
+   "position": 6.53
+  },
+  "https://skill-compass.jp/articles/aws-shikaku-mikeiken-tenshoku/": {
+   "clicks": 0.0,
+   "impressions": 15.0,
+   "ctr": 0.0,
+   "position": 7.87
   },
   "https://skill-compass.jp/articles/programming-school-choice-for-workers/": {
    "clicks": 0.0,
@@ -451,23 +589,23 @@
    "ctr": 0.0,
    "position": 24.47
   },
-  "https://skill-compass.jp/articles/java-dokugaku-muzukashii/": {
+  "https://skill-compass.jp/articles/conoha-wing-xserver-hikaku/": {
    "clicks": 0.0,
    "impressions": 14.0,
    "ctr": 0.0,
-   "position": 10.71
+   "position": 82.93
   },
-  "https://skill-compass.jp/articles/aws-shikaku-mikeiken-tenshoku/": {
+  "https://skill-compass.jp/articles/career-coaching-imi-nai-koukai/": {
    "clicks": 0.0,
    "impressions": 12.0,
    "ctr": 0.0,
-   "position": 8.0
+   "position": 12.25
   },
-  "https://skill-compass.jp/articles/ai-kudou-kaihatsu-vibe-coding-chigai/": {
+  "https://skill-compass.jp/articles/python-dokugaku-muryo/": {
    "clicks": 0.0,
    "impressions": 12.0,
    "ctr": 0.0,
-   "position": 12.33
+   "position": 25.08
   },
   "https://skill-compass.jp/articles/webdesigner-mikeiken-zaitaku/": {
    "clicks": 0.0,
@@ -487,23 +625,11 @@
    "ctr": 0.0,
    "position": 76.67
   },
-  "https://skill-compass.jp/articles/career-coaching-imi-nai-koukai/": {
-   "clicks": 0.0,
-   "impressions": 11.0,
-   "ctr": 0.0,
-   "position": 11.73
-  },
   "https://skill-compass.jp/articles/kumikomi-engineer-tenshoku-agent/": {
    "clicks": 0.0,
    "impressions": 11.0,
    "ctr": 0.0,
    "position": 19.73
-  },
-  "https://skill-compass.jp/category/career/": {
-   "clicks": 0.0,
-   "impressions": 11.0,
-   "ctr": 0.0,
-   "position": 25.0
   },
   "https://skill-compass.jp/articles/it-tenshoku-mikeiken-20dai/": {
    "clicks": 0.0,
@@ -511,17 +637,41 @@
    "ctr": 0.0,
    "position": 49.64
   },
-  "https://skill-compass.jp/articles/python-dokugaku-muryo/": {
+  "https://skill-compass.jp/articles/freelance-engineer-unit-price-by-skill/": {
    "clicks": 0.0,
    "impressions": 10.0,
    "ctr": 0.0,
-   "position": 28.1
+   "position": 51.7
   },
-  "https://skill-compass.jp/articles/shanai-se-shiboudouki-mikeiken/": {
+  "https://skill-compass.jp/articles/rental-server-fukusu-blog/": {
    "clicks": 0.0,
-   "impressions": 10.0,
+   "impressions": 9.0,
    "ctr": 0.0,
-   "position": 53.1
+   "position": 9.22
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/human-academy/": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 12.22
+  },
+  "https://skill-compass.jp/articles/career-soudan-ai/": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 14.22
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/dhw-studio/": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 15.89
+  },
+  "https://skill-compass.jp/articles/shanai-se-mikeiken-yametoke/": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 16.44
   },
   "https://skill-compass.jp/articles/seisei-ai-fukugyo-school/": {
    "clicks": 0.0,
@@ -529,29 +679,53 @@
    "ctr": 0.0,
    "position": 29.56
   },
+  "https://skill-compass.jp/tools/kyufukin-school/programming/": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 52.33
+  },
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/#h-9403bae6": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 7.88
+  },
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/#h-d605ffce": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 7.88
+  },
   "https://skill-compass.jp/articles/wordpress-blog-start-server-domain-steps/": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
    "position": 7.88
   },
-  "https://skill-compass.jp/articles/rental-server-fukusu-blog/": {
+  "https://skill-compass.jp/articles/web-seisaku-dokugaku-kikan/": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
-   "position": 10.25
+   "position": 13.88
   },
-  "https://skill-compass.jp/articles/sql-dokugaku-hon/": {
+  "https://skill-compass.jp/articles/eigo-programming-school/": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
-   "position": 14.5
+   "position": 15.38
   },
   "https://skill-compass.jp/articles/reskilling-hojokin-kojin-hikaku/": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
    "position": 32.88
+  },
+  "https://skill-compass.jp/articles/maker-tenshoku-muzukashii/": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 47.88
   },
   "https://skill-compass.jp/articles/shanai-se-tenshoku-shikaku/": {
    "clicks": 0.0,
@@ -565,23 +739,41 @@
    "ctr": 0.0,
    "position": 5.71
   },
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/#h-8e14342a": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 7.86
+  },
   "https://skill-compass.jp/articles/programming-school-tenshoku-hosho-demerit/": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 12.14
   },
-  "https://skill-compass.jp/articles/web-seisaku-dokugaku-kikan/": {
+  "https://skill-compass.jp/articles/seisei-ai-fukugyo-shoshinsha/": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
-   "position": 15.71
+   "position": 13.43
   },
-  "https://skill-compass.jp/category/learning/": {
+  "https://skill-compass.jp/articles/seisei-ai-school-hojokin/": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
-   "position": 21.29
+   "position": 30.57
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/techcamp/": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 35.57
+  },
+  "https://skill-compass.jp/guide/mikeiken-it-tenshoku/": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 41.0
   },
   "https://skill-compass.jp/articles/programming-school-shakaijin-yasui/": {
    "clicks": 0.0,
@@ -589,11 +781,11 @@
    "ctr": 0.0,
    "position": 50.0
   },
-  "https://skill-compass.jp/articles/freelance-engineer-unit-price-by-skill/": {
+  "https://skill-compass.jp/articles/tenshoku-agent-30dai-mikeiken/": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
-   "position": 70.29
+   "position": 50.43
   },
   "https://skill-compass.jp/articles/engineer-tenshoku-nenshu-sagaru/": {
    "clicks": 0.0,
@@ -601,23 +793,47 @@
    "ctr": 0.0,
    "position": 6.17
   },
-  "https://skill-compass.jp/articles/it-tenshoku-mikeiken-30dai-josei/": {
+  "https://skill-compass.jp/articles/40dai-web-seisaku-fukugyo/": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
-   "position": 10.5
+   "position": 10.83
   },
-  "https://skill-compass.jp/articles/shanai-se-mikeiken-yametoke/": {
+  "https://skill-compass.jp/articles/handoutai-engineer-mikeiken-tenshoku/": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
-   "position": 21.17
+   "position": 23.0
   },
-  "https://skill-compass.jp/articles/conoha-wing-xserver-hikaku/": {
+  "https://skill-compass.jp/articles/techgo-hyouban/": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
-   "position": 71.67
+   "position": 31.5
+  },
+  "https://skill-compass.jp/articles/maker-tenshoku-mikeiken/": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 43.5
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/webdesign/": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 45.5
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/internet-academy/": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 53.5
+  },
+  "https://skill-compass.jp/articles/shanai-se-tenshoku-muzukashii/": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 91.17
   },
   "https://skill-compass.jp/articles/ai-kudou-kaihatsu-kyoukai-towa/": {
    "clicks": 0.0,
@@ -631,11 +847,29 @@
    "ctr": 0.0,
    "position": 5.0
   },
+  "https://skill-compass.jp/articles/reskilling-hojokin-50dai/": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 6.8
+  },
   "https://skill-compass.jp/articles/ai-kudou-kaihatsu-shiyou-kudou-chigai/": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
    "position": 7.2
+  },
+  "https://skill-compass.jp/articles/bytech-hyouban/": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 15.6
+  },
+  "https://skill-compass.jp/articles/webdesign-dokugaku-hatarakinagara/": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 24.0
   },
   "https://skill-compass.jp/articles/engineer-tenshoku-mensetsu/": {
    "clicks": 0.0,
@@ -655,6 +889,18 @@
    "ctr": 0.0,
    "position": 33.8
   },
+  "https://skill-compass.jp/articles/": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 43.6
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/techis/": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 43.6
+  },
   "https://skill-compass.jp/articles/seisei-ai-manabikata-shoshinsha-shakaijin/": {
    "clicks": 0.0,
    "impressions": 5.0,
@@ -667,17 +913,17 @@
    "ctr": 0.0,
    "position": 74.4
   },
-  "https://skill-compass.jp/articles/c-gengo-muzukashii-riyuu/": {
+  "https://skill-compass.jp/tools/kyufukin-school/famm/": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
-   "position": 6.25
+   "position": 5.25
   },
-  "https://skill-compass.jp/articles/reskilling-hojokin-50dai/": {
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/#h-dde2a734": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
-   "position": 6.5
+   "position": 8.25
   },
   "https://skill-compass.jp/articles/web-seisaku-fukugyo-anken/": {
    "clicks": 0.0,
@@ -685,23 +931,35 @@
    "ctr": 0.0,
    "position": 8.25
   },
+  "https://skill-compass.jp/articles/canva-kouza-online/": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 9.5
+  },
+  "https://skill-compass.jp/articles/runteq-claude-code-course/": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 10.25
+  },
   "https://skill-compass.jp/articles/hatarakinagara-programming-gakushu-jikan/": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 12.75
   },
-  "https://skill-compass.jp/articles/handoutai-engineer-mikeiken-tenshoku/": {
+  "https://skill-compass.jp/tools/kyufukin-school/senmon/": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
-   "position": 29.75
+   "position": 76.75
   },
-  "https://skill-compass.jp/articles/": {
+  "https://skill-compass.jp/articles/kyufukin-jukyu-shikaku-kakuninhyo/#h-a1e25ebf": {
    "clicks": 0.0,
-   "impressions": 4.0,
+   "impressions": 3.0,
    "ctr": 0.0,
-   "position": 51.75
+   "position": 8.33
   },
   "https://skill-compass.jp/articles/python-dokugaku-osusume-hon/": {
    "clicks": 0.0,
@@ -709,29 +967,29 @@
    "ctr": 0.0,
    "position": 9.0
   },
-  "https://skill-compass.jp/articles/40dai-web-seisaku-fukugyo/": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 9.67
-  },
   "https://skill-compass.jp/articles/programming-school-ayashii/": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 10.0
   },
+  "https://skill-compass.jp/tools/kyufukin-school/kredo/": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 11.33
+  },
+  "https://skill-compass.jp/articles/zaishokuchu-tenshoku-katsudou-engineer/": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 13.0
+  },
   "https://skill-compass.jp/tools/kyufukin-keisan/": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 21.0
-  },
-  "https://skill-compass.jp/articles/seisei-ai-fukugyo-shoshinsha/": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 22.67
   },
   "https://skill-compass.jp/articles/fukugyo-blog-kasegenai/": {
    "clicks": 0.0,
@@ -745,11 +1003,17 @@
    "ctr": 0.0,
    "position": 25.67
   },
-  "https://skill-compass.jp/articles/webdesign-dokugaku-hatarakinagara/": {
+  "https://skill-compass.jp/tools/kyufukin-school/ninjacode/": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 33.0
+   "position": 27.67
+  },
+  "https://skill-compass.jp/category/school/": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 28.33
   },
   "https://skill-compass.jp/articles/ccna-benkyou-jikan-mikeiken/": {
    "clicks": 0.0,
@@ -775,7 +1039,7 @@
    "ctr": 0.0,
    "position": 63.33
   },
-  "https://skill-compass.jp/articles/rental-server-norikae-iko-tejun/": {
+  "https://skill-compass.jp/tools/kyufukin-school/ai/": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -793,12 +1057,6 @@
    "ctr": 0.0,
    "position": 148.33
   },
-  "https://skill-compass.jp/guide/mikeiken-it-tenshoku/": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 1.5
-  },
   "https://skill-compass.jp/articles/it-career-change-40s-inexperienced-strategy/#h-ba7480ab": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -811,17 +1069,35 @@
    "ctr": 0.0,
    "position": 5.5
   },
+  "https://skill-compass.jp/articles/ai-coding-shoshinsha-roadmap/#h-0a0c1364": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 6.5
+  },
+  "https://skill-compass.jp/articles/ai-coding-shoshinsha-roadmap/#h-9934b666": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 6.5
+  },
   "https://skill-compass.jp/articles/lpic-mikeiken-benkyou-jikan/": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 10.5
   },
-  "https://skill-compass.jp/articles/zaishokuchu-tenshoku-katsudou-engineer/": {
+  "https://skill-compass.jp/articles/engineer-tenshoku-full-remote/": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
-   "position": 11.5
+   "position": 11.0
+  },
+  "https://skill-compass.jp/tools/kyufukin-school/kikagaku/": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 12.0
   },
   "https://skill-compass.jp/articles/infra-engineer-mikeiken-tenshoku-kyujin/": {
    "clicks": 0.0,
@@ -841,17 +1117,29 @@
    "ctr": 0.0,
    "position": 27.0
   },
-  "https://skill-compass.jp/category/school/": {
+  "https://skill-compass.jp/articles/canva-fukugyo-shoshinsha/": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
-   "position": 40.0
+   "position": 35.5
+  },
+  "https://skill-compass.jp/articles/kihon-jouhou-mikeiken-dokugaku/": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 82.0
   },
   "https://skill-compass.jp/articles/engineer-tenshoku-mikeiken-shiboudouki/": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 88.5
+  },
+  "https://skill-compass.jp/articles/freelance-engineer-how-to-get-projects/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 2.0
   },
   "https://skill-compass.jp/articles/webdesigner-mikeiken-40dai/": {
    "clicks": 0.0,
@@ -865,17 +1153,29 @@
    "ctr": 0.0,
    "position": 3.0
   },
-  "https://skill-compass.jp/articles/kyufukin-part/": {
+  "https://skill-compass.jp/articles/setsubi-hozen-mikeiken-tenshoku/": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
-   "position": 5.0
+   "position": 4.0
   },
   "https://skill-compass.jp/articles/mikeiken-portfolio-hyoukasarenai-riyuu/": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
    "position": 5.0
+  },
+  "https://skill-compass.jp/articles/kyufukin-fushikyu/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 6.0
+  },
+  "https://skill-compass.jp/articles/rental-server-tsukaikata-shoshinsha/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 6.0
   },
   "https://skill-compass.jp/articles/programming-school-kyufukin-heiyo-agent/": {
    "clicks": 0.0,
@@ -889,17 +1189,23 @@
    "ctr": 0.0,
    "position": 8.0
   },
+  "https://skill-compass.jp/tools/kyufukin-school/raretech/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 8.0
+  },
   "https://skill-compass.jp/category/fukugyo/": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
    "position": 9.0
   },
-  "https://skill-compass.jp/articles/linux-shoshinsha-benkyou-houhou/": {
+  "https://skill-compass.jp/tools/kyufukin-school/samurai/": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
-   "position": 10.0
+   "position": 9.0
   },
   "https://skill-compass.jp/tools/it-shokushu-shindan/": {
    "clicks": 0.0,
@@ -907,11 +1213,11 @@
    "ctr": 0.0,
    "position": 10.0
   },
-  "https://skill-compass.jp/articles/engineer-tenshoku-full-remote/": {
+  "https://skill-compass.jp/tools/kyufukin-school/runteq/": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
-   "position": 11.0
+   "position": 23.0
   },
   "https://skill-compass.jp/articles/kredo-hyouban/": {
    "clicks": 0.0,
@@ -931,6 +1237,12 @@
    "ctr": 0.0,
    "position": 40.0
   },
+  "https://skill-compass.jp/tools/kyufukin-school/coachtech/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 41.0
+  },
   "https://skill-compass.jp/articles/freelance-engineer-mikeiken-anken/": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -942,6 +1254,24 @@
    "impressions": 1.0,
    "ctr": 0.0,
    "position": 50.0
+  },
+  "https://skill-compass.jp/articles/yayoi-moneyforward-hikaku/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 52.0
+  },
+  "https://skill-compass.jp/articles/koujou-engineer-tenshoku/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 57.0
+  },
+  "https://skill-compass.jp/articles/kyufukin-tsuika-kyufu-kigen/": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 63.0
   },
   "https://skill-compass.jp/ad-policy/": {
    "clicks": 0.0,

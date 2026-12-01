@@ -26,6 +26,22 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
+- keyword: canva 無料 有料 違い
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: canva デザイン 勉強
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: 教育訓練給付金 支給要件照会
   intent: informational
   category: school
@@ -42,10 +58,42 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
+- keyword: canva 仕事にする
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 12000.0
+  status: queued
+  boost: 2.0
+  source: google-suggest
+- keyword: canva 使い方 初心者
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 6000.0
+  status: queued
+  boost: 2.0
+  source: google-suggest
 - keyword: ブログ 確定申告 経費
   intent: informational
   category: fukugyo
   program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva インスタ 投稿 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva チラシ 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
   score: 4500.0
   status: queued
   boost: 1.5
