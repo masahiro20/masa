@@ -2,22 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: runteq 給付金
-  intent: transactional
-  category: school
-  program: school-runteq-claude
-  score: 105000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: webmarks 評判
-  intent: commercial
-  category: school
-  program: school-general
-  score: 90000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: coachtech 給付金
   intent: commercial
   category: school
@@ -41,14 +25,6 @@ keywords:
   score: 90000.0
   status: queued
   boost: 1.5
-  source: google-suggest
-- keyword: myvision aiキャリア診断
-  intent: transactional
-  category: career
-  program: career-myvision
-  score: 60000.0
-  status: queued
-  boost: 3.0
   source: google-suggest
 - keyword: canva デジタルハリウッド
   intent: transactional
@@ -275,6 +251,15 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: runteq-claude-code-course
+- keyword: webmarks 評判
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: webmarks-hyouban
 - keyword: tech mentor 評判
   intent: commercial
   category: school
@@ -1832,6 +1817,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事seisei-ai-school-hikaku・seisei-ai-manabikata-shoshinsha-shakaijinと検索意図が重複
+- keyword: runteq 給付金
+  intent: transactional
+  category: school
+  program: school-runteq-claude
+  score: 105000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 既存記事runteq-hyoubanと検索意図が重複（給付金の条件・実質負担を詳しく扱い済み）
 - keyword: 35歳 未経験 エンジニア転職
   intent: commercial
   category: career
@@ -1872,6 +1867,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事seisei-ai-school-hikaku・seisei-ai-school-hojokinと検索意図が重複
+- keyword: myvision aiキャリア診断
+  intent: transactional
+  category: career
+  program: career-myvision
+  score: 60000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイトでAIキャリア診断の機能・内容を確認できず（登録画面と利用規約のみ公開）、根拠のある記事が書けないため
 - keyword: 高卒 転職エージェント line
   intent: commercial
   category: career
