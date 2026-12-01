@@ -75,3 +75,35 @@ candidates:
   status: retry
   reason: https://bgagent.jp/reskilling が404で開けなかった（経産省の一覧のURLは末尾が途切れており、公式ページの場所を確かめられない）
   checked: '2026-11-30'
+- name: アドバンスクール
+  url: https://advan-school.jp/reskilling/
+  status: added
+  checked: '2026-12-01'
+- name: ソフトキャンパス
+  url: https://softcampus.co.jp/reskilling
+  status: added
+  checked: '2026-12-01'
+- name: Ms.Engineer
+  url: https://ms-engineer.jp/
+  status: added
+  checked: '2026-12-01'
+- name: ウズウズカレッジ（CCNA・LinuC）
+  url: https://uzuz-college.jp/ccna/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（ネットワーク・サーバー資格）
+- name: ネットワークアカデミー
+  url: https://www.networkacademy.jp/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（資格取得・eラーニング）
+- name: VRプロフェッショナルアカデミー
+  url: https://vracademy.jp/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（XRエンジニア）
+- name: Effecters
+  url: https://effecters.co.jp/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（WEBデザイン・企画マーケティング）
+- name: TOMAP（zero-plus）
+  url: https://zero-plus.io/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（企画・設計から実装）
