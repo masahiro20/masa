@@ -31,17 +31,19 @@ keywords:
   category: school
   program: school-general
   score: 90000.0
-  status: queued
+  status: rejected
   boost: 1.5
   source: google-suggest
+  reason: スクールのページ（/tools/kyufukin-school/<id>/）で受けるため記事にしない（共食いを避ける）
 - keyword: テックキャンプ 給付金
   intent: commercial
   category: school
   program: school-general
   score: 90000.0
-  status: queued
+  status: rejected
   boost: 1.5
   source: google-suggest
+  reason: スクールのページ（/tools/kyufukin-school/<id>/）で受けるため記事にしない（共食いを避ける）
 - keyword: famm スクール 評判
   intent: commercial
   category: school
@@ -73,6 +75,38 @@ keywords:
   score: 34620.0
   status: queued
   boost: 3.0
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 条件 年齢
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 25000.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: リスキリング補助金 いくら
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 25000.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 条件 雇用保険
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 20000.0
+  status: queued
+  boost: 2.0
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 追加給付 条件
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 20000.0
+  status: queued
+  boost: 2.0
   source: google-suggest
 - keyword: canva 無料 有料 違い
   intent: commercial
@@ -176,7 +210,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: lpic 勉強時間 目安
   intent: informational
@@ -184,7 +218,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: 応用情報 勉強時間 社会人
   intent: informational
@@ -192,7 +226,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: 情報セキュリティマネジメント 勉強時間 itパスポート
   intent: informational
@@ -200,7 +234,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: itパスポート 勉強 何日
   intent: informational
@@ -208,7 +242,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: itパスポート 意味ない
   intent: informational
@@ -216,7 +250,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: 基本情報技術者 独学 勉強時間
   intent: informational
@@ -224,7 +258,7 @@ keywords:
   program: learning-books
   score: 300.0
   status: queued
-  boost: 1.5
+  boost: 1.0
   source: google-suggest
 - keyword: セキュリティエンジニア 未経験 勉強 何から
   intent: informational
@@ -232,6 +266,7 @@ keywords:
   program: learning-books
   score: 200.0
   status: queued
+  boost: 1.0
 - keyword: プログラミングスクール ローン 分割 審査
   intent: commercial
   category: school
