@@ -2,6 +2,30 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: 第二新卒エージェントneo 知恵袋
+  intent: transactional
+  category: career
+  program: career-daini-neo
+  score: 270000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: バイテック 生成ai
+  intent: transactional
+  category: school
+  program: school-bytech-genai
+  score: 225000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: アットプロジン 評判
+  intent: transactional
+  category: career
+  program: career-projin
+  score: 195000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: coachtech 給付金
   intent: commercial
   category: school
@@ -25,6 +49,30 @@ keywords:
   score: 90000.0
   status: queued
   boost: 1.5
+  source: google-suggest
+- keyword: fjord boot camp
+  intent: transactional
+  category: school
+  program: school-fjord
+  score: 50000.0
+  status: queued
+  boost: 2.0
+  source: google-suggest
+- keyword: dmm 生成ai camp 評判
+  intent: transactional
+  category: school
+  program: school-dmm-genai
+  score: 34620.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: dmm 生成ai camp 無料セミナー
+  intent: transactional
+  category: school
+  program: school-dmm-genai
+  score: 34620.0
+  status: queued
+  boost: 3.0
   source: google-suggest
 - keyword: canva 無料 有料 違い
   intent: commercial
@@ -1692,6 +1740,13 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: web-seisaku-fukugyo-kasegenai
+- keyword: 独自ドメイン 取り方 初心者 おすすめ
+  intent: transactional
+  category: tools
+  program: tools-domain
+  score: 1500.0
+  status: published
+  slug: dokuji-domain-torikata-shoshinsha
 - keyword: web制作 副業 案件
   intent: commercial
   category: fukugyo
@@ -1801,13 +1856,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: mikeiken-engineer-tenshoku-shikaku
-- keyword: 独自ドメイン 取り方 初心者 おすすめ
-  intent: transactional
-  category: tools
-  program: tools-domain
-  score: 300.0
-  status: published
-  slug: dokuji-domain-torikata-shoshinsha
 - keyword: プログラミングスクール オンライン 注意点 デメリット
   intent: commercial
   category: school
