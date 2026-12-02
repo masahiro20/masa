@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: dmm 生成ai camp 評判
-  intent: transactional
-  category: school
-  program: school-dmm-genai
-  score: 34620.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: dmm 生成ai camp 無料セミナー
   intent: transactional
   category: school
@@ -869,6 +861,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: c-gengo-kumikomi-muzukashii
+- keyword: dmm 生成ai camp 評判
+  intent: transactional
+  category: school
+  program: school-dmm-genai
+  score: 34620.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: dmm-seisei-ai-camp-hyouban
 - keyword: 会社員 副業 Web制作 始め方 手順
   intent: commercial
   category: tools
