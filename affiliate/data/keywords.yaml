@@ -2,22 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: バイテック 生成ai
-  intent: transactional
-  category: school
-  program: school-bytech-genai
-  score: 225000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: アットプロジン 評判
-  intent: transactional
-  category: career
-  program: career-projin
-  score: 195000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: famm スクール 評判
   intent: commercial
   category: school
@@ -25,14 +9,6 @@ keywords:
   score: 90000.0
   status: queued
   boost: 1.5
-  source: google-suggest
-- keyword: fjord boot camp
-  intent: transactional
-  category: school
-  program: school-fjord
-  score: 50000.0
-  status: queued
-  boost: 2.0
   source: google-suggest
 - keyword: dmm 生成ai camp 評判
   intent: transactional
@@ -680,6 +656,15 @@ keywords:
   score: 60000.0
   status: published
   slug: programming-school-choice-for-workers
+- keyword: fjord boot camp
+  intent: transactional
+  category: school
+  program: school-fjord
+  score: 50000.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: fjord-boot-camp
 - keyword: ai駆動開発協会 とは
   intent: transactional
   category: learning
@@ -1884,6 +1869,16 @@ keywords:
   source: search-console
   issues:
   - 既存記事programming-school-taimen-online-chigaiと検索意図が重複
+- keyword: バイテック 生成ai
+  intent: transactional
+  category: school
+  program: school-bytech-genai
+  score: 225000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 既存記事bytech-hyoubanと検索意図が重複（バイテックAIスクールの生成AIコース・料金を扱い済み）
 - keyword: ユニゾンキャリア 未経験
   intent: transactional
   category: career
@@ -1894,6 +1889,16 @@ keywords:
   source: google-suggest
   issues:
   - 公式サイトに接続できず未経験向け支援の内容を確認できない。既存記事unison-career-kuchikomi・mikeiken-engineer-tenshoku-agent-how-to-useと意図も近い
+- keyword: アットプロジン 評判
+  intent: transactional
+  category: career
+  program: career-projin
+  score: 195000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイトを特定・確認できず（第三者サイトの情報のみ）、根拠のある記事が書けないため
 - keyword: ai駆動開発 スクール
   intent: transactional
   category: school
