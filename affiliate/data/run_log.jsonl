@@ -237,3 +237,4 @@
 {"ts": "2026-12-02T03:48:10+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["バイテック 生成ai"], "errors": ["既存記事bytech-hyoubanと検索意図が重複（バイテックAIスクールの生成AIコース・料金を扱い済み）"]}
 {"ts": "2026-12-02T03:49:45+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["アットプロジン 評判"], "errors": ["公式サイトを特定・確認できず（第三者サイトの情報のみ）、根拠のある記事が書けないため"]}
 {"ts": "2026-12-02T03:51:50+00:00", "source": "routine", "published": ["fjord-boot-camp"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-02T09:51:10+00:00", "source": "routine", "published": ["famm-school-hyouban"], "refreshed": [], "rejected": [], "errors": []}
