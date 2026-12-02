@@ -89,16 +89,19 @@ candidates:
   checked: '2026-12-01'
 - name: ウズウズカレッジ（CCNA・LinuC）
   url: https://uzuz-college.jp/ccna/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（ネットワーク・サーバー資格）
+  status: retry
+  reason: CCNAコースのページに給付金・補助金の記載なし。リスキリングのページ（/ref/c/uzc_corp/reskilling/）は本文が読めなかった
+  checked: '2026-12-02'
 - name: ネットワークアカデミー
   url: https://www.networkacademy.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（資格取得・eラーニング）
+  status: skipped
+  reason: 公式ページに「経産省リスキリング事業の新規申込の受付は終了」と明記。教育訓練給付金は引き続き案内とあるが、対象講座と給付の種類が書かれていない
+  checked: '2026-12-02'
 - name: VRプロフェッショナルアカデミー
   url: https://vracademy.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（XRエンジニア）
+  status: skipped
+  reason: リスキリング事業の対象は「2026年4月開講」の5コースと書かれ、現在の受付を確かめられない（通学コースの次の開講は2027年4月と表示）。受付が書かれたら足す
+  checked: '2026-12-02'
 - name: Effecters
   url: https://effecters.co.jp/
   status: todo
@@ -107,3 +110,19 @@ candidates:
   url: https://zero-plus.io/
   status: todo
   reason: 経産省の事業開始事業者一覧に掲載（企画・設計から実装）
+- name: ソルパートナー
+  url: https://sol-partner.co.jp/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+- name: NEXT LEVEL
+  url: https://nextlevel.tokyo/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+- name: TGCリスキリング
+  url: https://tgc-reskilling.com/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+- name: アビルドC
+  url: https://abuild-c.com/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
