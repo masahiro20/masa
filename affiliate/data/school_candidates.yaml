@@ -5,13 +5,13 @@ candidates:
 - name: Winスクール
   url: https://www.winschool.jp/
   status: retry
-  reason: 2026-11-26 は公式サイトが503で開けなかった（A8で提携申請中）
-  checked: '2026-11-26'
+  reason: 2026-12-03 も公式サイトに接続できなかった（接続がリセットされた）
+  checked: '2026-12-03'
 - name: KENスクール
   url: https://www.kenschool.jp/
   status: retry
-  reason: 2026-11-26 は公式サイトが開けなかった
-  checked: '2026-11-26'
+  reason: 2026-12-03 も公式サイトに接続できなかった（プロキシが502を返した）
+  checked: '2026-12-03'
 - name: DMM WEBCAMP
   url: https://teracam.jp/
   status: skipped
@@ -104,12 +104,13 @@ candidates:
   checked: '2026-12-02'
 - name: Effecters
   url: https://effecters.co.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（WEBデザイン・企画マーケティング）
+  status: skipped
+  reason: 公式サイトは会社紹介のページで、リスキリング事業に採択された（2024年8月）というお知らせのみ。対象講座・条件が書かれていない
+  checked: '2026-12-03'
 - name: TOMAP（zero-plus）
   url: https://zero-plus.io/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（企画・設計から実装）
+  status: added
+  checked: '2026-12-03'
 - name: ソルパートナー
   url: https://sol-partner.co.jp/
   status: todo
