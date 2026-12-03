@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 3.0
   source: google-suggest
-- keyword: 専門実践教育訓練給付金 条件 年齢
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 25000.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: リスキリング補助金 いくら
   intent: informational
   category: school
@@ -948,6 +940,15 @@ keywords:
   score: 30000.0
   status: published
   slug: 30dai-mikeiken-engineer-tenshoku-genjitsu
+- keyword: 専門実践教育訓練給付金 条件 年齢
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 25000.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: senmon-jissen-kyufukin-nenrei
 - keyword: レンタルサーバー 使い方 初心者
   intent: informational
   category: tools
