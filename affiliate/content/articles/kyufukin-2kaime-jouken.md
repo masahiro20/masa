@@ -16,9 +16,10 @@ programs:
 - school-kyufukin
 - career-coaching
 published: '2026-11-12'
-updated: '2026-11-12'
+updated: '2026-12-03'
 origin: ai
 editor_score: null
+voice: 2
 sources:
 - title: 一般教育訓練の「教育訓練給付金」のご案内｜ハローワークインターネットサービス
   url: https://www.hellowork.mhlw.go.jp/doc/kyouiku_kyufu.pdf
@@ -39,6 +40,8 @@ sources:
 :::
 
 ## 2回目に必要な2つの「3年」の条件
+
+「3年」が2つ出てくるので、混乱するのは自然なことです。ゆっくり一つずつ見ていきましょう。
 
 2回目の教育訓練給付金を受けるには、次の2つを両方満たす必要があります（一般教育訓練のリーフレットより、2026年11月時点）。
 
