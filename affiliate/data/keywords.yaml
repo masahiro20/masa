@@ -34,22 +34,6 @@ keywords:
   status: queued
   boost: 2.0
   source: google-suggest
-- keyword: canva 無料 有料 違い
-  intent: commercial
-  category: fukugyo
-  program: learning-canva
-  score: 18000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: canva デザイン 勉強
-  intent: commercial
-  category: fukugyo
-  program: learning-canva
-  score: 18000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: 教育訓練給付金 支給要件照会
   intent: informational
   category: school
@@ -1053,6 +1037,15 @@ keywords:
   score: 20000.0
   status: published
   slug: eigo-programming-douji-manabu
+- keyword: canva デザイン 勉強
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: canva-design-benkyou
 - keyword: メーカー 転職 難しい
   intent: informational
   category: career
@@ -2171,6 +2164,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）
+- keyword: canva 無料 有料 違い
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - Canva公式の料金・機能ページが自動取得を拒否（403）し、料金や無料版との違いを公式情報で確認できないため
 - keyword: リスキリング 教育訓練給付金 併用
   intent: informational
   category: school
