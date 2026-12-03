@@ -242,3 +242,4 @@
 {"ts": "2026-12-03T03:49:48+00:00", "source": "routine", "published": ["senmon-jissen-kyufukin-nenrei"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-03T09:49:49+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 無料 有料 違い"], "errors": ["Canva公式の料金・機能ページが自動取得を拒否（403）し、料金や無料版との違いを公式情報で確認できないため"]}
 {"ts": "2026-12-03T09:51:28+00:00", "source": "routine", "published": ["canva-design-benkyou"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-03T21:49:19+00:00", "source": "routine", "published": ["dmm-seisei-ai-camp-muryou-seminar"], "refreshed": [], "rejected": [], "errors": []}
