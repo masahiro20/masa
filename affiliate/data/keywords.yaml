@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 オンライン講座
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: canva インスタ 投稿 作り方
   intent: informational
   category: fukugyo
@@ -1021,6 +1013,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練給付金 オンライン講座
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-online-kouza
 - keyword: 教育訓練給付金 支給要件照会
   intent: informational
   category: school
