@@ -10,22 +10,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: canva 使い方 初心者
-  intent: informational
-  category: fukugyo
-  program: learning-canva
-  score: 6000.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
-- keyword: ブログ 確定申告 経費
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: canva インスタ 投稿 作り方
   intent: informational
   category: fukugyo
@@ -1488,6 +1472,15 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
+- keyword: ブログ 確定申告 経費
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: blog-kakutei-shinkoku-keihi
 - keyword: ブログ 確定申告 いくらから
   intent: informational
   category: fukugyo
@@ -2263,6 +2256,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事programming-school-kyufukin-conditionsと検索意図が重複
+- keyword: canva 使い方 初心者
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 6000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - Canva公式のヘルプ・使い方ページが自動取得を拒否（403）し操作手順を公式情報で確認できないため。学び方は既存記事canva-design-benkyouで扱い済み
 - keyword: リスキリング 補助金 いつまで
   intent: informational
   category: school
