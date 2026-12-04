@@ -33,8 +33,8 @@ candidates:
 - name: WorX
   url: https://worx.jp/
   status: retry
-  reason: 2026-11-27 は公式サイトが403で開けなかった（経産省の事業開始事業者一覧には開始済と掲載）
-  checked: '2026-11-27'
+  reason: 2026-12-04 も公式サイトが403（Cloudflareの確認画面）で開けなかった
+  checked: '2026-12-04'
 - name: コードキャンプ
   url: https://codecamp.jp/
   status: retry
@@ -113,16 +113,18 @@ candidates:
   checked: '2026-12-03'
 - name: ソルパートナー
   url: https://sol-partner.co.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+  status: skipped
+  reason: 経産省リスキリング事業のプログラムと書かれているが、受講料は0円（転職支援型）で、補助の対象となる受講料・給付額の記載がない
+  checked: '2026-12-04'
 - name: NEXT LEVEL
   url: https://nextlevel.tokyo/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+  status: skipped
+  reason: 英語学習サービスの会社で、IT・AI・Webの講座が確かめられない
+  checked: '2026-12-04'
 - name: TGCリスキリング
   url: https://tgc-reskilling.com/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+  status: added
+  checked: '2026-12-04'
 - name: アビルドC
   url: https://abuild-c.com/
   status: todo
