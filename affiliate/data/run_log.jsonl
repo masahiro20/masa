@@ -243,3 +243,8 @@
 {"ts": "2026-12-03T09:49:49+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 無料 有料 違い"], "errors": ["Canva公式の料金・機能ページが自動取得を拒否（403）し、料金や無料版との違いを公式情報で確認できないため"]}
 {"ts": "2026-12-03T09:51:28+00:00", "source": "routine", "published": ["canva-design-benkyou"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-03T21:49:19+00:00", "source": "routine", "published": ["dmm-seisei-ai-camp-muryou-seminar"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-04T03:48:24+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 仕事にする"], "errors": ["既存記事canva-fukugyo-shoshinshaと検索意図が重複（Canvaを仕事にする方法・仕事の種類・始め方を扱い済み）"]}
+{"ts": "2026-12-04T03:48:36+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["リスキリング補助金 いくら"], "errors": ["既存記事reskilling-hojokin-kojin-hikakuと検索意図が重複（補助の金額・上限を比較済み）"]}
+{"ts": "2026-12-04T03:48:53+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["専門実践教育訓練給付金 条件 雇用保険"], "errors": ["既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）"]}
+{"ts": "2026-12-04T03:49:03+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["専門実践教育訓練給付金 追加給付 条件"], "errors": ["既存記事kyufukin-tsuika-kyufu-kigenと検索意図が重複（追加給付の条件・申請のタイミングを扱い済み）"]}
+{"ts": "2026-12-04T03:50:37+00:00", "source": "routine", "published": ["kyufukin-shikyu-youken-shoukai"], "refreshed": [], "rejected": [], "errors": []}

@@ -2,38 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: リスキリング補助金 いくら
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 25000.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
-- keyword: 専門実践教育訓練給付金 条件 雇用保険
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 20000.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
-- keyword: 専門実践教育訓練給付金 追加給付 条件
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 20000.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
-- keyword: 教育訓練給付金 支給要件照会
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 オンライン講座
   intent: informational
   category: school
@@ -41,14 +9,6 @@ keywords:
   score: 15000.0
   status: queued
   boost: 1.5
-  source: google-suggest
-- keyword: canva 仕事にする
-  intent: commercial
-  category: fukugyo
-  program: learning-canva
-  score: 12000.0
-  status: queued
-  boost: 2.0
   source: google-suggest
 - keyword: canva 使い方 初心者
   intent: informational
@@ -1077,6 +1037,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練給付金 支給要件照会
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-shikyu-youken-shoukai
 - keyword: 教育訓練給付金 確定申告
   intent: informational
   category: school
@@ -2125,6 +2094,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kredo-it-ryugaku-hyouban・eigo-programming-schoolと検索意図が重複
+- keyword: リスキリング補助金 いくら
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 25000.0
+  status: rejected
+  boost: 2.5
+  source: google-suggest
+  issues:
+  - 既存記事reskilling-hojokin-kojin-hikakuと検索意図が重複（補助の金額・上限を比較済み）
 - keyword: conoha wing 解約
   intent: informational
   category: tools
@@ -2165,6 +2144,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）
+- keyword: 専門実践教育訓練給付金 追加給付 条件
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 20000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事kyufukin-tsuika-kyufu-kigenと検索意図が重複（追加給付の条件・申請のタイミングを扱い済み）
+- keyword: 専門実践教育訓練給付金 条件 雇用保険
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 20000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）
 - keyword: canva 無料 有料 違い
   intent: commercial
   category: fukugyo
@@ -2195,6 +2194,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事claude-code-tsukaikata・claude-code-fukugyoと検索意図が重複
+- keyword: canva 仕事にする
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 12000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事canva-fukugyo-shoshinshaと検索意図が重複（Canvaを仕事にする方法・仕事の種類・始め方を扱い済み）
 - keyword: キャリアコーチング 高い
   intent: commercial
   category: career
