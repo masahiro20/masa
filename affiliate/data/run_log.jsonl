@@ -251,3 +251,4 @@
 {"ts": "2026-12-04T09:48:19+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 使い方 初心者"], "errors": ["Canva公式のヘルプ・使い方ページが自動取得を拒否（403）し操作手順を公式情報で確認できないため。学び方は既存記事canva-design-benkyouで扱い済み"]}
 {"ts": "2026-12-04T09:49:25+00:00", "source": "routine", "published": ["blog-kakutei-shinkoku-keihi"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-04T21:49:22+00:00", "source": "routine", "published": ["kyufukin-online-kouza"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-05T03:50:18+00:00", "source": "routine", "published": ["canva-insta-toukou-tsukurikata"], "refreshed": [], "rejected": [], "errors": []}
