@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: 副業 確定申告 ソフト 無料
-  intent: transactional
-  category: fukugyo
-  program: tools-accounting-yayoi
-  score: 3000.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
 - keyword: 弥生 青色申告 初心者
   intent: commercial
   category: tools
@@ -1499,6 +1491,15 @@ keywords:
   score: 4000.0
   status: published
   slug: mukiteiru-shigoto-wakaranai-shindan
+- keyword: 副業 確定申告 ソフト 無料
+  intent: transactional
+  category: fukugyo
+  program: tools-accounting-yayoi
+  score: 3000.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: fukugyo-kakutei-shinkoku-soft-muryou
 - keyword: webデザイナー 主婦 未経験
   intent: commercial
   category: fukugyo
