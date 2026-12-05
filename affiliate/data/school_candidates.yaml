@@ -38,8 +38,8 @@ candidates:
 - name: コードキャンプ
   url: https://codecamp.jp/
   status: retry
-  reason: 個人向けページ（https://codecamp.jp/personal）のコース一覧に「補助金 対象」と表示があるが、どの制度かを説明するページ（zendesk）が403で開けなかった。制度名が確かめられたら足す
-  checked: '2026-11-28'
+  reason: 2026-12-05 も、個人向けページの「補助金 対象」の説明ページ（zendesk）が403で開けず、制度名を確かめられなかった
+  checked: '2026-12-05'
 - name: テックアイエス（リスキル）
   url: https://techis.jp/re-skill/
   status: added
@@ -127,5 +127,36 @@ candidates:
   checked: '2026-12-04'
 - name: アビルドC
   url: https://abuild-c.com/
+  status: skipped
+  reason: 学生向けの就活塾のサービスで、IT・AI・Webの講座が確かめられない
+  checked: '2026-12-05'
+- name: デイトラ
+  url: https://dailytrial.net/reskilling_lp/
+  status: skipped
+  reason: リスキリング転職コースの対象講座（Web制作・Webデザインなど5コース）は確認できたが、公式ページに「リスキリングパッケージの新規受付は終了いたしました」と明記
+  checked: '2026-12-05'
+- name: SHIFT TERAS CAMPUS（リスキリング）
+  url: https://web-camp.io/reskilling/
+  status: retry
+  reason: 2026-12-05 は緊急メンテナンスの表示（503）で本文が読めなかった。経産省の一覧に掲載
+  checked: '2026-12-05'
+- name: テックエリート（StockSun）
+  url: https://stock-sun.com/school/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載
+- name: ライフシフトラボ
+  url: https://lifeshiftlab.jp/tenshoku/
   status: todo
   reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+- name: COMPASS（dxup）
+  url: https://dxup.jp/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（AIマーケティング・Webマーケター）
+- name: ギブリー（tracks）
+  url: https://tracks.run/academy/biz-
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載。URLが途切れているため公式ページの場所を探す
+- name: INDUSTRIAL-X（meiko-career）
+  url: https://meiko-career.jp/lp2/engineer/
+  status: todo
+  reason: 経産省の事業開始事業者一覧に掲載（エンジニア）
