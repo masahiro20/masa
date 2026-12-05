@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: canva インスタ 投稿 作り方
-  intent: informational
-  category: fukugyo
-  program: learning-canva
-  score: 4500.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: canva チラシ 作り方
   intent: informational
   category: fukugyo
@@ -1473,6 +1465,15 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
+- keyword: canva インスタ 投稿 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: canva-insta-toukou-tsukurikata
 - keyword: ブログ 確定申告 経費
   intent: informational
   category: fukugyo
