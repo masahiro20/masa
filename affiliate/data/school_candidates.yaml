@@ -142,21 +142,25 @@ candidates:
   checked: '2026-12-05'
 - name: テックエリート（StockSun）
   url: https://stock-sun.com/school/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載
+  status: retry
+  reason: 2026-12-06 は公式サイトが403（Cloudflareの確認画面）で開けなかった
+  checked: '2026-12-06'
 - name: ライフシフトラボ
   url: https://lifeshiftlab.jp/tenshoku/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。分野は未確認
+  status: skipped
+  reason: 45歳以上の転職支援（マンツーマン転職塾）で、IT・AI・Webの講座が確かめられない。経産省採択事業とあるが補助額の記載なし
+  checked: '2026-12-06'
 - name: COMPASS（dxup）
   url: https://dxup.jp/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（AIマーケティング・Webマーケター）
+  status: added
+  checked: '2026-12-06'
 - name: ギブリー（tracks）
   url: https://tracks.run/academy/biz-
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載。URLが途切れているため公式ページの場所を探す
+  status: skipped
+  reason: 公式サイトは企業向けのHRプラットフォームの紹介で、個人向けの講座・補助の記載が見つからない
+  checked: '2026-12-06'
 - name: INDUSTRIAL-X（meiko-career）
   url: https://meiko-career.jp/lp2/engineer/
-  status: todo
-  reason: 経産省の事業開始事業者一覧に掲載（エンジニア）
+  status: skipped
+  reason: 日本で働く外国人向けのキャリア相談・転職支援のページで、対象講座・料金・補助額の記載がない
+  checked: '2026-12-06'
