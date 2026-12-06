@@ -1,5 +1,5 @@
 ---
-title: 向いてる仕事がわからない人の診断活用法｜厚生労働省job tagと相談先
+title: 向いてる仕事がわからない人の診断｜無料の厚労省job tagの使い方と相談先
 slug: mukiteiru-shigoto-wakaranai-shindan
 description: 向いている仕事がわからず立ち止まっている方へ。向いている仕事がわからないときに使える適職診断として、厚生労働省の職業情報提供サイト job tag の自己診断ツール（職業興味検査・価値観検査・職業適性テストなど）を紹介。診断結果を未経験の職種選びに生かす手順と、結果を相談できる窓口も整理します。
 audience: 向いている仕事がわからず立ち止まっている方へ
@@ -14,7 +14,7 @@ keyword: 未経験 職種 向いている仕事 わからない 診断
 programs:
 - career-coaching
 published: '2026-10-08'
-updated: '2026-11-01'
+updated: '2026-12-06'
 origin: ai
 editor_score: null
 voice: 2

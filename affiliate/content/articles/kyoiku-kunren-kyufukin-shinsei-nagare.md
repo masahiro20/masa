@@ -1,5 +1,5 @@
 ---
-title: 【2026年】教育訓練給付金の申請方法｜必要書類と電子申請・郵送の流れを3種類別に整理
+title: 教育訓練給付金の申請方法｜電子申請・郵送のやり方と必要書類【2026年】
 slug: kyoiku-kunren-kyufukin-shinsei-nagare
 description: 教育訓練給付金の申請をこれから始める方へ。支給申請は原則、修了日の翌日から1か月以内にハローワークへ行います。一般・特定一般・専門実践の3種類別に、受講前の手続き、必要書類、電子申請と郵送の流れ、書類の不備で困らないための準備を公的資料で整理します。
 audience: 教育訓練給付金の申請をこれから始める方へ
@@ -16,7 +16,7 @@ programs:
 - school-kyufukin
 - school-general
 published: '2026-10-14'
-updated: '2026-11-21'
+updated: '2026-12-06'
 origin: ai
 editor_score: null
 voice: 2

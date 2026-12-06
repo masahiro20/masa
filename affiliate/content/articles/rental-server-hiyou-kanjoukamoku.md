@@ -1,5 +1,5 @@
 ---
-title: レンタルサーバー費用の勘定科目は？通信費・支払手数料の選び方と仕訳例
+title: レンタルサーバー・ドメイン代の勘定科目は？通信費か支払手数料か・仕訳例
 slug: rental-server-hiyou-kanjoukamoku
 description: レンタルサーバー代の経理処理に迷う個人事業主へ。レンタルサーバーの利用料や初期費用、ドメイン代の勘定科目は何にすればいいのか。通信費・支払手数料など一般的な科目の考え方、年払いした場合の扱い（短期前払費用）、副業ブログで私用と兼ねる場合の按分まで、国税庁の情報をもとに仕訳例つきで整理します。
 audience: レンタルサーバー代の経理処理に迷う個人事業主へ
@@ -15,7 +15,7 @@ programs:
 - tools-rental-server
 - tools-domain
 published: '2026-10-09'
-updated: '2026-11-01'
+updated: '2026-12-06'
 origin: ai
 editor_score: null
 voice: 2
