@@ -2,6 +2,30 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: 生成ai 資格 おすすめ
+  intent: commercial
+  category: learning
+  program: school-dmm-genai
+  score: 23080.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: chatgpt 資格 試験
+  intent: commercial
+  category: learning
+  program: school-dmm-genai
+  score: 18464.0
+  status: queued
+  boost: 2.0
+  source: google-suggest
+- keyword: canva プロ 無料トライアル
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: フリーランス 確定申告 初めて
   intent: commercial
   category: fukugyo
@@ -9,6 +33,22 @@ keywords:
   score: 15000.0
   status: queued
   boost: 2.5
+  source: google-suggest
+- keyword: chatgpt 仕事 使い方
+  intent: informational
+  category: learning
+  program: school-dmm-genai
+  score: 11540.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: 生成ai パスポート 難易度
+  intent: informational
+  category: learning
+  program: school-dmm-genai
+  score: 9232.0
+  status: queued
+  boost: 2.0
   source: google-suggest
 - keyword: 副業 確定申告 やり方 スマホ
   intent: informational
@@ -22,6 +62,22 @@ keywords:
   intent: informational
   category: fukugyo
   program: tools-accounting
+  score: 7500.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: canva ai 使い方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 7500.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: canva 動画編集 やり方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
   score: 7500.0
   status: queued
   boost: 2.5
