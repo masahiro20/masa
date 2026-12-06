@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 弥生 青色申告 初心者
-  intent: commercial
-  category: tools
-  program: tools-accounting-yayoi
-  score: 1800.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 副業 20万以下 確定申告 したら どうなる
   intent: informational
   category: fukugyo
@@ -1544,6 +1536,15 @@ keywords:
   score: 2000.0
   status: published
   slug: online-course-vs-programming-school
+- keyword: 弥生 青色申告 初心者
+  intent: commercial
+  category: tools
+  program: tools-accounting-yayoi
+  score: 1800.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: yayoi-aoiro-shinkoku-shoshinsha
 - keyword: 教育訓練給付金 パート
   intent: informational
   category: school
