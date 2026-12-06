@@ -2,22 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: クリエイターズジャパン 評判
-  intent: transactional
-  category: fukugyo
-  program: school-creators-japan
-  score: 345000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: デイトラ 評判
-  intent: transactional
-  category: fukugyo
-  program: learning-daytra
-  score: 150000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: デイトラ web制作コース 評判
   intent: transactional
   category: fukugyo
@@ -338,6 +322,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: claude-code-school-osusume
+- keyword: デイトラ 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-daytra
+  score: 150000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: daytra-hyouban
 - keyword: conoha wing エックスサーバー 比較
   intent: transactional
   category: tools
@@ -2016,6 +2009,16 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: mikeiken-engineer-tenshoku-shikaku
+- keyword: クリエイターズジャパン 評判
+  intent: transactional
+  category: fukugyo
+  program: school-creators-japan
+  score: 345000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイト・運営元を確認できず出典を用意できない
 - keyword: プログラミングスクール オンライン 注意点 デメリット
   intent: commercial
   category: school
