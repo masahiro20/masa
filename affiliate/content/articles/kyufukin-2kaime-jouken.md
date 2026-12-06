@@ -1,5 +1,5 @@
 ---
-title: 教育訓練給付金の2回目の条件は？3年ルールと期間の数え方を整理
+title: 教育訓練給付金は2回目も使える？「前回から3年」の条件と数え方を例で整理
 slug: kyufukin-2kaime-jouken
 audience: 教育訓練給付金を2回目も使えるか知りたい方へ
 description: 教育訓練給付金を2回目も使えるか知りたい方へ。2回目に必要な支給要件期間（過去の受講開始日以降で3年以上）、前回の受給から3年以内は支給されないルール、初回だけの特例との違い、退職後の1年以内の条件と適用対象期間の延長を、ハローワークのリーフレットをもとに例つきで整理します。
@@ -16,7 +16,7 @@ programs:
 - school-kyufukin
 - career-coaching
 published: '2026-11-12'
-updated: '2026-12-03'
+updated: '2026-12-06'
 origin: ai
 editor_score: null
 voice: 2

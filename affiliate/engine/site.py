@@ -373,6 +373,16 @@ def build_site(cfg: Config, *, articles: list[Article] | None = None, out_dir: P
     common["tools"] = tools
     common["school_count"] = len(schools)
     targets = money_targets(articles, live_ad_articles(articles, cfg.programs_by_id))
+    # 給付金のガイドの記事では、掲載が終わった案件・未提携の案件の枠を、別ジャンルの広告（replaced_by）ではなく
+    # 「給付金・補助金が使えるスクール一覧」への案内にする（読者の目的は給付金で学ぶことなので、転職エージェントは合わない）
+    school_tool = next((t for t in tools if t.get("schools")), None)
+    pb = cfg.programs_by_id
+    tool_programs = {pid: ({k: v for k, v in p.items() if k != "replaced_by"}
+                           if p.get("replaced_by") and pb.get(p["replaced_by"], {}).get("category") != "school" else p)
+                     for pid, p in pb.items()}
+    tool_target = ({"title": school_tool["title"], "url": f"{base}/tools/{school_tool['slug']}/",
+                    "audience": "3つの質問で、自分が使える給付金・補助金と対象のスクールがわかります（無料）",
+                    "thumb": common["og_image"]} if school_tool else None)
     for a in articles:
         cat = cats.get(a.category, {"name": a.category, "color": "#162238", "slug": a.category})
         save_cover(out_dir / a.url_path / COVER_NAME, title=a.title, category_name=cat["name"],
@@ -381,7 +391,11 @@ def build_site(cfg: Config, *, articles: list[Article] | None = None, out_dir: P
         t = targets.get(a.slug)
         target = ({"title": t.title, "url": f"{base}/{t.url_path}", "audience": t.audience, "thumb": thumb_url(t)}
                   if t else None)
-        body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), cfg.programs_by_id, target)
+        g = guide_of.get(a.slug)
+        if school_tool and g and g["slug"] == school_tool.get("guide_slug"):
+            body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), tool_programs, tool_target)
+        else:
+            body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), cfg.programs_by_id, target)
         body_html, toc = render_markdown(body, cfg.programs_by_id, link_targets)
         url = f"{base}/{a.url_path}"
         write(f"{a.url_path}index.html", env.get_template("article.html").render(

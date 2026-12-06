@@ -1,5 +1,5 @@
 ---
-title: 【2026年】教育訓練給付金の受給資格確認票はどこでもらえる？入手先と提出期限・流れ
+title: 教育訓練給付金の受給資格確認票はどこでもらえる？窓口・ネットでの入手と提出期限
 slug: kyufukin-jukyu-shikaku-kakuninhyo
 audience: 教育訓練給付金の受給資格確認の準備をしている方へ
 description: 教育訓練給付金の受給資格確認の準備をしている方へ。受給資格確認票は、ハローワークの窓口かハローワークインターネットサービスで入手できます。専門実践は受講開始日の2週間前までが期限です。訓練前キャリアコンサルティング、提出書類と提出方法を公式資料で整理します。
@@ -16,7 +16,7 @@ programs:
 - school-kyufukin
 - career-coaching
 published: '2026-11-04'
-updated: '2026-11-21'
+updated: '2026-12-06'
 origin: ai
 editor_score: null
 sources:
