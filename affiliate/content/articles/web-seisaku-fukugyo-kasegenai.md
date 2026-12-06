@@ -167,6 +167,8 @@ SNS用の画像やバナー、チラシ作りなど、Canvaを使った小さな
 
 {{aff:learning-canva}}
 
+{{aff:learning-daytra}}
+
 ## よくある質問
 
 ### Web制作の副業は初心者でも稼げる？

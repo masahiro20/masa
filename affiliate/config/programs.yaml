@@ -76,6 +76,7 @@ programs:
     est_reward_jpy: 10000
     keywords: ["Webデザイン スクール", "Webデザイナー", "Web制作 スクール"]
     cta: "無料カウンセリングで学習プランを相談する"
+    replaced_by: school-fullme   # 未提携の Webデザインスクールの枠は、オンラインのWebデザイン講座 Fullme にする
 
   - id: school-kredo
     name: "Kredo Online（経済産業省のリスキリング補助金の対象スクール）"
@@ -443,6 +444,119 @@ programs:
     cta: "公式サイトを見る"
     hold: true
     # 投資の案件はサイトの方針で扱わない。保管のみ
+
+  - id: school-fullme
+    name: "オンラインデザインスクール Fullme（Webデザインセットコース）"
+    category: school
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964458&p_id=5314&pc_id=14492&pl_id=69412"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964458&p_id=5314&pc_id=14492&pl_id=69412"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964458&p_id=5314&pc_id=14492&pl_id=69632"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964458&p_id=5314&pc_id=14492&pl_id=69632"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://image.moshimo.com/af-img/4976/000000069632.jpg"
+    est_reward_jpy: 13000
+    keywords: ["Webデザイン スクール オンライン", "Webデザイン 講座", "Webデザイナー 未経験 スクール"]
+    cta: "Webデザインセットコースの内容と料金を見る"
+    # 成果はWebデザインセットコースの購入（13,000円）、個別相談の参加は3,000円。キャンセルは否認
+
+  - id: learning-daytra
+    name: "デイトラ（Web制作・Webデザインなどのオンライン講座）"
+    category: fukugyo
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964455&p_id=3554&pc_id=8575&pl_id=51304"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964455&p_id=3554&pc_id=8575&pl_id=51304"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964455&p_id=3554&pc_id=8575&pl_id=51504"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964455&p_id=3554&pc_id=8575&pl_id=51504"
+    banner_height: 540
+    banner_width: 540
+    banner: "https://image.moshimo.com/af-img/2965/000000051504.png"
+    est_reward_jpy: 10000
+    keywords: ["Web制作 独学", "Web制作 副業", "デイトラ", "オンライン講座 Web制作"]
+    cta: "デイトラのコースと料金を見る"
+    # 成果は対象コースのカード決済（単体5,000円・学び放題10,000円）。期待をあおりすぎる宣伝は否認。リスキリング事業の新規受付は終了と公式に記載があるので、補助金の訴求はしない
+
+  - id: learning-moviehacks
+    name: "Movie Hacks（オンライン動画編集講座）"
+    category: fukugyo
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964454&p_id=3541&pc_id=8543&pl_id=50000"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964454&p_id=3541&pc_id=8543&pl_id=50000"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964454&p_id=3541&pc_id=8543&pl_id=53050"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964454&p_id=3541&pc_id=8543&pl_id=53050"
+    banner_height: 353
+    banner_width: 423
+    banner: "https://image.moshimo.com/af-img/1888/000000053050.jpg"
+    est_reward_jpy: 7692
+    keywords: ["動画編集 講座", "動画編集 副業", "ムービーハックス"]
+    cta: "Movie Hacksの講座内容を見る"
+    # 成果は申込後の入金確認。主な対象は20代前半〜50代
+
+  - id: tools-conoha-ai-canvas
+    name: "ConoHa AI Canvas（ブラウザで使えるAI画像生成）"
+    category: tools
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964463&p_id=6331&pc_id=17865&pl_id=81480"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964463&p_id=6331&pc_id=17865&pl_id=81480"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964463&p_id=6331&pc_id=17865&pl_id=81699"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964463&p_id=6331&pc_id=17865&pl_id=81699"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://image.moshimo.com/af-img/1762/000000081699.gif"
+    est_reward_jpy: 500
+    keywords: ["AI 画像生成", "画像生成AI 使い方", "ConoHa AI Canvas"]
+    cta: "ConoHa AI Canvasの料金とプランを見る"
+    # 成果は新規アカウント登録後30日以内のプラン申込（500円〜、プランで変わる）。友達紹介の利用は否認
+
+  - id: career-remoful
+    name: "Remoful（リモートワーク求人の転職支援）"
+    category: career
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5961087&p_id=5870&pc_id=16301&pl_id=75201"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5961087&p_id=5870&pc_id=16301&pl_id=75201"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5961087&p_id=5870&pc_id=16301&pl_id=75333"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5961087&p_id=5870&pc_id=16301&pl_id=75333"
+    banner_height: 452
+    banner_width: 542
+    banner: "https://image.moshimo.com/af-img/1052/000000075333.png"
+    est_reward_jpy: 10000
+    keywords: ["フルリモート 転職", "リモートワーク 求人", "在宅 転職 エンジニア"]
+    cta: "リモートワーク求人の無料面談を見る"
+    # 成果は面談の実施。20〜40代、現年収401万円以上（40代は701万円以上が目安）。IT・デザイナーへの未経験転職は対象外
+
+  - id: learning-satori
+    name: "サトリ（パソコン資格の学び放題・月額330円）"
+    category: learning
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964462&p_id=4879&pc_id=12986&pl_id=64472"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964462&p_id=4879&pc_id=12986&pl_id=64472"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964462&p_id=4879&pc_id=12986&pl_id=65265"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964462&p_id=4879&pc_id=12986&pl_id=65265"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://image.moshimo.com/af-img/4495/000000065265.png"
+    est_reward_jpy: 100
+    keywords: ["MOS 勉強", "パソコン資格"]
+    cta: "サトリの学び放題プランを見る"
+    # 成果は新規会員登録後30日以内の入金（100円）。報酬が低いので積極的には使わない
+
+  - id: taishoku-nerusapo
+    name: "退職代行ネルサポ"
+    category: career
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5964428&p_id=3652&pc_id=8891&pl_id=51319"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5964428&p_id=3652&pc_id=8891&pl_id=51319"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5964428&p_id=3652&pc_id=8891&pl_id=51899"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5964428&p_id=3652&pc_id=8891&pl_id=51899"
+    banner_height: 519
+    banner_width: 800
+    banner: "https://image.moshimo.com/af-img/2897/000000051899.jpg"
+    est_reward_jpy: 0
+    keywords: []
+    cta: "公式サイトを見る"
+    hold: true
+    # 「退職成功率100%」など確かめられない訴求があるため保管のみ（運営者の判断待ち）
 
   - id: learning-books
     name: "技術書・学習書（楽天市場）"

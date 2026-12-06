@@ -2,6 +2,46 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: デイトラ 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-daytra
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: デイトラ web制作コース 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-daytra
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: remoful 評判
+  intent: transactional
+  category: career
+  program: career-remoful
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: ムービーハックス 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-moviehacks
+  score: 115380.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 動画編集 副業 初心者
+  intent: commercial
+  category: fukugyo
+  program: learning-moviehacks
+  score: 76920.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
 - keyword: 生成ai 資格 おすすめ
   intent: commercial
   category: learning
@@ -71,6 +111,22 @@ keywords:
   category: fukugyo
   program: learning-canva
   score: 7500.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: ai 画像生成 サービス 比較
+  intent: commercial
+  category: tools
+  program: tools-conoha-ai-canvas
+  score: 5000.0
+  status: queued
+  boost: 2.5
+  source: google-suggest
+- keyword: conoha ai canvas 使い方
+  intent: informational
+  category: tools
+  program: tools-conoha-ai-canvas
+  score: 2500.0
   status: queued
   boost: 2.5
   source: google-suggest
