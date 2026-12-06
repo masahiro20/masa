@@ -558,6 +558,102 @@ programs:
     hold: true
     # 「退職成功率100%」など確かめられない訴求があるため保管のみ（運営者の判断待ち）
 
+  - id: school-creators-japan
+    name: "クリエイターズジャパン（動画編集スクール）"
+    category: fukugyo
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4D6GHE+4LJQ+60WN6"
+    pixel: "https://www17.a8.net/0.gif?a8mat=4BIK8I+4D6GHE+4LJQ+60WN6"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4D6GHE+4LJQ+5Z6WX"
+    banner_pixel: "https://www13.a8.net/0.gif?a8mat=4BIK8I+4D6GHE+4LJQ+5Z6WX"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www20.a8.net/svt/bgt?aid=261206514264&wid=001&eno=01&mid=s00000021455001004000&mc=1"
+    est_reward_jpy: 23000
+    keywords: ["動画編集 スクール", "動画編集 副業", "クリエイターズジャパン"]
+    cta: "動画編集スクールの内容と料金を見る"
+    # 成果は新規の受講申込（Web申込後30日以内の入金確認）
+
+  - id: learning-smart-goukaku
+    name: "SMART合格講座（スマホで学べる資格の試験対策講座）"
+    category: learning
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4W8BUA+4LOQ+5YJRM"
+    pixel: "https://www19.a8.net/0.gif?a8mat=4BIK8I+4W8BUA+4LOQ+5YJRM"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4W8BUA+4LOQ+6BEQ9"
+    banner_pixel: "https://www16.a8.net/0.gif?a8mat=4BIK8I+4W8BUA+4LOQ+6BEQ9"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www28.a8.net/svt/bgt?aid=261206514296&wid=001&eno=01&mid=s00000021473001061000&mc=1"
+    est_reward_jpy: 3000
+    keywords: ["ITパスポート 講座", "資格 オンライン講座", "基本情報 講座"]
+    cta: "SMART合格講座の対象資格と料金を見る"
+    # 成果は新規購入（講座30%・試験10%）。Web注文後30日以内の入金確認
+
+  - id: learning-hello-pc
+    name: "ハロー！パソコン教室（MOS試験対策オンライン講座）"
+    category: learning
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+59BV5E+5I84+5YRHE"
+    pixel: "https://www14.a8.net/0.gif?a8mat=4BIK8I+59BV5E+5I84+5YRHE"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+59BV5E+5I84+5YZ75"
+    banner_pixel: "https://www11.a8.net/0.gif?a8mat=4BIK8I+59BV5E+5I84+5YZ75"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www24.a8.net/svt/bgt?aid=261206514318&wid=001&eno=01&mid=s00000025690001003000&mc=1"
+    est_reward_jpy: 1500
+    keywords: ["MOS 対策", "MOS 勉強方法", "Excel 資格"]
+    cta: "MOS試験対策講座の内容を見る"
+    # 成果は購入15%、または新規会員登録1,500円
+
+  - id: tools-bunken
+    name: "文賢（文章作成アドバイスツール）"
+    category: tools
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+5CWGS2+3Q2O+HYFLU"
+    pixel: "https://www14.a8.net/0.gif?a8mat=4BIK8I+5CWGS2+3Q2O+HYFLU"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+5CWGS2+3Q2O+HXKQP"
+    banner_pixel: "https://www10.a8.net/0.gif?a8mat=4BIK8I+5CWGS2+3Q2O+HXKQP"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www21.a8.net/svt/bgt?aid=261206514324&wid=001&eno=01&mid=s00000017376003012000&mc=1"
+    est_reward_jpy: 3000
+    keywords: ["文章 推敲 ツール", "ブログ 文章 書き方", "Webライティング"]
+    cta: "文賢の機能と料金を見る"
+    # 成果は14日間の無料トライアル後に有料へ移行し、75日以上続いた場合（3,000円）
+
+  - id: tools-value-ai-writer
+    name: "Value AI Writer（GMOのSEO記事作成AI）"
+    category: tools
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+5FA776+1JUK+1HL85U"
+    pixel: "https://www15.a8.net/0.gif?a8mat=4BIK8I+5FA776+1JUK+1HL85U"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+5FA776+1JUK+1HM30X"
+    banner_pixel: "https://www14.a8.net/0.gif?a8mat=4BIK8I+5FA776+1JUK+1HM30X"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www25.a8.net/svt/bgt?aid=261206514328&wid=001&eno=01&mid=s00000007238009005000&mc=1"
+    est_reward_jpy: 2000
+    keywords: ["AI 記事作成", "ブログ AI ツール", "SEO 記事 AI"]
+    cta: "Value AI Writerのプランを見る"
+    # 成果は有料プラン契約後30日以上継続（40%）
+
+  - id: learning-onsuku
+    name: "オンスク.JP（資格の学び放題）"
+    category: learning
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+53DJ3M+408S+5YRHE"
+    pixel: "https://www12.a8.net/0.gif?a8mat=4BIK8I+53DJ3M+408S+5YRHE"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+53DJ3M+408S+5ZMCH"
+    banner_pixel: "https://www16.a8.net/0.gif?a8mat=4BIK8I+53DJ3M+408S+5ZMCH"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www26.a8.net/svt/bgt?aid=261206514308&wid=001&eno=01&mid=s00000018694001006000&mc=1"
+    est_reward_jpy: 1200
+    keywords: ["資格 学び放題", "ITパスポート 動画講座", "資格 オンライン 安い"]
+    cta: "オンスク.JPの学べる資格と料金を見る"
+    # 成果は新規申込（ライト1,000円・スタンダード1,500円）。30日以内の入金確認
+
   - id: learning-books
     name: "技術書・学習書（楽天市場）"
     category: learning
