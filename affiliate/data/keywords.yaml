@@ -2,26 +2,10 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 社内se転職ナビ 評判
-  intent: transactional
-  category: career
-  program: career-shanai-se
-  score: 230760.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: デイトラ web制作コース 評判
   intent: transactional
   category: fukugyo
   program: learning-daytra
-  score: 150000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: remoful 評判
-  intent: transactional
-  category: career
-  program: career-remoful
   score: 150000.0
   status: queued
   boost: 3.0
@@ -410,6 +394,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: claude-code-school-osusume
+- keyword: remoful 評判
+  intent: transactional
+  category: career
+  program: career-remoful
+  score: 150000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: remoful-hyouban
 - keyword: デイトラ 評判
   intent: transactional
   category: fukugyo
@@ -2117,6 +2110,16 @@ keywords:
   source: search-console
   issues:
   - 既存記事programming-school-taimen-online-chigaiと検索意図が重複
+- keyword: 社内se転職ナビ 評判
+  intent: transactional
+  category: career
+  program: career-shanai-se
+  score: 230760.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 既存記事shanai-se-tenshoku-navi-mikeikenと検索意図が重複
 - keyword: バイテック 生成ai
   intent: transactional
   category: school
