@@ -10,22 +10,6 @@ keywords:
   status: queued
   boost: 3.0
   source: google-suggest
-- keyword: ムービーハックス 評判
-  intent: transactional
-  category: fukugyo
-  program: learning-moviehacks
-  score: 115380.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: 動画編集 副業 初心者
-  intent: commercial
-  category: fukugyo
-  program: learning-moviehacks
-  score: 76920.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: smart合格講座 評判
   intent: transactional
   category: learning
@@ -682,6 +666,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: engineer-jitsumu-2nen-tenshoku
+- keyword: 動画編集 副業 初心者
+  intent: commercial
+  category: fukugyo
+  program: learning-moviehacks
+  score: 76920.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: douga-henshu-fukugyo-shoshinsha
 - keyword: kredo it留学 評判
   intent: transactional
   category: school
@@ -2180,6 +2173,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事seisei-ai-school-hikaku・seisei-ai-manabikata-shoshinsha-shakaijinと検索意図が重複
+- keyword: ムービーハックス 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-moviehacks
+  score: 115380.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイトを確認できず出典を用意できない
 - keyword: runteq 給付金
   intent: transactional
   category: school
