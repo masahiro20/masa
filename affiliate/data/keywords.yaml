@@ -2,6 +2,14 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: 社内se転職ナビ 評判
+  intent: transactional
+  category: career
+  program: career-shanai-se
+  score: 230760.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: デイトラ web制作コース 評判
   intent: transactional
   category: fukugyo
@@ -90,6 +98,46 @@ keywords:
   status: queued
   boost: 2.5
   source: google-suggest
+- keyword: 教育訓練経費等確認書 どこで もらえる
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 教育訓練給付金 受給資格者証 いつ届く
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 教育訓練給付金 支給申請書 書き方
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 教育訓練給付金 振込 いつ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: リスキリング補助金 対象者
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: chatgpt 仕事 使い方
   intent: informational
   category: learning
@@ -138,6 +186,14 @@ keywords:
   status: queued
   boost: 2.5
   source: google-suggest
+- keyword: 生成ai 使い方 仕事
+  intent: informational
+  category: school
+  program: school-dmm-genai
+  score: 6924.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: ai 画像生成 サービス 比較
   intent: commercial
   category: tools
@@ -145,6 +201,38 @@ keywords:
   score: 5000.0
   status: queued
   boost: 2.5
+  source: google-suggest
+- keyword: canva ai 画像 生成
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva ai 動画 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 副業 開業届 いつ
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 副業 確定申告 しなかったら
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
   source: google-suggest
 - keyword: conoha ai canvas 使い方
   intent: informational
