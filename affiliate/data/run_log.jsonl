@@ -258,3 +258,5 @@
 {"ts": "2026-12-06T09:49:47+00:00", "source": "routine", "published": ["freelance-kakutei-shinkoku-hajimete"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-06T21:48:39+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["クリエイターズジャパン 評判"], "errors": ["公式サイト・運営元を確認できず出典を用意できない"]}
 {"ts": "2026-12-06T21:50:30+00:00", "source": "routine", "published": ["daytra-hyouban"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-07T03:48:23+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["社内se転職ナビ 評判"], "errors": ["既存記事shanai-se-tenshoku-navi-mikeikenと検索意図が重複"]}
+{"ts": "2026-12-07T03:50:42+00:00", "source": "routine", "published": ["remoful-hyouban"], "refreshed": [], "rejected": [], "errors": []}
