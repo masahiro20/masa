@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: デイトラ web制作コース 評判
-  intent: transactional
-  category: fukugyo
-  program: learning-daytra
-  score: 150000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: smart合格講座 評判
   intent: transactional
   category: learning
@@ -378,6 +370,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: claude-code-school-osusume
+- keyword: デイトラ web制作コース 評判
+  intent: transactional
+  category: fukugyo
+  program: learning-daytra
+  score: 150000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: daytra-web-seisaku-course-hyouban
 - keyword: remoful 評判
   intent: transactional
   category: career
