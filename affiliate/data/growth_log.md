@@ -38,3 +38,4 @@
 - 2026-12-07: 内部リンク3本（→ kyufukin-daigakuin-jouken〈表示205回・リンク0本〉、tenshoku-agent-mendan-fukusou-online〈表示180回・リンク0本〉、kyufukin-denshi-shinsei-yarikata〈表示188回・リンク3本〉）
 - 2026-12-07: テーマ別ガイドの振り分けを調整（どのガイドにも入っていなかった10記事を、match の追加で3つのガイドへ）
 - 2026-12-07: 提案：書き直し対象（rewrite-next）から voice: 2 の記事を外してほしい。残りの未書き直しは1本のみ
+- 2026-12-07: スクール追加 1校（デジタルハリウッドSTUDIO by LIG：リスキリング事業）。見送り3校（bgagent：リスキリングのページが404／Growthing：完全無料の講座で対象の記載なし／ReCADemy：CAD・BIMでIT系ではない）。経産省PDFから新しい候補を探して確認
