@@ -178,3 +178,21 @@ candidates:
   status: skipped
   reason: 対象はCAD・BIMの講座でIT・Web・AI系ではないため、この一覧には載せない
   checked: '2026-12-07'
+- name: MySTAR（よつば商事）
+  url: https://mystar-official.com/
+  status: added
+  checked: '2026-12-08'
+- name: デジタルハリウッドSTUDIO仙台（メディアステーション）
+  url: https://school.dhw.co.jp/school/sendai/blog/reskiling_program.html
+  status: added
+  checked: '2026-12-08'
+- name: Find me!（Zealox）
+  url: https://findme-school.com/subsidy/
+  status: retry
+  reason: 2026-12-08 は公式サイトの「リスキリングを通じたキャリアアップ支援事業」のページが開けたが、本文が画像表示で文字として読めず、対象コース・条件を確かめられなかった
+  checked: '2026-12-08'
+- name: SHElikes（SHE）
+  url: https://shelikes.jp/
+  status: retry
+  reason: 2026-12-08 は公式サイトのトップのタイトルに補助金の記載があるが、本文が読めず（リスキリング用ページは404）、対象コースを確かめられなかった
+  checked: '2026-12-08'
