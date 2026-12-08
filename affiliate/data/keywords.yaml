@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: value ai writer 評判
-  intent: transactional
-  category: tools
-  program: tools-value-ai-writer
-  score: 25000.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: 生成ai 資格 おすすめ
   intent: commercial
   category: learning
@@ -1083,6 +1075,15 @@ keywords:
   score: 30000.0
   status: published
   slug: 30dai-mikeiken-engineer-tenshoku-genjitsu
+- keyword: value ai writer 評判
+  intent: transactional
+  category: tools
+  program: tools-value-ai-writer
+  score: 25000.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: value-ai-writer-hyouban
 - keyword: 専門実践教育訓練給付金 条件 年齢
   intent: informational
   category: school
