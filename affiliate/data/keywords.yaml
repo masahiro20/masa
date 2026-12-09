@@ -10,22 +10,6 @@ keywords:
   status: queued
   boost: 2.0
   source: google-suggest
-- keyword: canva プロ 無料トライアル
-  intent: commercial
-  category: fukugyo
-  program: learning-canva
-  score: 18000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
-- keyword: オンスク.jp 評判
-  intent: transactional
-  category: learning
-  program: learning-onsuku
-  score: 15000.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: 教育訓練経費等確認書 どこで もらえる
   intent: informational
   category: school
@@ -1237,6 +1221,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: オンスク.jp 評判
+  intent: transactional
+  category: learning
+  program: learning-onsuku
+  score: 15000.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: onsuku-jp-hyouban
 - keyword: フリーランス 確定申告 初めて
   intent: commercial
   category: fukugyo
@@ -2457,6 +2450,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）
+- keyword: canva プロ 無料トライアル
+  intent: commercial
+  category: fukugyo
+  program: learning-canva
+  score: 18000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - canva.comが403で公式の無料トライアル条件を確認できない
 - keyword: canva 無料 有料 違い
   intent: commercial
   category: fukugyo
