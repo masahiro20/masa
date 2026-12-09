@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 2.0
   source: google-suggest
-- keyword: 教育訓練経費等確認書 どこで もらえる
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 受給資格者証 いつ届く
   intent: informational
   category: school
@@ -1221,6 +1213,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練経費等確認書 どこで もらえる
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyoiku-kunren-keihi-kakuninsho
 - keyword: オンスク.jp 評判
   intent: transactional
   category: learning
