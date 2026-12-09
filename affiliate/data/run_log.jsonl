@@ -267,3 +267,5 @@
 {"ts": "2026-12-08T09:49:13+00:00", "source": "routine", "published": ["bunken-hyouban"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-08T21:48:44+00:00", "source": "routine", "published": ["value-ai-writer-hyouban"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-09T03:48:54+00:00", "source": "routine", "published": ["seisei-ai-shikaku-osusume"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-09T09:48:23+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva プロ 無料トライアル"], "errors": ["canva.comが403で公式の無料トライアル条件を確認できない"]}
+{"ts": "2026-12-09T09:50:09+00:00", "source": "routine", "published": ["onsuku-jp-hyouban"], "refreshed": [], "rejected": [], "errors": []}
