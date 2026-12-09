@@ -89,9 +89,9 @@ candidates:
   checked: '2026-12-01'
 - name: ウズウズカレッジ（CCNA・LinuC）
   url: https://uzuz-college.jp/ccna/
-  status: retry
-  reason: CCNAコースのページに給付金・補助金の記載なし。リスキリングのページ（/ref/c/uzc_corp/reskilling/）は本文が読めなかった
-  checked: '2026-12-02'
+  status: skipped
+  reason: CCNA・LinuCコースの公式ページにリスキリング事業や給付金の記載がない（コース・就職支援のページのみ）
+  checked: '2026-12-09'
 - name: ネットワークアカデミー
   url: https://www.networkacademy.jp/
   status: skipped
@@ -196,3 +196,11 @@ candidates:
   status: retry
   reason: 2026-12-08 は公式サイトのトップのタイトルに補助金の記載があるが、本文が読めず（リスキリング用ページは404）、対象コースを確かめられなかった
   checked: '2026-12-08'
+- name: シゴトAI（GFS Education）
+  url: https://shigoto-ai.com/introduction
+  status: added
+  checked: '2026-12-09'
+- name: デジタルハリウッドSTUDIO姫路（エスティー・クリエイティブ）
+  url: https://www.dhw-himeji.com/
+  status: added
+  checked: '2026-12-09'
