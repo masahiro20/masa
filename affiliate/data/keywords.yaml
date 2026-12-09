@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 生成ai 資格 おすすめ
-  intent: commercial
-  category: learning
-  program: school-dmm-genai
-  score: 23080.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: chatgpt 資格 試験
   intent: commercial
   category: learning
@@ -1181,6 +1173,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: rental-server-hiyou-kanjoukamoku
+- keyword: 生成ai 資格 おすすめ
+  intent: commercial
+  category: learning
+  program: school-dmm-genai
+  score: 23080.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: seisei-ai-shikaku-osusume
 - keyword: 弥生 マネーフォワード 比較 個人事業主
   intent: transactional
   category: tools
