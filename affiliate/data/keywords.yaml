@@ -58,14 +58,6 @@ keywords:
   status: queued
   boost: 2.0
   source: google-suggest
-- keyword: 副業 確定申告 やり方 スマホ
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 7500.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: 副業 確定申告 やり方 わからない
   intent: informational
   category: fukugyo
@@ -1585,6 +1577,15 @@ keywords:
   score: 8000.0
   status: published
   slug: seisei-ai-oyako-manabu-houhou
+- keyword: 副業 確定申告 やり方 スマホ
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 7500.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: fukugyo-kakutei-shinkoku-sumaho
 - keyword: リスキリング リカレント 違い
   intent: informational
   category: school
