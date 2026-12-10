@@ -504,3 +504,29 @@ schools:
         source: https://www.dhw-himeji.com/blog/guide/2017/
         checked: '2026-12-09'
         note: 経済産業省の「第四次産業革命スキル習得講座」に認定され、専門実践教育訓練給付金の対象。支給要件を満たすと受講中に教育訓練費用の50%（年間上限40万円）、修了後1年以内に企業へ就職すると20%（年間上限16万円）、賃金が5%以上上昇すると10%（年間上限8万円）が支給される。雇用保険の被保険者期間は初めてなら2年以上（利用済みなら3年以上）。受講2週間前までに受給資格確認の手続きが必要。教材費・ソフトの購入費は対象外。
+  - id: digihari-sapporo
+    short: デジタルハリウッドSTUDIO札幌
+    name: デジタルハリウッドSTUDIO札幌（Webデザイナー専攻・動画クリエイター専攻ほか）
+    official: https://school.dhw.co.jp/school/sapporo/
+    fields: [webdesign]
+    format: [school]
+    summary: デジタルハリウッドの専門スクール（札幌校）。Webデザイン・動画・グラフィックのコースを開講している。
+    subsidies:
+      - system: reskilling
+        course: Webデザイナー専攻（受講料517,000円・税込、6か月）、動画クリエイター専攻（受講料407,000円・税込、4か月）ほか
+        source: https://school.dhw.co.jp/school/sapporo/blog/20230920.html
+        checked: '2026-12-10'
+        note: 雇用主の変更を伴う転職を目指し、企業等と雇用契約がある人が対象（公務員・経営者・フリーランス・業務委託は対象外）。当初補助は受講料（税抜）の50%（最大40万円）で受講修了が条件、追加補助は20%（最大16万円）で、同校のキャリアサポートで転職し1年間継続就業が条件（最大70%）。ブログには「事業期間が延長となりました（2024年10月8日）」と書かれているため、現在の受付は説明会で確認が必要。
+  - id: animo-skillup
+    short: Animoスキルアップ
+    name: Animoスキルアップ（女性のためのリスキリングと転職支援）
+    official: https://animo-reskilling.hp.peraichi.com/
+    fields: [ai]
+    format: [online]
+    summary: 女性向けのオンライン講座。Google Workspaceの基本操作、生成AI基礎・Geminiの活用、Google Apps Script（GAS）の基礎などを学べる。
+    subsidies:
+      - system: reskilling
+        course: Googleワークスペースの基本操作、生成AI基礎・Geminiの活用、GAS（Google Apps Script）の基礎などの講座（料金は公式ページに記載なし）
+        source: https://animo-reskilling.hp.peraichi.com/
+        checked: '2026-12-10'
+        note: 公式ページに「経済産業省『リスキリングを通じたキャリアアップ支援事業』対象講座」とあり、補助金制度を活用すると受講料の最大70%が戻ると書かれている。補助の対象者や条件、金額は公式ページに書かれておらず、無料説明会で確認する案内になっている。

@@ -5,13 +5,13 @@ candidates:
 - name: Winスクール
   url: https://www.winschool.jp/
   status: retry
-  reason: 2026-12-03 も公式サイトに接続できなかった（接続がリセットされた）
-  checked: '2026-12-03'
+  reason: 2026-12-10 も公式サイトに接続できなかった（接続失敗）
+  checked: '2026-12-10'
 - name: KENスクール
   url: https://www.kenschool.jp/
   status: retry
-  reason: 2026-12-03 も公式サイトに接続できなかった（プロキシが502を返した）
-  checked: '2026-12-03'
+  reason: 2026-12-10 も公式サイトに接続できなかった（接続失敗）
+  checked: '2026-12-10'
 - name: DMM WEBCAMP
   url: https://teracam.jp/
   status: skipped
@@ -204,3 +204,11 @@ candidates:
   url: https://www.dhw-himeji.com/
   status: added
   checked: '2026-12-09'
+- name: デジタルハリウッドSTUDIO札幌（マーケット・エンジニア）
+  url: https://school.dhw.co.jp/school/sapporo/
+  status: added
+  checked: '2026-12-10'
+- name: Animo Plus（Animoスキルアップ）
+  url: https://animo-reskilling.hp.peraichi.com/
+  status: added
+  checked: '2026-12-10'
