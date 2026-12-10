@@ -271,3 +271,4 @@
 {"ts": "2026-12-09T09:50:09+00:00", "source": "routine", "published": ["onsuku-jp-hyouban"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-09T21:49:46+00:00", "source": "routine", "published": ["kyoiku-kunren-keihi-kakuninsho"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-10T03:50:29+00:00", "source": "routine", "published": ["fukugyo-kakutei-shinkoku-sumaho"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-10T09:50:11+00:00", "source": "routine", "published": ["chatgpt-shikaku-shiken-benkyou"], "refreshed": [], "rejected": [], "errors": []}

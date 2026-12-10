@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: chatgpt 資格 試験
-  intent: commercial
-  category: learning
-  program: school-dmm-genai
-  score: 18464.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
 - keyword: 教育訓練給付金 受給資格者証 いつ届く
   intent: informational
   category: school
@@ -1166,6 +1158,15 @@ keywords:
   score: 20000.0
   status: published
   slug: eigo-programming-douji-manabu
+- keyword: chatgpt 資格 試験
+  intent: commercial
+  category: learning
+  program: school-dmm-genai
+  score: 18464.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: chatgpt-shikaku-shiken-benkyou
 - keyword: canva デザイン 勉強
   intent: commercial
   category: fukugyo
