@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 受給資格者証 いつ届く
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 支給申請書 書き方
   intent: informational
   category: school
@@ -54,22 +46,6 @@ keywords:
   intent: informational
   category: fukugyo
   program: tools-accounting
-  score: 7500.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
-- keyword: canva ai 使い方
-  intent: informational
-  category: fukugyo
-  program: learning-canva
-  score: 7500.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
-- keyword: canva 動画編集 やり方
-  intent: informational
-  category: fukugyo
-  program: learning-canva
   score: 7500.0
   status: queued
   boost: 2.5
@@ -1206,6 +1182,15 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
+- keyword: 教育訓練給付金 受給資格者証 いつ届く
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 15000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-jukyu-shikakushasho-itsu
 - keyword: 教育訓練経費等確認書 どこで もらえる
   intent: informational
   category: school
@@ -2542,6 +2527,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kikai-sekkei-tenshoku-agentと検索意図が重複
+- keyword: canva 動画編集 やり方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 7500.0
+  status: rejected
+  boost: 2.5
+  source: google-suggest
+  issues:
+  - canva.comが403で公式の動画編集機能を確認できない
+- keyword: canva ai 使い方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 7500.0
+  status: rejected
+  boost: 2.5
+  source: google-suggest
+  issues:
+  - canva.comが403で公式のAI機能を確認できない
 - keyword: webデザイン 教育訓練給付金 条件
   intent: informational
   category: school
