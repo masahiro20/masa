@@ -123,7 +123,7 @@ sources:
 
 未経験からのエンジニア転職では、IT業界に詳しい転職エージェントを活用する方法があります。エージェントの使い方は{{link:mikeiken-engineer-tenshoku-agent-how-to-use|未経験のエンジニア転職エージェント活用法}}で解説しています。
 
-{{aff:career-it-agent}}
+{{aff:career-projin}}
 
 ### スクールで基礎と成果物を固める選択肢
 
