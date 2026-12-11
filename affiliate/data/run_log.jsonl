@@ -276,3 +276,4 @@
 {"ts": "2026-12-10T21:48:45+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 動画編集 やり方"], "errors": ["canva.comが403で公式の動画編集機能を確認できない"]}
 {"ts": "2026-12-10T21:50:10+00:00", "source": "routine", "published": ["kyufukin-jukyu-shikakushasho-itsu"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-11T03:49:09+00:00", "source": "routine", "published": ["chatgpt-shigoto-tsukaikata"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-11T09:49:31+00:00", "source": "routine", "published": ["kyufukin-shikyu-shinseisho-kakikata"], "refreshed": [], "rejected": [], "errors": []}

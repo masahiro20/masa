@@ -2,19 +2,11 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 支給申請書 書き方
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 教育訓練給付金 振込 いつ
   intent: informational
   category: school
   program: school-kredo
-  score: 15000.0
+  score: 75000.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -22,7 +14,7 @@ keywords:
   intent: informational
   category: school
   program: school-kredo
-  score: 15000.0
+  score: 75000.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -185,6 +177,24 @@ keywords:
   score: 200.0
   status: queued
   boost: 1.0
+- keyword: kredo it留学 評判
+  intent: transactional
+  category: school
+  program: school-kredo-ryugaku
+  score: 375000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: kredo-it-ryugaku-hyouban
+- keyword: kredo 評判
+  intent: transactional
+  category: school
+  program: school-kredo
+  score: 375000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: kredo-hyouban
 - keyword: 第二新卒エージェントneo 知恵袋
   intent: transactional
   category: career
@@ -194,6 +204,15 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: daini-shinsotsu-agent-neo-chiebukuro
+- keyword: ユニゾンキャリア 口コミ
+  intent: transactional
+  category: career
+  program: career-it-agent
+  score: 270000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: unison-career-kuchikomi
 - keyword: プログラミングスクール ローン 分割 審査
   intent: commercial
   category: school
@@ -230,15 +249,6 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: shanai-se-tenshoku-navi-mikeiken
-- keyword: ユニゾンキャリア 口コミ
-  intent: transactional
-  category: career
-  program: career-it-agent
-  score: 225000.0
-  status: published
-  boost: 3.0
-  source: google-suggest
-  slug: unison-career-kuchikomi
 - keyword: テックゴー 評判
   intent: transactional
   category: career
@@ -293,6 +303,24 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: daytra-hyouban
+- keyword: 英語 プログラミング スクール
+  intent: commercial
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: eigo-programming-school
+- keyword: 専門実践教育訓練給付金 条件 年齢
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 125000.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: senmon-jissen-kyufukin-nenrei
 - keyword: conoha wing エックスサーバー 比較
   intent: transactional
   category: tools
@@ -302,6 +330,96 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: conoha-wing-xserver-hikaku
+- keyword: 転職エージェント おすすめ 30代 未経験
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: tenshoku-agent-30dai-mikeiken
+- keyword: 社内se 志望動機 未経験
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shanai-se-shiboudouki-mikeiken
+- keyword: エンジニア 転職 年収 交渉
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-nenshu-koushou
+- keyword: ネットワークエンジニア 未経験 30代
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: network-engineer-mikeiken-30dai
+- keyword: ai エンジニア 未経験 転職
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: ai-engineer-mikeiken-tenshoku
+- keyword: aws 資格 未経験 転職
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: aws-shikaku-mikeiken-tenshoku
+- keyword: データサイエンティスト 未経験 30代
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: data-scientist-mikeiken-30dai
+- keyword: エンジニア 転職 フルリモート
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-full-remote
+- keyword: it転職 未経験 20代
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: it-tenshoku-mikeiken-20dai
+- keyword: 未経験 エンジニア やめとけ
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: mikeiken-engineer-yametoke
 - keyword: runteq 評判
   intent: transactional
   category: school
@@ -320,6 +438,13 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: runteq-claude-code-course
+- keyword: 英語 プログラミング 同時に学ぶ
+  intent: commercial
+  category: school
+  program: school-kredo
+  score: 100000.0
+  status: published
+  slug: eigo-programming-douji-manabu
 - keyword: famm スクール 評判
   intent: commercial
   category: school
@@ -347,15 +472,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: tech-mentor-hyouban
-- keyword: 転職エージェント おすすめ 30代 未経験
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: tenshoku-agent-30dai-mikeiken
 - keyword: メーカーズジョブ 評判
   intent: transactional
   category: career
@@ -365,87 +481,6 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: makers-job-hyouban
-- keyword: 社内se 志望動機 未経験
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: shanai-se-shiboudouki-mikeiken
-- keyword: エンジニア 転職 年収 交渉
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-tenshoku-nenshu-koushou
-- keyword: ネットワークエンジニア 未経験 30代
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: network-engineer-mikeiken-30dai
-- keyword: ai エンジニア 未経験 転職
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: ai-engineer-mikeiken-tenshoku
-- keyword: aws 資格 未経験 転職
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: aws-shikaku-mikeiken-tenshoku
-- keyword: データサイエンティスト 未経験 30代
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: data-scientist-mikeiken-30dai
-- keyword: エンジニア 転職 フルリモート
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-tenshoku-full-remote
-- keyword: it転職 未経験 20代
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: it-tenshoku-mikeiken-20dai
-- keyword: 未経験 エンジニア やめとけ
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: mikeiken-engineer-yametoke
 - keyword: 生成ai スクール 補助金
   intent: commercial
   category: school
@@ -563,6 +598,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: engineer-jitsumu-2nen-tenshoku
+- keyword: ai駆動開発協会 とは
+  intent: transactional
+  category: learning
+  program: learning-ai-coding
+  score: 80000.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: ai-kudou-kaihatsu-kyoukai-towa
 - keyword: 動画編集 副業 初心者
   intent: commercial
   category: fukugyo
@@ -572,24 +616,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: douga-henshu-fukugyo-shoshinsha
-- keyword: kredo it留学 評判
-  intent: transactional
-  category: school
-  program: school-kredo-ryugaku
-  score: 75000.0
-  status: published
-  boost: 3.0
-  source: google-suggest
-  slug: kredo-it-ryugaku-hyouban
-- keyword: kredo 評判
-  intent: transactional
+- keyword: 教育訓練給付金 支給申請書 書き方
+  intent: informational
   category: school
   program: school-kredo
   score: 75000.0
   status: published
-  boost: 3.0
+  boost: 1.5
   source: google-suggest
-  slug: kredo-hyouban
+  slug: kyufukin-shikyu-shinseisho-kakikata
 - keyword: byTech 評判
   intent: transactional
   category: school
@@ -605,11 +640,92 @@ keywords:
   score: 75000.0
   status: published
   slug: programming-school-counseling-questions
+- keyword: 教育訓練給付金 受給資格者証 いつ届く
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-jukyu-shikakushasho-itsu
+- keyword: 教育訓練経費等確認書 どこで もらえる
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyoiku-kunren-keihi-kakuninsho
+- keyword: 教育訓練給付金 オンライン講座
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-online-kouza
+- keyword: 教育訓練給付金 支給要件照会
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-shikyu-youken-shoukai
+- keyword: 教育訓練給付金 確定申告
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-kakutei-shinkoku
+- keyword: 教育訓練休暇給付金 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyouiku-kunren-kyuka-kyufukin-heiyou
+- keyword: 失業手当 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shitsugyou-teate-kyufukin-heiyou
+- keyword: 教育訓練給付金 追加給付 期限
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-tsuika-kyufu-kigen
+- keyword: 教育訓練給付金 不支給
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-fushikyu
 - keyword: 中卒 転職エージェント line
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: published
   source: gsc-question（表示5回・4.2位）
   slug: chusotsu-tenshoku-agent-line
@@ -617,28 +733,28 @@ keywords:
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: published
   slug: it-career-change-40s-inexperienced-strategy
 - keyword: 未経験 エンジニア転職 エージェント 使い方
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: published
   slug: mikeiken-engineer-tenshoku-agent-how-to-use
 - keyword: 転職エージェント IT 複数登録 メリット
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: published
   slug: it-tenshoku-agent-multiple-registration
 - keyword: インフラエンジニア 未経験 転職 求人 探し方
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: published
   slug: infra-engineer-mikeiken-tenshoku-kyujin
 - keyword: プログラミングスクール 料金 相場 分割払い
@@ -669,6 +785,96 @@ keywords:
   score: 60000.0
   status: published
   slug: programming-school-choice-for-workers
+- keyword: キャリア相談 ai
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: career-soudan-ai
+- keyword: 社内se 転職 難しい
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shanai-se-tenshoku-muzukashii
+- keyword: 転職エージェント 面談 服装 オンライン
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: tenshoku-agent-mendan-fukusou-online
+- keyword: lpic 未経験 勉強 時間
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: lpic-mikeiken-benkyou-jikan
+- keyword: エンジニア 転職 年収 下がる
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-nenshu-sagaru
+- keyword: 社内se 転職 資格
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shanai-se-tenshoku-shikaku
+- keyword: ポートフォリオ エンジニア 作り方
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-portfolio-tsukurikata
+- keyword: エンジニア 転職 面接
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-mensetsu
+- keyword: 社内se 未経験 やめとけ
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: shanai-se-mikeiken-yametoke
+- keyword: エンジニア 転職 未経験 志望動機
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-mikeiken-shiboudouki
 - keyword: fjord boot camp
   intent: transactional
   category: school
@@ -678,15 +884,13 @@ keywords:
   boost: 2.0
   source: google-suggest
   slug: fjord-boot-camp
-- keyword: ai駆動開発協会 とは
-  intent: transactional
+- keyword: エンジニア 英語 勉強法 社会人
+  intent: informational
   category: learning
-  program: learning-ai-coding
+  program: school-kredo
   score: 50000.0
   status: published
-  boost: 2.0
-  source: google-suggest
-  slug: ai-kudou-kaihatsu-kyoukai-towa
+  slug: engineer-eigo-benkyouhou-shakaijin
 - keyword: conoha wing 評判
   intent: commercial
   category: tools
@@ -714,96 +918,33 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: rental-server-yasui-erabikata
-- keyword: キャリア相談 ai
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
+- keyword: claude code 副業
+  intent: commercial
+  category: learning
+  program: learning-ai-coding
+  score: 48000.0
   status: published
   boost: 1.5
   source: google-suggest
-  slug: career-soudan-ai
-- keyword: 社内se 転職 難しい
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
+  slug: claude-code-fukugyo
+- keyword: aiコーディング おすすめ 無料
+  intent: commercial
+  category: learning
+  program: learning-ai-coding
+  score: 48000.0
   status: published
   boost: 1.5
   source: google-suggest
-  slug: shanai-se-tenshoku-muzukashii
-- keyword: 転職エージェント 面談 服装 オンライン
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
+  slug: ai-coding-muryo-osusume
+- keyword: Claude Code 研修 個人 おすすめ
+  intent: commercial
+  category: learning
+  program: learning-ai-coding
+  score: 48000.0
   status: published
   boost: 1.5
-  source: google-suggest
-  slug: tenshoku-agent-mendan-fukusou-online
-- keyword: lpic 未経験 勉強 時間
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: lpic-mikeiken-benkyou-jikan
-- keyword: エンジニア 転職 年収 下がる
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-tenshoku-nenshu-sagaru
-- keyword: 社内se 転職 資格
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: shanai-se-tenshoku-shikaku
-- keyword: ポートフォリオ エンジニア 作り方
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-portfolio-tsukurikata
-- keyword: エンジニア 転職 面接
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-tenshoku-mensetsu
-- keyword: 社内se 未経験 やめとけ
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: shanai-se-mikeiken-yametoke
-- keyword: エンジニア 転職 未経験 志望動機
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 45000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: engineer-tenshoku-mikeiken-shiboudouki
+  source: manual
+  slug: claude-code-kenshu-kojin-osusume
 - keyword: webデザイナー 未経験 在宅
   intent: informational
   category: school
@@ -899,6 +1040,34 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: c-gengo-kumikomi-muzukashii
+- keyword: 未経験 ポートフォリオ 評価されない 理由
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 36000.0
+  status: published
+  slug: mikeiken-portfolio-hyoukasarenai-riyuu
+- keyword: 在職中 転職活動 進め方 エンジニア
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 36000.0
+  status: published
+  slug: zaishokuchu-tenshoku-katsudou-engineer
+- keyword: ITエンジニア 職種 種類 違い 向いている人
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 36000.0
+  status: published
+  slug: it-engineer-shokushu-shurui-chigai
+- keyword: 30代 未経験 エンジニア 転職 現実
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 36000.0
+  status: published
+  slug: 30dai-mikeiken-engineer-tenshoku-genjitsu
 - keyword: dmm 生成ai camp 無料セミナー
   intent: transactional
   category: school
@@ -931,70 +1100,6 @@ keywords:
   score: 32000.0
   status: published
   slug: rental-server-erabikata-shoshinsha-wordpress
-- keyword: claude code 副業
-  intent: commercial
-  category: learning
-  program: learning-ai-coding
-  score: 30000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: claude-code-fukugyo
-- keyword: 英語 プログラミング スクール
-  intent: commercial
-  category: school
-  program: school-kredo
-  score: 30000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: eigo-programming-school
-- keyword: aiコーディング おすすめ 無料
-  intent: commercial
-  category: learning
-  program: learning-ai-coding
-  score: 30000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: ai-coding-muryo-osusume
-- keyword: Claude Code 研修 個人 おすすめ
-  intent: commercial
-  category: learning
-  program: learning-ai-coding
-  score: 30000.0
-  status: published
-  boost: 1.5
-  source: manual
-  slug: claude-code-kenshu-kojin-osusume
-- keyword: 未経験 ポートフォリオ 評価されない 理由
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 30000.0
-  status: published
-  slug: mikeiken-portfolio-hyoukasarenai-riyuu
-- keyword: 在職中 転職活動 進め方 エンジニア
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 30000.0
-  status: published
-  slug: zaishokuchu-tenshoku-katsudou-engineer
-- keyword: ITエンジニア 職種 種類 違い 向いている人
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 30000.0
-  status: published
-  slug: it-engineer-shokushu-shurui-chigai
-- keyword: 30代 未経験 エンジニア 転職 現実
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 30000.0
-  status: published
-  slug: 30dai-mikeiken-engineer-tenshoku-genjitsu
 - keyword: value ai writer 評判
   intent: transactional
   category: tools
@@ -1004,15 +1109,6 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: value-ai-writer-hyouban
-- keyword: 専門実践教育訓練給付金 条件 年齢
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 25000.0
-  status: published
-  boost: 2.5
-  source: google-suggest
-  slug: senmon-jissen-kyufukin-nenrei
 - keyword: レンタルサーバー 使い方 初心者
   intent: informational
   category: tools
@@ -1101,6 +1197,78 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: rental-server-hiyou-kanjoukamoku
+- keyword: claude code と chatgpt 違い
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: claude-code-chatgpt-chigai
+- keyword: claude code と cursor 違い
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: claude-code-cursor-chigai
+- keyword: claude code 使い方
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: claude-code-tsukaikata
+- keyword: ai駆動開発 仕様駆動開発 違い
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: ai-kudou-kaihatsu-shiyou-kudou-chigai
+- keyword: ai駆動開発 バイブコーディング 違い
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: ai-kudou-kaihatsu-vibe-coding-chigai
+- keyword: claude code 料金
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: claude-code-ryokin
+- keyword: AIコーディング 初心者 学習 ロードマップ
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: manual
+  slug: ai-coding-shoshinsha-roadmap
+- keyword: AI駆動開発 学び方 エンジニア
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: published
+  boost: 1.5
+  source: manual
+  slug: ai-kudou-kaihatsu-manabikata-engineer
 - keyword: 生成ai 資格 おすすめ
   intent: commercial
   category: learning
@@ -1119,13 +1287,6 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: yayoi-moneyforward-hikaku
-- keyword: 英語 プログラミング 同時に学ぶ
-  intent: commercial
-  category: school
-  program: school-kredo
-  score: 20000.0
-  status: published
-  slug: eigo-programming-douji-manabu
 - keyword: chatgpt 資格 試験
   intent: commercial
   category: learning
@@ -1174,24 +1335,6 @@ keywords:
   score: 16000.0
   status: published
   slug: wordpress-portfolio-tsukurikata-mikeiken
-- keyword: 教育訓練給付金 受給資格者証 いつ届く
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-jukyu-shikakushasho-itsu
-- keyword: 教育訓練経費等確認書 どこで もらえる
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyoiku-kunren-keihi-kakuninsho
 - keyword: オンスク.jp 評判
   intent: transactional
   category: learning
@@ -1210,87 +1353,6 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: freelance-kakutei-shinkoku-hajimete
-- keyword: 教育訓練給付金 オンライン講座
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-online-kouza
-- keyword: 教育訓練給付金 支給要件照会
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-shikyu-youken-shoukai
-- keyword: 教育訓練給付金 確定申告
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-kakutei-shinkoku
-- keyword: 教育訓練休暇給付金 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyouiku-kunren-kyuka-kyufukin-heiyou
-- keyword: 失業手当 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: shitsugyou-teate-kyufukin-heiyou
-- keyword: 教育訓練給付金 追加給付 期限
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-tsuika-kyufu-kigen
-- keyword: claude code と chatgpt 違い
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: claude-code-chatgpt-chigai
-- keyword: 教育訓練給付金 不支給
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kyufukin-fushikyu
-- keyword: claude code と cursor 違い
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: claude-code-cursor-chigai
 - keyword: canva 講座 オンライン
   intent: transactional
   category: fukugyo
@@ -1309,60 +1371,6 @@ keywords:
   boost: 2.0
   source: google-suggest
   slug: kaikei-soft-kojinjigyounushi-shoshinsha
-- keyword: claude code 使い方
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: claude-code-tsukaikata
-- keyword: ai駆動開発 仕様駆動開発 違い
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: ai-kudou-kaihatsu-shiyou-kudou-chigai
-- keyword: ai駆動開発 バイブコーディング 違い
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: ai-kudou-kaihatsu-vibe-coding-chigai
-- keyword: claude code 料金
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: claude-code-ryokin
-- keyword: AIコーディング 初心者 学習 ロードマップ
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: manual
-  slug: ai-coding-shoshinsha-roadmap
-- keyword: AI駆動開発 学び方 エンジニア
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: published
-  boost: 1.5
-  source: manual
-  slug: ai-kudou-kaihatsu-manabikata-engineer
 - keyword: プログラミングスクール 社会人 無料
   intent: commercial
   category: school
@@ -1435,15 +1443,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: webdesign-school-shakaijin
-- keyword: プログラミング 習い事 何歳から
-  intent: commercial
-  category: learning
-  program: learning-family-ai
-  score: 12000.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: programming-naraigoto-nansaikara
 - keyword: 半導体 エンジニア 未経験 転職
   intent: informational
   category: career
@@ -1470,21 +1469,6 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: chatgpt-shigoto-tsukaikata
-- keyword: 家族でスタートai 評判
-  intent: transactional
-  category: learning
-  program: learning-family-ai
-  score: 10000.0
-  status: published
-  source: サービス名の語（サジェスト未確認）
-  slug: kazoku-de-start-ai-hyouban
-- keyword: エンジニア 英語 勉強法 社会人
-  intent: informational
-  category: learning
-  program: school-kredo
-  score: 10000.0
-  status: published
-  slug: engineer-eigo-benkyouhou-shakaijin
 - keyword: プログラミングスクール 給付金 対象 条件
   intent: commercial
   category: school
@@ -1506,6 +1490,15 @@ keywords:
   score: 9600.0
   status: published
   slug: programming-school-kyufukin-heiyo-agent
+- keyword: プログラミング 習い事 何歳から
+  intent: commercial
+  category: learning
+  program: learning-family-ai
+  score: 9000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: programming-naraigoto-nansaikara
 - keyword: canva 資格
   intent: commercial
   category: fukugyo
@@ -1550,20 +1543,14 @@ keywords:
   score: 8000.0
   status: published
   slug: career-coaching-muryo-yuryo-chigai
-- keyword: 生成AI 学び方 初心者 社会人
-  intent: commercial
+- keyword: 家族でスタートai 評判
+  intent: transactional
   category: learning
   program: learning-family-ai
-  score: 8000.0
+  score: 7500.0
   status: published
-  slug: seisei-ai-manabikata-shoshinsha-shakaijin
-- keyword: 生成AI 親子 学ぶ 方法
-  intent: commercial
-  category: learning
-  program: learning-family-ai
-  score: 8000.0
-  status: published
-  slug: seisei-ai-oyako-manabu-houhou
+  source: サービス名の語（サジェスト未確認）
+  slug: kazoku-de-start-ai-hyouban
 - keyword: 副業 確定申告 やり方 スマホ
   intent: informational
   category: fukugyo
@@ -1609,6 +1596,20 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: reskilling-hojokin-tenshoku-shinai
+- keyword: 生成AI 学び方 初心者 社会人
+  intent: commercial
+  category: learning
+  program: learning-family-ai
+  score: 6000.0
+  status: published
+  slug: seisei-ai-manabikata-shoshinsha-shakaijin
+- keyword: 生成AI 親子 学ぶ 方法
+  intent: commercial
+  category: learning
+  program: learning-family-ai
+  score: 6000.0
+  status: published
+  slug: seisei-ai-oyako-manabu-houhou
 - keyword: キャリアコーチング とは
   intent: informational
   category: career
@@ -2080,6 +2081,16 @@ keywords:
   source: google-suggest
   issues:
   - 公式サイト・運営元を確認できず出典を用意できない
+- keyword: ユニゾンキャリア 未経験
+  intent: transactional
+  category: career
+  program: career-it-agent
+  score: 270000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイトに接続できず未経験向け支援の内容を確認できない。既存記事unison-career-kuchikomi・mikeiken-engineer-tenshoku-agent-how-to-useと意図も近い
 - keyword: プログラミングスクール オンライン 注意点 デメリット
   intent: commercial
   category: school
@@ -2110,16 +2121,6 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事bytech-hyoubanと検索意図が重複（バイテックAIスクールの生成AIコース・料金を扱い済み）
-- keyword: ユニゾンキャリア 未経験
-  intent: transactional
-  category: career
-  program: career-it-agent
-  score: 225000.0
-  status: rejected
-  boost: 3.0
-  source: google-suggest
-  issues:
-  - 公式サイトに接続できず未経験向け支援の内容を確認できない。既存記事unison-career-kuchikomi・mikeiken-engineer-tenshoku-agent-how-to-useと意図も近い
 - keyword: アットプロジン 評判
   intent: transactional
   category: career
@@ -2140,6 +2141,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事claude-code-school-osusume・ai-programming-school-osusume・ai-kudou-kaihatsu-manabikata-engineerと検索意図が重複
+- keyword: リスキリング 補助金 70%
+  intent: commercial
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事seisei-ai-school-hojokin・reskilling-hojokin-50daiと検索意図が重複
+- keyword: it留学 社会人
+  intent: commercial
+  category: school
+  program: school-kredo-ryugaku
+  score: 150000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事kredo-it-ryugaku-hyouban・eigo-programming-schoolと検索意図が重複
 - keyword: テックゴー 未経験
   intent: transactional
   category: career
@@ -2150,6 +2171,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事techgo-hyoubanと検索意図が重複
+- keyword: リスキリング補助金 いくら
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 125000.0
+  status: rejected
+  boost: 2.5
+  source: google-suggest
+  issues:
+  - 既存記事reskilling-hojokin-kojin-hikakuと検索意図が重複（補助の金額・上限を比較済み）
 - keyword: 生成ai スクール 社会人
   intent: commercial
   category: school
@@ -2170,6 +2201,36 @@ keywords:
   source: google-suggest
   issues:
   - 公式サイトを確認できず出典を用意できない
+- keyword: 35歳 未経験 エンジニア転職
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
+- keyword: プログラマー 30代 未経験 無理
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
+- keyword: エンジニア 転職 30代 未経験
+  intent: commercial
+  category: career
+  program: career-it-agent
+  score: 108000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
 - keyword: runteq 給付金
   intent: transactional
   category: school
@@ -2180,6 +2241,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事runteq-hyoubanと検索意図が重複（給付金の条件・実質負担を詳しく扱い済み）
+- keyword: 専門実践教育訓練給付金 追加給付 条件
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 100000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事kyufukin-tsuika-kyufu-kigenと検索意図が重複（追加給付の条件・申請のタイミングを扱い済み）
+- keyword: 専門実践教育訓練給付金 条件 雇用保険
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 100000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）
 - keyword: coachtech 給付金
   intent: commercial
   category: school
@@ -2198,36 +2279,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   reason: スクールのページ（/tools/kyufukin-school/<id>/）で受けるため記事にしない（共食いを避ける）
-- keyword: 35歳 未経験 エンジニア転職
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
-- keyword: プログラマー 30代 未経験 無理
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
-- keyword: エンジニア 転職 30代 未経験
-  intent: commercial
-  category: career
-  program: career-it-agent
-  score: 90000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事30dai-mikeiken-engineer-tenshoku-genjitsuと検索意図が重複
 - keyword: 生成ai スクール 安い
   intent: commercial
   category: school
@@ -2238,25 +2289,35 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事seisei-ai-school-hikaku・seisei-ai-school-hojokinと検索意図が重複
-- keyword: myvision aiキャリア診断
-  intent: transactional
-  category: career
-  program: career-myvision
-  score: 60000.0
+- keyword: リスキリング 教育訓練給付金 併用
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
   status: rejected
-  boost: 3.0
+  boost: 1.5
   source: google-suggest
   issues:
-  - 公式サイトでAIキャリア診断の機能・内容を確認できず（登録画面と利用規約のみ公開）、根拠のある記事が書けないため
+  - 既存記事programming-school-kyufukin-heiyo-agentと検索意図が重複
 - keyword: 高卒 転職エージェント line
   intent: commercial
   category: career
   program: career-it-agent
-  score: 60000.0
+  score: 72000.0
   status: rejected
   source: gsc-question（表示3回・5.0位）
   issues:
   - 既存記事20dai-kousotsu-tenshoku-agent・chusotsu-tenshoku-agent-lineと検索意図が重複
+- keyword: claude code 無料研修
+  intent: commercial
+  category: learning
+  program: learning-ai-coding
+  score: 64000.0
+  status: rejected
+  boost: 2.0
+  source: google-suggest
+  issues:
+  - 既存記事claude-code-kenshu-kojin-osusumeと検索意図が重複
 - keyword: プログラミングスクール 後悔 理由 対策
   intent: commercial
   category: school
@@ -2299,6 +2360,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事blog-rental-server-hitsuyouと検索意図が重複
+- keyword: myvision aiキャリア診断
+  intent: transactional
+  category: career
+  program: career-myvision
+  score: 45000.0
+  status: rejected
+  boost: 3.0
+  source: google-suggest
+  issues:
+  - 公式サイトでAIキャリア診断の機能・内容を確認できず（登録画面と利用規約のみ公開）、根拠のある記事が書けないため
 - keyword: 教育訓練給付金 郵送 申請
   intent: informational
   category: school
@@ -2319,16 +2390,6 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事programming-fukugyo-mikeiken-muzukashiiと検索意図が重複
-- keyword: claude code 無料研修
-  intent: commercial
-  category: learning
-  program: learning-ai-coding
-  score: 40000.0
-  status: rejected
-  boost: 2.0
-  source: google-suggest
-  issues:
-  - 既存記事claude-code-kenshu-kojin-osusumeと検索意図が重複
 - keyword: ものづくり 転職 エージェント
   intent: commercial
   category: career
@@ -2349,36 +2410,6 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kikai-sekkei-tenshoku-agent（未経験の節を含む）と検索意図が重複
-- keyword: リスキリング 補助金 70%
-  intent: commercial
-  category: school
-  program: school-kredo
-  score: 30000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事seisei-ai-school-hojokin・reskilling-hojokin-50daiと検索意図が重複
-- keyword: it留学 社会人
-  intent: commercial
-  category: school
-  program: school-kredo-ryugaku
-  score: 30000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事kredo-it-ryugaku-hyouban・eigo-programming-schoolと検索意図が重複
-- keyword: リスキリング補助金 いくら
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 25000.0
-  status: rejected
-  boost: 2.5
-  source: google-suggest
-  issues:
-  - 既存記事reskilling-hojokin-kojin-hikakuと検索意図が重複（補助の金額・上限を比較済み）
 - keyword: conoha wing 解約
   intent: informational
   category: tools
@@ -2409,6 +2440,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事wordpress-blog-start-server-domain-stepsと検索意図が重複
+- keyword: claude code 何ができる
+  intent: informational
+  category: learning
+  program: learning-ai-coding
+  score: 24000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事claude-code-tsukaikata・claude-code-fukugyoと検索意図が重複
 - keyword: canva デジタルハリウッド
   intent: transactional
   category: learning
@@ -2419,26 +2460,6 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事canva-kouza-onlineと検索意図が重複（デジハリの3コースの料金・内容を扱い済み）
-- keyword: 専門実践教育訓練給付金 追加給付 条件
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 20000.0
-  status: rejected
-  boost: 2.0
-  source: google-suggest
-  issues:
-  - 既存記事kyufukin-tsuika-kyufu-kigenと検索意図が重複（追加給付の条件・申請のタイミングを扱い済み）
-- keyword: 専門実践教育訓練給付金 条件 雇用保険
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 20000.0
-  status: rejected
-  boost: 2.0
-  source: google-suggest
-  issues:
-  - 既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）
 - keyword: canva プロ 無料トライアル
   intent: commercial
   category: fukugyo
@@ -2459,26 +2480,6 @@ keywords:
   source: google-suggest
   issues:
   - Canva公式の料金・機能ページが自動取得を拒否（403）し、料金や無料版との違いを公式情報で確認できないため
-- keyword: リスキリング 教育訓練給付金 併用
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 15000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事programming-school-kyufukin-heiyo-agentと検索意図が重複
-- keyword: claude code 何ができる
-  intent: informational
-  category: learning
-  program: learning-ai-coding
-  score: 15000.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 既存記事claude-code-tsukaikata・claude-code-fukugyoと検索意図が重複
 - keyword: canva 仕事にする
   intent: commercial
   category: fukugyo
@@ -2592,7 +2593,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-family-ai
-  score: 4000.0
+  score: 3000.0
   status: rejected
   issues:
   - 既存記事seisei-ai-oyako-manabu-houhouと検索意図が重複
