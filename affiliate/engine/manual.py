@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import gsc, prompts
@@ -125,6 +125,27 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
     targets = [target(by_slug[o["slug"]], o) for o in ops[: args.n]]
     picked = {t["slug"] for t in targets}
     targets += [target(a) for a in todo if a.slug not in picked][: args.n - len(targets)]
+    # 古い書き方の記事が尽きたら、検索に出ていて8〜30位にいる記事を、30日以上更新していないものから表示の多い順に回す
+    # （答えの補強と内部リンクで1ページ目をねらう。focus は rank なので title は変えない）
+    if len(targets) < args.n:
+        today = datetime.now(timezone(timedelta(hours=9))).date()
+        picked = {t["slug"] for t in targets}
+
+        def stale(a) -> bool:
+            try:
+                return (today - date.fromisoformat(str(a.updated or a.published))).days >= 30
+            except ValueError:
+                return False
+
+        def page(a) -> dict:
+            return pages.get(f"{base}/{a.url_path}") or {}
+
+        pool = [a for a in articles if a.slug not in picked and stale(a) and page(a).get("impressions", 0) >= 20
+                and 8 <= (page(a).get("position") or 0) <= 30]
+        pool.sort(key=lambda a: (-impressions(a), not has_live_ad(a)))
+        targets += [target(a, {"kind": "rank", "reason": f"表示{int(impressions(a))}回・平均{page(a)['position']:.1f}位。"
+                                                         "答えの補強と内部リンクで1ページ目をねらう"})
+                    for a in pool][: args.n - len(targets)]
     print(json.dumps({"targets": targets, "remaining": len(todo), "search_console_targets": len(ops),
                       "guide": REWRITE_GUIDE}, ensure_ascii=False, indent=1))
     return 0
