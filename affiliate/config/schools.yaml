@@ -530,3 +530,16 @@ schools:
         source: https://animo-reskilling.hp.peraichi.com/
         checked: '2026-12-10'
         note: 公式ページに「経済産業省『リスキリングを通じたキャリアアップ支援事業』対象講座」とあり、補助金制度を活用すると受講料の最大70%が戻ると書かれている。補助の対象者や条件、金額は公式ページに書かれておらず、無料説明会で確認する案内になっている。
+  - id: fact-field
+    short: FACT
+    name: FACT（FIELD Academy of Creative & Technology）
+    official: https://fact.field.asia/
+    fields: [webdesign, programming]
+    format: [online]
+    summary: WEB制作会社（合同会社FIELD）が運営するITスクール。Webデザインとプログラミングを、動画教材と専属講師の個別サポート、チャットサポートで学ぶ。
+    subsidies:
+      - system: reskilling
+        course: デザインコース、デザイン&コーディングコースほか（コース料金は公式ページに記載。例：デザインコース150,000円・税込、入会金50,000円）
+        source: https://fact.field.asia/
+        checked: '2026-12-11'
+        note: 受講料の最大70%（最大56万円）が支給される。受講終了で受講料（税抜）の50%相当額（上限40万円）、同社の紹介経由で転職して1年間継続就業すると追加で20%相当額（上限16万円）。雇用契約のある在職者で、転職を希望している人が対象。利用方法と適用条件は無料カウンセリングで案内するとされている。
