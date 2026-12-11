@@ -49,9 +49,15 @@ programs:
     asp: "moshimo"
     url: "https://af.moshimo.com/af/c/click?a_id=5888813&p_id=7831&pc_id=22714&pl_id=97565"
     pixel: "https://i.moshimo.com/af/i/impression?a_id=5888813&p_id=7831&pc_id=22714&pl_id=97565"
-    est_reward_jpy: 5000
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5888813&p_id=7831&pc_id=22714&pl_id=97745"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5888813&p_id=7831&pc_id=22714&pl_id=97745"
+    banner_height: 300
+    banner_width: 300
+    banner: "https://image.moshimo.com/af-img/7553/000000097745.png"
+    est_reward_jpy: 25000
     keywords: ["IT留学", "IT留学 社会人", "英語 プログラミング 留学"]
     cta: "無料カウンセリングの内容を確認する"
+    # 成果はカウンセリング実施で25,000円（予約だけでは対象外）。検索・SNS広告への出稿NG
 
   - id: career-it-agent
     name: "ユニゾンキャリア（エンジニア専門の転職エージェント）"
@@ -64,9 +70,10 @@ programs:
     banner_width: 414
     banner: "https://image.moshimo.com/af-img/5656/000000096755.png"
     pixel: "https://i.moshimo.com/af/i/impression?a_id=5849850&p_id=7675&pc_id=22217&pl_id=95783"
-    est_reward_jpy: 15000
+    est_reward_jpy: 18000
     keywords: ["IT転職", "エンジニア転職", "転職エージェント", "未経験"]
     cta: "無料の転職相談の内容を確認する"
+    # 経験者向け：20〜39歳・IT実務1年以上・希望勤務地が一都三県か大阪のみ承認。未経験向けの記事には使わない（未経験は career-projin / career-daini-neo / career-myvision）
 
   - id: school-webdesign
     name: "Webデザインスクール（無料カウンセリング）"
@@ -89,9 +96,10 @@ programs:
     banner_width: 500
     banner: "https://image.moshimo.com/af-img/7553/000000097341.png"
     pixel: "https://i.moshimo.com/af/i/impression?a_id=5867032&p_id=7781&pc_id=22548&pl_id=96891"
-    est_reward_jpy: 5000
+    est_reward_jpy: 25000
     keywords: ["英語 プログラミング", "エンジニア 英語", "IT 英語", "英語 IT スクール"]
     cta: "補助金の条件と無料カウンセリングの内容を確認する"
+    # 成果はカウンセリング実施で25,000円（予約だけでは対象外）。広告出稿NG
 
   - id: side-crowdsourcing
     name: "クラウドソーシング（副業の案件探し）"
@@ -117,7 +125,7 @@ programs:
     asp: "moshimo"
     # もしもの掲載期間が 2026/10/01〜2026/11/06 で終了（11/21 の成果レポートで確認）。再開したら set-ad で広告コードを入れ直す
     url: ""
-    replaced_by: career-it-agent   # CTAボックスは1つだけ、代わりにユニゾンキャリアを出す
+    replaced_by: career-myvision
     est_reward_jpy: 10000
     keywords: ["キャリアコーチング", "キャリア相談", "やりたいこと", "自己分析", "転職 迷う", "向いている仕事"]
     cta: "無料のオンライン面談で方向性を相談する"
@@ -194,6 +202,7 @@ programs:
     est_reward_jpy: 500
     keywords: ["独学", "動画講座", "オンライン講座", "Python 学習"]
     cta: "講座の内容とレビューを見てみる"
+    # ブリーザーズ。規約に「同様の商材・企業と契約がある場合は掲載禁止」とある。広告主に確認するまで、新しい記事には増やさない
 
   - id: learning-ai-coding
     name: "Claude Code研修（AI駆動開発協会）"
@@ -206,7 +215,7 @@ programs:
     banner_height: 280
     banner_width: 336
     banner: "https://image.moshimo.com/af-img/7398/000000095452.png"
-    est_reward_jpy: 5000
+    est_reward_jpy: 8000
     keywords: ["Claude Code", "AI駆動開発", "AIコーディング", "生成AI 開発", "エンジニア 研修", "リスキリング AI"]
     cta: "Claude Code研修の内容を確認する"
 
@@ -236,7 +245,7 @@ programs:
     banner_height: 144
     banner_width: 300
     banner: "https://image.moshimo.com/af-img/4198/000000094670.png"
-    est_reward_jpy: 2000
+    est_reward_jpy: 1500
     keywords: ["生成AI 親子", "子ども 生成AI", "生成AI 学び方 初心者", "ChatGPT 子ども 使わせ方", "生成AI 家庭", "AI 習い事"]
     cta: "14日間の無料体験の内容を確認する"
 
@@ -723,7 +732,7 @@ programs:
     banner_height: 500
     banner_width: 600
     banner: "https://image.moshimo.com/af-img/5666/000000095750.png"
-    est_reward_jpy: 4000
+    est_reward_jpy: 3000
     keywords: ["適職診断", "向いている仕事 診断", "キャリア診断", "自己分析 転職"]
     cta: "AIキャリア診断の内容を確認する"
     # 成果はアプリ（またはWEB）登録後7日以内のAIキャリア診断完了。4,000円は11/30までの報酬アップ
@@ -785,3 +794,95 @@ programs:
     cta: "もしもアフィリエイトに無料で登録する"
     hold: true
     # 報酬500円。ブログ副業の記事で使うか検討中
+
+  - id: learning-advanschool-adobe
+    name: "アドバンスクールオンライン（Adobe基礎コース）"
+    category: learning
+    asp: "moshimo"
+    url: "https://af.moshimo.com/af/c/click?a_id=5975401&p_id=3346&pc_id=7954&pl_id=66353"
+    pixel: "https://i.moshimo.com/af/i/impression?a_id=5975401&p_id=3346&pc_id=7954&pl_id=66353"
+    banner_url: "https://af.moshimo.com/af/c/click?a_id=5975401&p_id=3346&pc_id=7954&pl_id=66313"
+    banner_pixel: "https://i.moshimo.com/af/i/impression?a_id=5975401&p_id=3346&pc_id=7954&pl_id=66313"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://image.moshimo.com/af-img/2732/000000066313.png"
+    est_reward_jpy: 2000
+    keywords: ["Photoshop 独学", "Illustrator 独学", "Adobe 講座", "Adobe 学び方"]
+    cta: "Adobe基礎コースの内容を確認する"
+    # 成果はAdobe基礎コースの成約（入金確認）。広告出稿NG。早割・紹介プランの購入は否認
+
+  - id: learning-coloso
+    name: "Coloso（プロが教えるデザイン・動画・イラストのオンライン講座）"
+    category: learning
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+432376+5Q4A+5YRHE"
+    pixel: "https://www11.a8.net/0.gif?a8mat=4BIK8I+432376+5Q4A+5YRHE"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+432376+5Q4A+601S1"
+    banner_pixel: "https://www16.a8.net/0.gif?a8mat=4BIK8I+432376+5Q4A+601S1"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www29.a8.net/svt/bgt?aid=261206514247&wid=001&eno=01&mid=s00000026713001008000&mc=1"
+    est_reward_jpy: 2000
+    keywords: ["デザイン 講座 オンライン", "動画編集 講座", "イラスト 講座"]
+    cta: "Colosoの講座を見る"
+    # 購入の10%（45日以内の入金確認）。指定の12講座とKR・Globalの注文は対象外。提供画像以外・画像の加工・人物画像はNG
+
+  - id: learning-rimomo
+    name: "rimomo（リモモ。月額で学べるWebデザイン講座）"
+    category: learning
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4Z7HV6+58B6+5ZMCI"
+    pixel: "https://www15.a8.net/0.gif?a8mat=4BIK8I+4Z7HV6+58B6+5ZMCI"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4Z7HV6+58B6+609HT"
+    banner_pixel: "https://www11.a8.net/0.gif?a8mat=4BIK8I+4Z7HV6+58B6+609HT"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www25.a8.net/svt/bgt?aid=261206514301&wid=001&eno=01&mid=s00000024405001009000&mc=1"
+    est_reward_jpy: 2000
+    keywords: ["Webデザイン 独学", "Webデザイン 月額", "Webデザイン オンライン講座"]
+    cta: "7日間のお試しの内容を確認する"
+    # 7日間お試しから有料プラン（3/6/12ヶ月）に切り替えて決済で1,000〜3,000円。法人・個人事業主は否認。人物画像NG
+
+  - id: tools-miricanvas
+    name: "MiriCanvas（AIで作れるデザイン・プレゼン資料ツール）"
+    category: tools
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4KX3CI+5EX8+BX3J6"
+    pixel: "https://www15.a8.net/0.gif?a8mat=4BIK8I+4KX3CI+5EX8+BX3J6"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+4KX3CI+5EX8+BZ0Z5"
+    banner_pixel: "https://www11.a8.net/0.gif?a8mat=4BIK8I+4KX3CI+5EX8+BZ0Z5"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www25.a8.net/svt/bgt?aid=261206514277&wid=001&eno=01&mid=s00000025262002011000&mc=1"
+    est_reward_jpy: 300
+    keywords: ["プレゼン資料 AI", "デザインツール 無料"]
+    cta: "MiriCanvasを無料で試す"
+    # 新規無料会員登録で300円。「広告」とわかる表示が必須。クリック時と登録時で端末が違うと対象外
+
+  - id: tools-notta-brain
+    name: "Notta Brain（情報整理から資料作成までを手伝うAIエージェント）"
+    category: tools
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+50ZSOI+5988+HV7V6"
+    pixel: "https://www15.a8.net/0.gif?a8mat=4BIK8I+50ZSOI+5988+HV7V6"
+    banner_url: "https://px.a8.net/svt/ejp?a8mat=4BIK8I+50ZSOI+5988+HVV0H"
+    banner_pixel: "https://www13.a8.net/0.gif?a8mat=4BIK8I+50ZSOI+5988+HVV0H"
+    banner_height: 250
+    banner_width: 300
+    banner: "https://www27.a8.net/svt/bgt?aid=261206514304&wid=001&eno=01&mid=s00000024524003004000&mc=1"
+    est_reward_jpy: 1000
+    keywords: ["AI 資料作成", "AIエージェント 仕事"]
+    cta: "Notta Brainの内容を確認する"
+    # 有料プラン（月間・年間プレミアム）初回決済の30%。PCからの申込のみ対象
+
+  - id: tools-mf-cloud-kaikei
+    name: "マネーフォワード クラウド会計（法人向け）"
+    category: tools
+    asp: "a8"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BIO5J+ADW8OI+4JGQ+5YRHE"
+    pixel: "https://www12.a8.net/0.gif?a8mat=4BIO5J+ADW8OI+4JGQ+5YRHE"
+    est_reward_jpy: 700
+    keywords: []
+    cta: "公式サイトを見る"
+    hold: true
+    # 法人の登録だけが成果。個人向けのこのサイトの読者とは合わないため保管のみ

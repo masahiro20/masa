@@ -133,7 +133,7 @@ GitHubの公式ドキュメント「リポジトリの README ファイルにつ
 
 最後の「第三者に見てもらう」は特に効果的です。自分では分かっているつもりの説明も、初めて見る人には伝わらないことがあります。IT業界に詳しい転職エージェントでは、応募書類の添削とあわせて、ポートフォリオの見せ方について意見をもらえる場合があります。
 
-{{aff:career-it-agent}}
+{{aff:career-projin}}
 
 志望動機とポートフォリオの内容をつなげて伝える方法は{{link:engineer-tenshoku-mikeiken-shiboudouki|未経験からのエンジニア転職の志望動機}}で、エージェントの活用方法は{{link:mikeiken-engineer-tenshoku-agent-how-to-use|未経験のエンジニア転職エージェント活用法}}で解説しています。WordPressで作品を公開する方法は{{link:wordpress-portfolio-tsukurikata-mikeiken|WordPressでポートフォリオの作り方}}も参考にしてください。
 
