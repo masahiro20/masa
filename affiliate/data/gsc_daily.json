@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-01",
+ "imported": "2026-12-11",
  "rows": {
   "2026-09-29": {
    "clicks": 0.0,
@@ -372,6 +372,60 @@
    "impressions": 328.0,
    "ctr": 0.0060999999999999995,
    "position": 26.1
+  },
+  "2026-11-30": {
+   "clicks": 2.0,
+   "impressions": 346.0,
+   "ctr": 0.0058,
+   "position": 20.3
+  },
+  "2026-12-01": {
+   "clicks": 6.0,
+   "impressions": 360.0,
+   "ctr": 0.0167,
+   "position": 19.3
+  },
+  "2026-12-02": {
+   "clicks": 7.0,
+   "impressions": 376.0,
+   "ctr": 0.018600000000000002,
+   "position": 18.3
+  },
+  "2026-12-03": {
+   "clicks": 8.0,
+   "impressions": 349.0,
+   "ctr": 0.0229,
+   "position": 14.0
+  },
+  "2026-12-04": {
+   "clicks": 7.0,
+   "impressions": 293.0,
+   "ctr": 0.0239,
+   "position": 16.6
+  },
+  "2026-12-05": {
+   "clicks": 6.0,
+   "impressions": 321.0,
+   "ctr": 0.0187,
+   "position": 15.1
+  },
+  "2026-12-06": {
+   "clicks": 7.0,
+   "impressions": 414.0,
+   "ctr": 0.0169,
+   "position": 16.3
+  },
+  "2026-12-07": {
+   "clicks": 8.0,
+   "impressions": 434.0,
+   "ctr": 0.0184,
+   "position": 15.0
+  },
+  "2026-12-08": {
+   "clicks": 7.0,
+   "impressions": 464.0,
+   "ctr": 0.0151,
+   "position": 15.1
   }
  }
 }

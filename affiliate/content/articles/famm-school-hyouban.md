@@ -1,5 +1,5 @@
 ---
-title: Fammスクールの評判は？ママ専用Webデザイン講座の内容・料金の確認点と「怪しい」と感じたときの見方
+title: Fammスクール（ファムスクール）の評判は？ママ専用Webデザイン講座の内容・料金と「怪しい」と感じたときの見方
 slug: famm-school-hyouban
 audience: Fammスクールを検討している子育て中のママ
 description: Fammスクールを検討している子育て中のママへ。Fammスクールは株式会社TIMERSが運営するママ専用のスクールで、1ヶ月オンライン完結のWebデザイン講座や無料ベビーシッター、案件保証などが特徴です。講座の内容、料金で確認したい点、怪しいと感じたときの見方を公式情報で整理します。
@@ -8,7 +8,7 @@ tags: [Famm, Webデザイン, ママ, 在宅ワーク, スクール]
 keyword: famm スクール 評判
 programs: [learning-canva, school-general]
 published: 2026-12-02
-updated: 2026-12-02
+updated: '2026-12-11'
 origin: ai
 editor_score: null
 sources:
