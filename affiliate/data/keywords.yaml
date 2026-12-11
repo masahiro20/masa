@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 振込 いつ
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 75000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: リスキリング補助金 対象者
   intent: informational
   category: school
@@ -616,6 +608,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: douga-henshu-fukugyo-shoshinsha
+- keyword: 教育訓練給付金 振込 いつ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-furikomi-itsu
 - keyword: 教育訓練給付金 支給申請書 書き方
   intent: informational
   category: school
