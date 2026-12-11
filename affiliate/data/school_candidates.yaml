@@ -33,8 +33,8 @@ candidates:
 - name: WorX
   url: https://worx.jp/
   status: retry
-  reason: 2026-12-04 も公式サイトが403（Cloudflareの確認画面）で開けなかった
-  checked: '2026-12-04'
+  reason: 2026-12-11 も公式サイトが403（Cloudflareの確認画面）で開けなかった
+  checked: '2026-12-11'
 - name: コードキャンプ
   url: https://codecamp.jp/
   status: retry
@@ -212,3 +212,17 @@ candidates:
   url: https://animo-reskilling.hp.peraichi.com/
   status: added
   checked: '2026-12-10'
+- name: FACT（合同会社FIELD）
+  url: https://fact.field.asia/
+  status: added
+  checked: '2026-12-11'
+- name: nests Digital Creative Academy（ネスト）
+  url: https://nests.jp/reskilling_lp/
+  status: skipped
+  reason: リスキリング事業のページが「公開を終了しました（410）」となっており、現在の受付を確かめられない
+  checked: '2026-12-11'
+- name: Wannabe Academy（Shareway）
+  url: https://wannabe.web.shareway.jp/
+  status: retry
+  reason: 2026-12-11 は公式ページの本文が表示されず（タイトルとメタ情報に「リスキリング事業に選ばれた」とあるのみ）、対象コース・条件を確かめられなかった
+  checked: '2026-12-11'
