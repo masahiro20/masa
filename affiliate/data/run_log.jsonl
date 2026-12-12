@@ -281,3 +281,4 @@
 {"ts": "2026-12-12T03:49:12+00:00", "source": "routine", "published": ["seisei-ai-passport-nanido"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-12T09:48:19+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["リスキリング補助金 対象者"], "errors": ["既存記事reskilling-hojokin-kojin-hikakuと検索意図が重複"]}
 {"ts": "2026-12-12T09:49:49+00:00", "source": "routine", "published": ["fukugyo-kakutei-shinkoku-wakaranai"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-12T21:50:04+00:00", "source": "routine", "published": ["ai-gazou-seisei-service-hikaku"], "refreshed": [], "rejected": [], "errors": []}
