@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: ai 画像生成 サービス 比較
-  intent: commercial
-  category: tools
-  program: tools-conoha-ai-canvas
-  score: 5000.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: canva ai 画像 生成
   intent: informational
   category: fukugyo
@@ -1677,6 +1669,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: kyufukin-jukyu-shikaku-kakuninhyo
+- keyword: ai 画像生成 サービス 比較
+  intent: commercial
+  category: tools
+  program: tools-conoha-ai-canvas
+  score: 5000.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: ai-gazou-seisei-service-hikaku
 - keyword: 教育訓練給付金 申請 流れ 必要書類
   intent: informational
   category: school
