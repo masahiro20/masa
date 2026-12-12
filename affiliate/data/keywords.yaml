@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: 生成ai パスポート 難易度
-  intent: informational
-  category: learning
-  program: school-dmm-genai
-  score: 9232.0
-  status: queued
-  boost: 2.0
-  source: google-suggest
 - keyword: 副業 確定申告 やり方 わからない
   intent: informational
   category: fukugyo
@@ -1491,6 +1483,15 @@ keywords:
   score: 9600.0
   status: published
   slug: programming-school-kyufukin-heiyo-agent
+- keyword: 生成ai パスポート 難易度
+  intent: informational
+  category: learning
+  program: school-dmm-genai
+  score: 9232.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: seisei-ai-passport-nanido
 - keyword: プログラミング 習い事 何歳から
   intent: commercial
   category: learning
