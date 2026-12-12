@@ -37,9 +37,8 @@ candidates:
   checked: '2026-12-11'
 - name: コードキャンプ
   url: https://codecamp.jp/
-  status: retry
-  reason: 2026-12-05 も、個人向けページの「補助金 対象」の説明ページ（zendesk）が403で開けず、制度名を確かめられなかった
-  checked: '2026-12-05'
+  status: added
+  checked: '2026-12-12'
 - name: テックアイエス（リスキル）
   url: https://techis.jp/re-skill/
   status: added
@@ -138,8 +137,8 @@ candidates:
 - name: SHIFT TERAS CAMPUS（リスキリング）
   url: https://web-camp.io/reskilling/
   status: retry
-  reason: 2026-12-05 は緊急メンテナンスの表示（503）で本文が読めなかった。経産省の一覧に掲載
-  checked: '2026-12-05'
+  reason: 2026-12-12 も緊急メンテナンスの表示（503）で本文が読めなかった。経産省の一覧に掲載
+  checked: '2026-12-12'
 - name: テックエリート（StockSun）
   url: https://stock-sun.com/school/
   status: retry
