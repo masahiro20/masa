@@ -142,8 +142,8 @@ candidates:
 - name: テックエリート（StockSun）
   url: https://stock-sun.com/school/
   status: retry
-  reason: 2026-12-06 は公式サイトが403（Cloudflareの確認画面）で開けなかった
-  checked: '2026-12-06'
+  reason: 2026-12-13 も公式サイトが403（Cloudflareの確認画面）で開けなかった
+  checked: '2026-12-13'
 - name: ライフシフトラボ
   url: https://lifeshiftlab.jp/tenshoku/
   status: skipped
@@ -225,3 +225,11 @@ candidates:
   status: retry
   reason: 2026-12-11 は公式ページの本文が表示されず（タイトルとメタ情報に「リスキリング事業に選ばれた」とあるのみ）、対象コース・条件を確かめられなかった
   checked: '2026-12-11'
+- name: BEYOND AGE AIアカデミー（BEYOND AGE／Schoo）
+  url: https://beyond-age-lp.netlify.app/
+  status: added
+  checked: '2026-12-13'
+- name: いーキャリ（いーキャリサポート／地域連携プラットフォーム）
+  url: https://careerjp.net/
+  status: added
+  checked: '2026-12-13'
