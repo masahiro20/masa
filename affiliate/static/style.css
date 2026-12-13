@@ -597,3 +597,15 @@ video.slide-media.ready { opacity: 1; }
 .embed-actions button { font: inherit; font-size: 14px; cursor: pointer; padding: 9px 20px; border: 0; background: var(--ink); color: #fff; }
 .embed-actions button:hover { background: var(--accent); }
 .embed-actions a { font-size: 13px; color: var(--ink-2); }
+
+/* スマホ：記事の答えまでのスクロールを減らす（見た目は変えず、量だけ減らす） */
+.body > .toc { margin: 40px 0 48px; }
+.body .toc ul { padding: 0; margin: 0; }
+.body .toc li { margin: 0; }
+@media (max-width: 720px) {
+  .article-header .lead { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 14px; }
+  .article > .cover { display: none; }
+  .article > .pr-notice { margin-bottom: 28px; }
+  .tool-strip a { padding: 8px 12px; font-size: 14px; }
+  .body > .toc { margin: 28px 0 36px; }
+}
