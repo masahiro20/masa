@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 生成ai 使い方 仕事
-  intent: informational
-  category: school
-  program: school-dmm-genai
-  score: 6924.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 副業 確定申告 しなかったら
   intent: informational
   category: fukugyo
@@ -25,14 +17,6 @@ keywords:
   score: 2500.0
   status: queued
   boost: 2.5
-  source: google-suggest
-- keyword: 青色申告 白色申告 違い 副業
-  intent: commercial
-  category: fukugyo
-  program: tools-accounting-yayoi
-  score: 2400.0
-  status: queued
-  boost: 2.0
   source: google-suggest
 - keyword: 副業 開業届 メリット デメリット
   intent: informational
@@ -1758,6 +1742,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: 40dai-web-seisaku-fukugyo
+- keyword: 青色申告 白色申告 違い 副業
+  intent: commercial
+  category: fukugyo
+  program: tools-accounting-yayoi
+  score: 2400.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: aoiro-shiroiro-chigai-fukugyo
 - keyword: オンライン講座 プログラミングスクール 違い 比較
   intent: commercial
   category: learning
@@ -2560,6 +2553,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事programming-school-kyufukin-conditionsと検索意図が重複
+- keyword: 生成ai 使い方 仕事
+  intent: informational
+  category: school
+  program: school-dmm-genai
+  score: 6924.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事chatgpt-shigoto-tsukaikataと検索意図が重複
 - keyword: canva 使い方 初心者
   intent: informational
   category: fukugyo
