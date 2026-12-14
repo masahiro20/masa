@@ -1,8 +1,8 @@
 # 運用ステータス（自動更新）
 
-- 最終更新: 2026-12-14 09:49 UTC
-- 公開記事数: 229
-- キーワード在庫: 15件（見送り 68件）
+- 最終更新: 2026-12-14 21:49 UTC
+- 公開記事数: 230
+- キーワード在庫: 14件（見送り 68件）
 - 今月のAPI費用（概算）: $0.00 / 上限 $50
 - 提携済み案件: 53 / 58
 
@@ -21,11 +21,11 @@
 
 ## 伸ばしどころ（毎晩の書き直しで優先している記事）
 
-- eigo-programming-douji-manabu（平均11.0位・表示48回）
-- ai-kudou-kaihatsu-manabikata-engineer（平均7.5位・表示45回）
 - wordpress-portfolio-tsukurikata-mikeiken（平均15.6位・表示44回）
 - reskilling-hojokin-tenshoku-shinai（平均7.7位・表示39回）
 - javascript-dokugaku-muzukashii（平均8.4位・表示36回）
+- programming-school-loan-shinsa（平均10.4位・表示34回）
+- programming-school-taimen-online-chigai（平均4.4位・表示34回）
 
 ## 最近の改善（毎週の改善ルーチン）
 
@@ -56,6 +56,7 @@ ASPで提携したら `config/programs.yaml` の `url` に広告リンクを貼�
 
 | 日時 | 公開 | 改善 | 見送り | エラー |
 |---|---|---|---|---|
+| 2026-12-14T21:49:37+00:00 | 1 | 0 | 0 |  |
 | 2026-12-14T09:49:43+00:00 | 1 | 0 | 0 |  |
 | 2026-12-14T09:48:18+00:00 | 0 | 0 | 1 | 既存記事claude-code-school-osusume・claude-code-kenshu-kojin-osusumeと検索意図が重複 |
 | 2026-12-14T03:50:00+00:00 | 1 | 0 | 0 |  |
@@ -65,4 +66,3 @@ ASPで提携したら `config/programs.yaml` の `url` に広告リンクを貼�
 | 2026-12-13T09:48:20+00:00 | 0 | 0 | 1 | 既存記事chatgpt-shigoto-tsukaikataと検索意図が重複 |
 | 2026-12-13T03:49:24+00:00 | 1 | 0 | 0 |  |
 | 2026-12-13T03:48:13+00:00 | 0 | 0 | 1 | canva.comが403で公式の機能・条件を確認できない |
-| 2026-12-13T03:48:12+00:00 | 0 | 0 | 1 | canva.comが403で公式の機能・条件を確認できない |
