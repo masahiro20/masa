@@ -233,3 +233,18 @@ candidates:
   url: https://careerjp.net/
   status: added
   checked: '2026-12-13'
+- name: RIコンサルティング（ビジネスWebマーケター育成コース）
+  url: https://ri-c.co.jp/reskilling_go/
+  status: skipped
+  reason: 公式ページ（2025年7月のお知らせ）に「学習システムの整備が完了し次第、募集を開始」とあり、受講できる状態か確かめられない
+  checked: '2026-12-14'
+- name: オープンループパートナーズ
+  url: https://www.olp.co.jp/lp/reskilling
+  status: skipped
+  reason: リスキリング事業の対象と書かれているが、講座はITから法律系の資格まで幅広く、IT・Web・AIのスクールとして載せられる対象講座・料金が確認できない
+  checked: '2026-12-14'
+- name: Global Marketing Academy（estra）
+  url: https://gma.sizebook.co.jp/
+  status: retry
+  reason: 2026-12-14 は公式ページの本文が少なく（スクリプト表示）、補助の対象講座・条件を確かめられなかった
+  checked: '2026-12-14'
