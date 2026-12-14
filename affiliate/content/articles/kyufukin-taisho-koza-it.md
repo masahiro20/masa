@@ -97,7 +97,7 @@ sources:
 
 給付金は、講座を修了したことが前提となる制度です。**途中でやめてしまうと給付を受けられない**ため、自分の生活の中で最後まで受講できるかも考えておきましょう。
 
-給付金を受けるための条件（雇用保険の加入期間など）は {{link:programming-school-kyufukin-conditions|プログラミングスクールの給付金は誰が対象？}}、修了後の申請の流れは {{link:kyoiku-kunren-kyufukin-shinsei-nagare|教育訓練給付金の申請の流れと必要書類}} で整理しています。
+給付金を受けるための条件（雇用保険の加入期間など）は {{link:programming-school-kyufukin-conditions|プログラミングスクールの給付金は誰が対象？}}、修了後の申請の流れは {{link:kyoiku-kunren-kyufukin-shinsei-nagare|教育訓練給付金の申請の流れと必要書類}} で整理しています。社会人として大学院に通う場合に使えるかは {{link:kyufukin-daigakuin-jouken|教育訓練給付金は大学院でも使えるか}} で整理しています。
 
 ## 給付金を受け取るまでのお金の流れ
 
