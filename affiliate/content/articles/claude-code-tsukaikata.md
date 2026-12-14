@@ -136,6 +136,8 @@ Claude Codeは**適切なファイルを見つけ、変更内容を表示**し�
 
 ## 学び方を選ぶときは
 
+使い方に慣れてきたら、AI駆動開発としてどう学びを深めるかを{{link:ai-kudou-kaihatsu-manabikata-engineer|AI駆動開発の学び方（エンジニア向け5ステップ）}}で整理しています。
+
 導入から実践までを講師に教わりながら短時間で押さえたい人は、{{aff:learning-ai-coding|Claude Code研修（AI駆動開発協会）}}のように、2時間で学べる研修を利用する方法があります。
 
 {{aff:learning-ai-coding}}
