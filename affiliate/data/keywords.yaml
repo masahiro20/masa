@@ -2,6 +2,70 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: プログラミングスクール サブスク
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 教育訓練給付金 申請期限 過ぎた
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: リスキリング補助金 個人 申請方法
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: claude code 講座 オンライン
+  intent: commercial
+  category: school
+  program: learning-ai-coding
+  score: 48000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: ハロー パソコン教室 評判
+  intent: transactional
+  category: school
+  program: learning-hello-pc
+  score: 22500.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: canva ai スライド 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva 動画 編集 使い方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 年末調整 副業 バレる
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: conoha ai canvas 使い方
   intent: informational
   category: tools
