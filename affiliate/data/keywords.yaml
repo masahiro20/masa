@@ -2,22 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: プログラミングスクール サブスク
-  intent: commercial
-  category: school
-  program: school-general
-  score: 90000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: 教育訓練給付金 申請期限 過ぎた
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 75000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: リスキリング補助金 個人 申請方法
   intent: informational
   category: school
@@ -592,6 +576,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: douga-henshu-fukugyo-shoshinsha
+- keyword: 教育訓練給付金 申請期限 過ぎた
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kyufukin-shinsei-kigen-sugita
 - keyword: 教育訓練給付金 振込 いつ
   intent: informational
   category: school
@@ -2300,6 +2293,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kyufukin-part・kyufukin-2kaime-jouken・senmon-jissen-kyufukin-nenreiと検索意図が重複（雇用保険の加入要件と加入期間の数え方を扱い済み）
+- keyword: プログラミングスクール サブスク
+  intent: commercial
+  category: school
+  program: school-general
+  score: 90000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事programming-school-kayoi-houdaiと検索意図が重複
 - keyword: coachtech 給付金
   intent: commercial
   category: school
