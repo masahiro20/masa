@@ -297,3 +297,4 @@
 {"ts": "2026-12-15T03:48:20+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 動画 編集 使い方"], "errors": ["公式情報（canva.com）が取得できず手順を確認できない"]}
 {"ts": "2026-12-15T03:50:03+00:00", "source": "routine", "published": ["nenmatsu-chousei-fukugyo-bareru"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-15T09:49:45+00:00", "source": "routine", "published": ["conoha-ai-canvas-tsukaikata"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-15T21:49:37+00:00", "source": "routine", "published": ["fukugyo-kaigyou-merit-demerit"], "refreshed": [], "rejected": [], "errors": []}
