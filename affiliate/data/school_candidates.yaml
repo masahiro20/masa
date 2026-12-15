@@ -187,14 +187,13 @@ candidates:
   checked: '2026-12-08'
 - name: Find me!（Zealox）
   url: https://findme-school.com/subsidy/
-  status: retry
-  reason: 2026-12-08 は公式サイトの「リスキリングを通じたキャリアアップ支援事業」のページが開けたが、本文が画像表示で文字として読めず、対象コース・条件を確かめられなかった
-  checked: '2026-12-08'
+  status: added
+  checked: '2026-12-15'
 - name: SHElikes（SHE）
   url: https://shelikes.jp/
-  status: retry
-  reason: 2026-12-08 は公式サイトのトップのタイトルに補助金の記載があるが、本文が読めず（リスキリング用ページは404）、対象コースを確かめられなかった
-  checked: '2026-12-08'
+  status: added
+  reason: 2026-12-15 に確認したところ、一覧（schools.yaml）に 2026-11-25 から掲載済みだった
+  checked: '2026-12-15'
 - name: シゴトAI（GFS Education）
   url: https://shigoto-ai.com/introduction
   status: added
