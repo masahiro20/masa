@@ -293,3 +293,6 @@
 {"ts": "2026-12-14T09:48:18+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["claude code 講座 オンライン"], "errors": ["既存記事claude-code-school-osusume・claude-code-kenshu-kojin-osusumeと検索意図が重複"]}
 {"ts": "2026-12-14T09:49:43+00:00", "source": "routine", "published": ["reskilling-hojokin-kojin-shinsei-houhou"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-14T21:49:37+00:00", "source": "routine", "published": ["hello-pasokon-kyoushitsu-hyouban"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-15T03:48:14+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva ai スライド 作り方"], "errors": ["公式情報（canva.com）が取得できず手順を確認できない"]}
+{"ts": "2026-12-15T03:48:20+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["canva 動画 編集 使い方"], "errors": ["公式情報（canva.com）が取得できず手順を確認できない"]}
+{"ts": "2026-12-15T03:50:03+00:00", "source": "routine", "published": ["nenmatsu-chousei-fukugyo-bareru"], "refreshed": [], "rejected": [], "errors": []}
