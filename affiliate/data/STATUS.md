@@ -1,8 +1,8 @@
 # 運用ステータス（自動更新）
 
-- 最終更新: 2026-12-15 09:49 UTC
-- 公開記事数: 232
-- キーワード在庫: 10件（見送り 70件）
+- 最終更新: 2026-12-15 21:49 UTC
+- 公開記事数: 233
+- キーワード在庫: 9件（見送り 70件）
 - 今月のAPI費用（概算）: $0.00 / 上限 $50
 - 提携済み案件: 53 / 58
 
@@ -21,11 +21,11 @@
 
 ## 伸ばしどころ（毎晩の書き直しで優先している記事）
 
-- wordpress-portfolio-tsukurikata-mikeiken（平均15.6位・表示44回）
-- reskilling-hojokin-tenshoku-shinai（平均7.7位・表示39回）
 - javascript-dokugaku-muzukashii（平均8.4位・表示36回）
 - programming-school-loan-shinsa（平均10.4位・表示34回）
 - programming-school-taimen-online-chigai（平均4.4位・表示34回）
+- html-css-javascript-dokugaku（平均5.5位・表示33回）
+- it-tenshoku-mikeiken-30dai-josei（平均16.3位・表示31回）
 
 ## 最近の改善（毎週の改善ルーチン）
 
@@ -56,6 +56,7 @@ ASPで提携したら `config/programs.yaml` の `url` に広告リンクを貼�
 
 | 日時 | 公開 | 改善 | 見送り | エラー |
 |---|---|---|---|---|
+| 2026-12-15T21:49:37+00:00 | 1 | 0 | 0 |  |
 | 2026-12-15T09:49:45+00:00 | 1 | 0 | 0 |  |
 | 2026-12-15T03:50:03+00:00 | 1 | 0 | 0 |  |
 | 2026-12-15T03:48:20+00:00 | 0 | 0 | 1 | 公式情報（canva.com）が取得できず手順を確認できない |
@@ -65,4 +66,3 @@ ASPで提携したら `config/programs.yaml` の `url` に広告リンクを貼�
 | 2026-12-14T09:48:18+00:00 | 0 | 0 | 1 | 既存記事claude-code-school-osusume・claude-code-kenshu-kojin-osusumeと検索意図が重複 |
 | 2026-12-14T03:50:00+00:00 | 1 | 0 | 0 |  |
 | 2026-12-14T03:48:26+00:00 | 0 | 0 | 1 | 既存記事programming-school-kayoi-houdaiと検索意図が重複 |
-| 2026-12-13T21:50:19+00:00 | 1 | 0 | 0 |  |
