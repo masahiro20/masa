@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: conoha ai canvas 使い方
-  intent: informational
-  category: tools
-  program: tools-conoha-ai-canvas
-  score: 2500.0
-  status: queued
-  boost: 2.5
-  source: google-suggest
 - keyword: 副業 開業届 メリット デメリット
   intent: informational
   category: fukugyo
@@ -1779,6 +1771,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: 40dai-web-seisaku-fukugyo
+- keyword: conoha ai canvas 使い方
+  intent: informational
+  category: tools
+  program: tools-conoha-ai-canvas
+  score: 2500.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: conoha-ai-canvas-tsukaikata
 - keyword: 青色申告 白色申告 違い 副業
   intent: commercial
   category: fukugyo
