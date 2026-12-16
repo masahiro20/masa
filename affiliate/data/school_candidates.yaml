@@ -247,3 +247,12 @@ candidates:
   status: retry
   reason: 2026-12-14 は公式ページの本文が少なく（スクリプト表示）、補助の対象講座・条件を確かめられなかった
   checked: '2026-12-14'
+- name: STUDIO US（AHGS）
+  url: https://studio-us.org/reskilling-movie/
+  status: added
+  checked: '2026-12-16'
+- name: デジタルハリウッドSTUDIO広島（フェローズ）
+  url: https://dhhiroshima.kubota-s.com/reskilling-school/
+  status: skipped
+  reason: 公式ページに「リスキリング制度のご利用は、2026年10月生までが対象です」とあり、現在の受付が終わっている
+  checked: '2026-12-16'
