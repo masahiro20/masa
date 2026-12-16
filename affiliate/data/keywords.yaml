@@ -2,11 +2,83 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 副業 20万以下 確定申告 したら どうなる
+- keyword: 生成ai スクール 口コミ
+  intent: commercial
+  category: school
+  program: school-bytech-genai
+  score: 90000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 社内se 楽すぎ
+  intent: informational
+  category: career
+  program: career-shanai-se
+  score: 46152.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: webデザインスクール 無駄
+  intent: commercial
+  category: school
+  program: school-webdesign
+  score: 12000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: キャリアコーチング 費用
+  intent: commercial
+  category: career
+  program: career-coaching
+  score: 12000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: フリーランスエンジニア 案件 決まらない
+  intent: informational
+  category: career
+  program: career-freelance
+  score: 12000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: フリーランスエンジニア 案件 掛け持ち
+  intent: informational
+  category: career
+  program: career-freelance
+  score: 12000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: webデザインスクール 職業訓練
+  intent: informational
+  category: school
+  program: school-webdesign
+  score: 6000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: mos 資格 勉強時間
+  intent: informational
+  category: learning
+  program: learning-hello-pc
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: mos 資格 難易度
+  intent: informational
+  category: learning
+  program: learning-hello-pc
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 確定申告 個人事業主 必要書類
   intent: informational
   category: fukugyo
-  program: tools-accounting-yayoi
-  score: 900.0
+  program: tools-accounting
+  score: 4500.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -2005,6 +2077,15 @@ keywords:
   score: 1000.0
   status: published
   slug: python-dokugaku-roadmap-shakaijin
+- keyword: 副業 20万以下 確定申告 したら どうなる
+  intent: informational
+  category: fukugyo
+  program: tools-accounting-yayoi
+  score: 900.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: fukugyo-20man-ika-kakutei-shinkoku
 - keyword: ccna 独学 参考書
   intent: commercial
   category: learning
