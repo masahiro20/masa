@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: mos 資格 勉強時間
-  intent: informational
-  category: learning
-  program: learning-hello-pc
-  score: 4500.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: mos 資格 難易度
   intent: informational
   category: learning
@@ -1700,6 +1692,15 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
+- keyword: mos 資格 勉強時間
+  intent: informational
+  category: learning
+  program: learning-hello-pc
+  score: 4500.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: mos-benkyou-jikan
 - keyword: 年末調整 副業 バレる
   intent: informational
   category: fukugyo
