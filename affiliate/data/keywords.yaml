@@ -2,30 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: webデザインスクール 無駄
-  intent: commercial
-  category: school
-  program: school-webdesign
-  score: 12000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: キャリアコーチング 費用
-  intent: commercial
-  category: career
-  program: career-coaching
-  score: 12000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: フリーランスエンジニア 案件 決まらない
-  intent: informational
-  category: career
-  program: career-freelance
-  score: 12000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: フリーランスエンジニア 案件 掛け持ち
   intent: informational
   category: career
@@ -1386,6 +1362,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: programming-school-shakaijin-muryo
+- keyword: フリーランスエンジニア 案件 決まらない
+  intent: informational
+  category: career
+  program: career-freelance
+  score: 12000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: freelance-engineer-anken-kimaranai
 - keyword: canva 副業 初心者
   intent: commercial
   category: fukugyo
@@ -2606,6 +2591,26 @@ keywords:
   source: google-suggest
   issues:
   - Canva公式の料金・機能ページが自動取得を拒否（403）し、料金や無料版との違いを公式情報で確認できないため
+- keyword: キャリアコーチング 費用
+  intent: commercial
+  category: career
+  program: career-coaching
+  score: 12000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事career-coaching-muryo-yuryo-chigaiと検索意図が重複
+- keyword: webデザインスクール 無駄
+  intent: commercial
+  category: school
+  program: school-webdesign
+  score: 12000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事web-designer-mikeiken-school-hitsuyouと検索意図が重複
 - keyword: canva 仕事にする
   intent: commercial
   category: fukugyo
