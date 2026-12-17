@@ -609,3 +609,6 @@ video.slide-media.ready { opacity: 1; }
   .tool-strip a { padding: 8px 12px; font-size: 14px; }
   .body > .toc { margin: 28px 0 36px; }
 }
+
+.cta-banner + .aff-pixel + .cta-button, .cta-banner + .cta-button { margin-top: 16px; }
+.cta-box > .cta-banner { display: block; }

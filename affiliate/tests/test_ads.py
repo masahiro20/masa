@@ -93,6 +93,8 @@ def test_banner_shown_only_for_first_cta_when_text_ad_exists():
     out = expand_shortcodes("{{aff:c}}\n本文\n{{aff:c}}", programs)
     first, second = out.split("本文")
     assert 'class="cta-banner"' in first and "https://t.example/banner" in first and "bpx" in first
+    # バナーの下にテキスト広告のボタンも添える（画像が出ない環境でも押せるように）
+    assert 'class="cta-button"' in first and 'href="https://t.example/text"' in first and "無料で相談する" in first
     assert 'class="cta-button"' in second and "https://t.example/text" in second and "cta-banner" not in second
     # テキスト広告があるので文中リンクはテキスト広告のURLになる
     assert 'href="https://t.example/text"' in expand_shortcodes("{{aff:c|相談する}}", programs)
