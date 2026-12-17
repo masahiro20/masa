@@ -65,6 +65,11 @@ next のテーマが既存記事と同じ検索意図（言い回しが違うだ
 """
 
 
+# 書き直しの対象を広げる条件（検索の平均順位・表示回数・前回の更新からの日数）
+REWRITE_POSITION = (3, 30)
+REWRITE_MIN_IMPRESSIONS = 10
+REWRITE_STALE_DAYS = 21
+
 # この日付以降に公開された記事は、人に寄り添う書き方（guide の17〜22）で書かれているので書き直さない
 VOICE_V2_DATE = "2026-10-26"
 
@@ -85,6 +90,10 @@ REWRITE_GUIDE = """既存記事の書き直し（読む人に寄り添う文章�
   ctr  … 上の「直す箇所」に加えて、title と description を書き直してよい。主キーワードは title の前半に残し、
           読者が得るもの（結論・数字・比較の軸）を具体的に示す。description は audience の一文で始めたまま。
   rank … title は変えない。冒頭で検索の答えを2〜3文で示し、足りない論点・比較表・よくある質問を補う（+30% まで可）。
+          足りない論点は、記事の sources にある公式・公的なページを開いて確かめたことなら、新しい事実として足してよい
+          （新しい出典を足すときも公式・公的なページだけ。開けない・確かめられないことは書かない）。
+- 質を上げる点検（毎回）: 検索した人の疑問に冒頭3文で答えているか／同じ話の繰り返しを削ったか／表やリストのあとに
+  「結局どうすればいいか」があるか／CTAの直前に、その案件が読者のどんな状況に合うかを1文で書いたか。
 - 手順: rewrite-next で対象を受け取る → 各記事を Read して上の方針で Edit → `python -m engine validate content/articles/<slug>.md` が OK になるまで直す →
   `python -m engine rewrite-done <slug> …` で記録 → ブランチ claude/articles-<日本時間YYYYMMDD>-rewrite を push（PR は作らない）。
 """
@@ -125,26 +134,32 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
     targets = [target(by_slug[o["slug"]], o) for o in ops[: args.n]]
     picked = {t["slug"] for t in targets}
     targets += [target(a) for a in todo if a.slug not in picked][: args.n - len(targets)]
-    # 古い書き方の記事が尽きたら、検索に出ていて8〜30位にいる記事を、30日以上更新していないものから表示の多い順に回す
-    # （答えの補強と内部リンクで1ページ目をねらう。focus は rank なので title は変えない）
+    # 古い書き方の記事が尽きたら、検索に出ていて3〜30位にいる記事を、21日以上更新していないものから表示の多い順に回す
+    # （答えの補強と内部リンクで、2ページ目は1ページ目へ、4〜10位は上位3位をねらう。focus は rank なので title は変えない）
+    # 2026-12-17 ユーザー「新規は減らして改善する本数を毎日増やしましょう」で、新規を1日1本にし、書き直しを1日最大6本に増やした
     if len(targets) < args.n:
         today = datetime.now(timezone(timedelta(hours=9))).date()
         picked = {t["slug"] for t in targets}
 
         def stale(a) -> bool:
             try:
-                return (today - date.fromisoformat(str(a.updated or a.published))).days >= 30
+                return (today - date.fromisoformat(str(a.updated or a.published))).days >= REWRITE_STALE_DAYS
             except ValueError:
                 return False
 
         def page(a) -> dict:
             return pages.get(f"{base}/{a.url_path}") or {}
 
-        pool = [a for a in articles if a.slug not in picked and stale(a) and page(a).get("impressions", 0) >= 20
-                and 8 <= (page(a).get("position") or 0) <= 30]
+        pool = [a for a in articles if a.slug not in picked and stale(a)
+                and page(a).get("impressions", 0) >= REWRITE_MIN_IMPRESSIONS
+                and REWRITE_POSITION[0] <= (page(a).get("position") or 0) <= REWRITE_POSITION[1]]
         pool.sort(key=lambda a: (-impressions(a), not has_live_ad(a)))
-        targets += [target(a, {"kind": "rank", "reason": f"表示{int(impressions(a))}回・平均{page(a)['position']:.1f}位。"
-                                                         "答えの補強と内部リンクで1ページ目をねらう"})
+        def why(a) -> str:
+            pos = page(a)["position"]
+            goal = "上位3位" if pos <= 10 else "1ページ目"
+            return f"表示{int(impressions(a))}回・平均{pos:.1f}位。答えの補強と内部リンクで{goal}をねらう"
+
+        targets += [target(a, {"kind": "rank", "reason": why(a)})
                     for a in pool][: args.n - len(targets)]
     print(json.dumps({"targets": targets, "remaining": len(todo), "search_console_targets": len(ops),
                       "guide": REWRITE_GUIDE}, ensure_ascii=False, indent=1))
