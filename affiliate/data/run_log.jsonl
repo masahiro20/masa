@@ -304,3 +304,5 @@
 {"ts": "2026-12-17T03:48:19+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["webデザインスクール 無駄"], "errors": ["既存記事web-designer-mikeiken-school-hitsuyouと検索意図が重複"]}
 {"ts": "2026-12-17T03:48:27+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["キャリアコーチング 費用"], "errors": ["既存記事career-coaching-muryo-yuryo-chigaiと検索意図が重複"]}
 {"ts": "2026-12-17T03:50:34+00:00", "source": "routine", "published": ["freelance-engineer-anken-kimaranai"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-17T09:48:22+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["webデザインスクール 職業訓練"], "errors": ["既存記事web-designer-mikeiken-school-hitsuyou・hello-training-hyoubanと検索意図が重複"]}
+{"ts": "2026-12-17T09:49:41+00:00", "source": "routine", "published": ["freelance-engineer-anken-kakemochi"], "refreshed": [], "rejected": [], "errors": []}
