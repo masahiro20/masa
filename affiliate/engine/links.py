@@ -124,12 +124,18 @@ def expand_shortcodes(body: str, programs: dict[str, dict]) -> str:
             size = f' width="{w}" height="{h}"' if w and h else ""
             tracker = (f'<img class="aff-pixel" src="{html.escape(b_pixel, quote=True)}" width="1" height="1" alt="">'
                        if b_pixel else "")
+            # バナーだけだと、画像が読み込まれない環境（広告ブロックなど）で押せる所が無くなり、
+            # 画像を広告と見て読み飛ばす人も多い。テキスト広告があればボタンも下に添える
+            under = ""
+            if banner_url and url:
+                under = _anchor(url, program.get("cta") or "公式サイトを見る", pixel).replace(
+                    "<a ", '<a class="cta-button" ', 1)
             return (
                 f'\n\n<div class="cta-box"><span class="cta-label">PR</span><p class="cta-name">{name}</p>'
                 f'<a class="cta-banner" href="{html.escape(b_url, quote=True)}" rel="sponsored noopener" '
                 f'referrerpolicy="no-referrer-when-downgrade" target="_blank">'
                 f'<img src="{html.escape(banner, quote=True)}"{size} alt="{name}" loading="lazy" decoding="async"></a>'
-                f'{tracker}</div>\n\n'
+                f'{tracker}{under}</div>\n\n'
             )
         cta = program.get("cta") or "公式サイトを見る"
         button = (
