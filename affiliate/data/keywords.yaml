@@ -10,14 +10,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: 確定申告 個人事業主 必要書類
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 基本情報技術者 勉強時間 itパスポート合格者
   intent: informational
   category: learning
@@ -1692,6 +1684,15 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
+- keyword: 確定申告 個人事業主 必要書類
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kakutei-shinkoku-kojinjigyounushi-hitsuyou-shorui
 - keyword: mos 資格 勉強時間
   intent: informational
   category: learning

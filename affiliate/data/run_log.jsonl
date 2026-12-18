@@ -307,3 +307,4 @@
 {"ts": "2026-12-17T09:48:22+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["webデザインスクール 職業訓練"], "errors": ["既存記事web-designer-mikeiken-school-hitsuyou・hello-training-hyoubanと検索意図が重複"]}
 {"ts": "2026-12-17T09:49:41+00:00", "source": "routine", "published": ["freelance-engineer-anken-kakemochi"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-17T21:49:46+00:00", "source": "routine", "published": ["mos-benkyou-jikan"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-18T21:49:54+00:00", "source": "routine", "published": ["kakutei-shinkoku-kojinjigyounushi-hitsuyou-shorui"], "refreshed": [], "rejected": [], "errors": []}
