@@ -119,7 +119,7 @@ Canvaの細かい操作は使いながら覚えられるので、ここでは作
 - 誤字や日付、曜日の間違いがないか
 :::
 
-デザインの基本を順番に学びたい人は、{{link:canva-design-benkyou}}で独学の進め方を整理しています。SNS用の告知画像を作りたい人は、{{link:canva-insta-toukou-tsukurikata}}も参考にしてください。
+デザインの基本を順番に学びたい人は、{{link:canva-design-benkyou}}で独学の進め方を整理しています。SNS用の告知画像を作りたい人は、{{link:canva-insta-toukou-tsukurikata}}も参考にしてください。講座を使うか独学で進めるかで迷っている人は、{{link:canva-kouza-online|Canvaのオンライン講座の選び方と独学との違い}}で比べ方を整理しています。
 
 ## チラシを作るときに気をつけたいこと
 
