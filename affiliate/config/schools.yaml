@@ -608,3 +608,16 @@ schools:
         source: https://studio-us.org/reskilling-movie/
         checked: '2026-12-16'
         note: 雇用契約がある在職者で、雇用主の変更を伴う転職を目指す人が対象（公務員・経営者・フリーランス・個人事業主・無職は対象外）。受講修了時に受講料（税抜）の50%、転職して1年継続就業が確認できると追加で20%が返還される。2027年3月31日までに講座の修了基準を満たす必要があり、キャリア支援のフォローアップは2028年3月31日まで。年齢制限はない。
+  - id: wannabe-academy
+    short: Wannabe Academy
+    name: Wannabe Academy（ワナビーアカデミー）
+    official: https://wannabe.web.shareway.jp/
+    fields: [marketing]
+    format: [online]
+    summary: 実務経験が積めるWebマーケティングのスクール。Webマーケティング経験者が土日2日で学ぶAmazon・楽天運用コースなどがある。
+    subsidies:
+      - system: reskilling
+        course: Amazon・楽天運用コース（受講料は実質2.6万円・税込、条件あり）
+        source: https://wannabe.web.shareway.jp/
+        checked: '2026-12-18'
+        note: 公式ページのタイトルと説明文に「経済産業省が推進するリスキリングを通じたキャリアアップ支援事業に選ばれた」とある。補助の対象者・条件・金額の内訳は、ページの本文が表示されず確認できていない（説明文に「条件あり」とある）。
