@@ -39,6 +39,8 @@ JavaScriptの独学が難しく感じやすいのは、**HTMLやCSSのように�
 | エラーの原因が分からない | エラーメッセージで検索する、AIツールに説明してもらう |
 | 教材が難しすぎると感じる | 入門向けの教材に変え、一つを最後まで進める |
 
+HTMLとCSSをどこまで押さえてからJavaScriptに進めばいいかは、{{link:html-css-javascript-dokugaku|HTML・CSS・JavaScriptを独学する順番と学ぶ範囲}}で整理しています。
+
 :::summary この記事で分かること
 - JavaScriptの独学が難しいと感じやすい理由
 - 初心者がつまずきやすいところ
