@@ -127,6 +127,8 @@ OpenAIのヘルプセンターでは、ChatGPTの**出力が正確でなかっ�
 
 ## 学び方を選ぶときは
 
+個人で受けられる研修や、Anthropicが公開している無料講座の違いは{{link:claude-code-kenshu-kojin-osusume|Claude Code研修を個人で受ける方法と無料講座}}で比べています。
+
 Claude Codeの導入から実践までを、講師に教わりながら短時間で押さえたい人は、{{aff:learning-ai-coding|Claude Code研修（AI駆動開発協会）}}の詳細ページで、研修の内容や受講日を確認してみてください。
 
 {{aff:learning-ai-coding}}
