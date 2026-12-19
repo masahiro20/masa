@@ -2,11 +2,83 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: プログラミング 独学 就職
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 転職エージェント 30代 フリーター
+  intent: commercial
+  category: career
+  program: career-coaching
+  score: 12000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: excel 資格 どれがいい
+  intent: commercial
+  category: learning
+  program: learning-hello-pc
+  score: 9000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: webデザイナー ポートフォリオ
+  intent: informational
+  category: school
+  program: school-webdesign
+  score: 6000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: mos 資格 難易度
   intent: informational
   category: learning
   program: learning-hello-pc
   score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: ai 資格 無料
+  intent: informational
+  category: learning
+  program: learning-online-course
+  score: 1500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 生成ai 副業 案件
+  intent: informational
+  category: fukugyo
+  program: side-crowdsourcing
+  score: 600.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 生成ai 副業 本
+  intent: commercial
+  category: fukugyo
+  program: learning-books
+  score: 600.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 基本情報技術者 意味ない
+  intent: informational
+  category: learning
+  program: learning-books
+  score: 300.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 基本情報技術者 合格率
+  intent: informational
+  category: learning
+  program: learning-books
+  score: 300.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -717,6 +789,15 @@ keywords:
   score: 60000.0
   status: published
   slug: programming-school-choice-for-workers
+- keyword: エンジニア 転職 未経験 何 歳 まで
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: engineer-tenshoku-mikeiken-nansai-made
 - keyword: キャリア相談 ai
   intent: informational
   category: career
