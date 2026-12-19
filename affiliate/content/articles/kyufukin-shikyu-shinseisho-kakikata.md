@@ -105,7 +105,7 @@ sources:
 
 「教育訓練給付金 支給申請書 電子申請」という検索も見られます。厚生労働省のチェックリストでは、2024年2月1日以降の支給申請は電子・郵送・代理人による申請が可能になり、電子申請は「e-Gov電子申請」からできると案内されています。電子申請の場合、添付書類はスキャンや撮影で作成したデータ（PDF、JPEG形式）でもよいとされています。
 
-申請の流れ全体は{{link:kyoiku-kunren-kyufukin-shinsei-nagare}}で、電子申請のやり方は{{link:kyufukin-denshi-shinsei-yarikata}}で整理しています。教育訓練経費等確認書の入手方法と書き方は{{link:kyoiku-kunren-keihi-kakuninsho}}でまとめています。
+申請の流れ全体は{{link:kyoiku-kunren-kyufukin-shinsei-nagare}}で、電子申請のやり方は{{link:kyufukin-denshi-shinsei-yarikata}}で整理しています。教育訓練経費等確認書の入手方法と書き方は{{link:kyoiku-kunren-keihi-kakuninsho}}でまとめています。特定一般教育訓練や専門実践教育訓練で、資格取得や就職のあとに受け取れる追加分の申請期限は{{link:kyufukin-tsuika-kyufu-kigen|教育訓練給付金の追加給付の期限と条件}}で整理しています。
 
 編集部としては、支給申請書を書く前に、修了証明書・領収書・返還金明細書を机の上に並べて、日付と金額に付せんを貼っておく方法をおすすめします。どの数字をどの欄に写すかが見えやすくなり、記入ミスを減らせます。
 
