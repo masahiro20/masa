@@ -142,8 +142,8 @@ candidates:
 - name: テックエリート（StockSun）
   url: https://stock-sun.com/school/
   status: retry
-  reason: 2026-12-13 も公式サイトが403（Cloudflareの確認画面）で開けなかった
-  checked: '2026-12-13'
+  reason: 2026-12-20 も公式サイトが403（Cloudflareの確認画面）で開けなかった（12/6から続いている）
+  checked: '2026-12-20'
 - name: ライフシフトラボ
   url: https://lifeshiftlab.jp/tenshoku/
   status: skipped
