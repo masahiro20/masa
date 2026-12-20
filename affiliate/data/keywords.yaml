@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: プログラミング 独学 就職
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 54000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 転職エージェント 30代 フリーター
   intent: commercial
   category: career
@@ -789,6 +781,15 @@ keywords:
   score: 60000.0
   status: published
   slug: programming-school-choice-for-workers
+- keyword: プログラミング 独学 就職
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: programming-dokugaku-shushoku
 - keyword: エンジニア 転職 未経験 何 歳 まで
   intent: informational
   category: career
