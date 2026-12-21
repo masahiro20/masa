@@ -49,7 +49,8 @@ function createApi({ store, env = process.env, fetchImpl = fetch }) {
   const turn = createTurn(env, fetchImpl);
   const ai = createAi(env, fetchImpl);
   const google = createGoogle({ env, keys, fetchImpl });
-  const MAX_PEERS = Math.min(Number(env.MAX_PEERS || 6), 8);
+  // 全員が直接つながる作りなので、端末と回線の負担から 10 名までにする（それ以上は中継サーバーが要る）
+  const MAX_PEERS = Math.min(Number(env.MAX_PEERS || 10), 10);
   const RETENTION = Number(env.MEETING_RETENTION_DAYS || 180) * 86400;
   const PUBLIC_URL = (env.PUBLIC_URL || '').replace(/\/$/, '');
   const transcription = env.TRANSCRIBE_PROVIDER === 'webspeech' && env.TRANSCRIBE_EXTERNAL_APPROVED === '1' ? 'webspeech' : 'none';
@@ -599,6 +600,11 @@ function createApi({ store, env = process.env, fetchImpl = fetch }) {
       ['DEL', `inbox:${room.id}:${me.id}`],
     ]);
     await sweep(room, peers);
+    // 通話中の人がいるあいだは、リンクの期限を延ばす（予定の時刻を過ぎても、話している途中で切らない）
+    if (me.state === 'joined' && room.endedReason !== 'ended' && room.expiresAt > now - 15 * 60e3 && room.expiresAt - now < 30 * 60e3) {
+      room.expiresAt = now + 2 * 3600e3; room.ended = false; room.endedReason = null;
+      await saveRoom(room);
+    }
     const out = { events: (events || []).map((e) => JSON.parse(e)), state: me.state };
     if (room.ended) out.state = 'ended';
     // 一覧は入室済みの人にだけ返す（待合室の人に、中にいる人の名前を見せない）
@@ -673,7 +679,7 @@ function createApi({ store, env = process.env, fetchImpl = fetch }) {
     if (action === 'state') {
       const screen = bool(b.screen);
       if (screen && me.role !== 'host' && !room.perms.guestScreen) return fail(403, '画面共有は主催者の許可が必要です');
-      await push(room.id, joinedIds(peers, me.id), 'peer-state', { id: me.id, mic: bool(b.mic), cam: bool(b.cam), screen });
+      await push(room.id, joinedIds(peers, me.id), 'peer-state', { id: me.id, mic: bool(b.mic), cam: bool(b.cam), screen, near: bool(b.near) });
       return ok({ ok: true });
     }
     if (action === 'react') {

@@ -42,6 +42,8 @@ let room = { perms: { guestScreen: false, guestAnnotate: true, guestBoard: true,
 let iceServers = [{ urls: ['stun:stun.l.google.com:19302'] }];
 let camStream = null; let screenStream = null;
 let micOn = true; let camOn = true;
+// 音声統合：同じ部屋にほかの端末が参加しているとき、この端末のマイクとスピーカーを止めて映像だけで参加する（声が二重・ハウリングにならない）
+let near = false;
 let inCall = false; let polling = false; let lastActivity = 0; let failCount = 0;
 let unread = 0; let sideTab = null; let handUp = false; let hostToken = null; let staff = null; let myStaff = null;
 let wbOpen = false; let annOn = false; let sharerId = null;
@@ -202,7 +204,12 @@ const camView = () => (fx.active ? fx.stream : camStream);
 function outgoingVideo() { if (screenStream) return screenStream.getVideoTracks()[0] || null; return camOn ? sendCam() : null; }
 
 function refreshLocal() {
+  if (near) micOn = false;
   const a = audioTrack(); if (a) a.enabled = micOn;
+  document.querySelectorAll('audio.remote').forEach((x) => { x.muted = near; });
+  document.body.classList.toggle('near-on', near);
+  $('nearBadge').classList.toggle('hidden', !near);
+  if ($('nearChk')) $('nearChk').checked = near;
   const v = camTrack(); if (v) v.enabled = camOn;
   fx.setSource(v); fx.setPaused(!camOn);
   if (rec.active) rec.setLocal(a);
@@ -231,7 +238,7 @@ function refreshLocal() {
   }
   setTimeout(tuneSenders, 300);
   updateSelfTile();
-  post('state', { mic: micOn, cam: camOn && !!v, screen: !!screenStream }).catch(() => {});
+  post('state', { mic: micOn, cam: camOn && !!v, screen: !!screenStream, near }).catch(() => {});
 }
 
 // ---- 機器の名前と一覧 ----
@@ -553,8 +560,9 @@ function togglePin(tile) {
   layout();
 }
 
-function setTileState(tile, { mic, cam, screen }) {
+function setTileState(tile, { mic, cam, screen, near: nr }) {
   tile.querySelector('.avatar').classList.toggle('hidden', !!(cam || screen));
+  tile.classList.toggle('near', !!nr);
   tile.querySelector('.mic').innerHTML = mic ? '' : ICON.micOff;
   tile.classList.toggle('screen', !!screen);
   layout();
@@ -566,7 +574,7 @@ function updateSelfTile() {
   const v = selfTile.querySelector('video');
   const stream = screenStream || camView();
   if (v.srcObject !== stream) v.srcObject = stream;
-  setTileState(selfTile, { mic: micOn, cam: camOn && !!camTrack(), screen: !!screenStream });
+  setTileState(selfTile, { mic: micOn, cam: camOn && !!camTrack(), screen: !!screenStream, near });
 }
 
 function layout() {
@@ -669,7 +677,8 @@ function updateAlone() {
 function tuneSenders() {
   const n = peers.size;
   // 1 対 1 なら十分な画質（720p）。人数が増えるほど 1 人あたりを抑える（全員接続で上りが詰まらないように）
-  const camMax = n <= 1 ? 2500000 : n === 2 ? 1600000 : n === 3 ? 1100000 : 800000;
+  const camMax = n <= 1 ? 2500000 : n === 2 ? 1600000 : n === 3 ? 1100000 : n === 4 ? 800000 : n <= 6 ? 550000 : 380000;
+  const camScale = n >= 7 ? 2 : n >= 5 ? 1.5 : 1; // 大人数では映像を小さくして送る（10 名まで）
   for (const p of peers.values()) {
     for (const snd of p.pc.getSenders()) {
       if (!snd.track || !snd.getParameters) continue;
@@ -678,7 +687,7 @@ function tuneSenders() {
         if (!prm.encodings || !prm.encodings.length) continue;
         const e = prm.encodings[0];
         if (snd.track.kind === 'audio') { e.priority = 'high'; e.networkPriority = 'high'; }
-        else { e.maxBitrate = screenStream ? (n <= 2 ? 3000000 : 2000000) : camMax; e.priority = 'low'; e.networkPriority = 'low'; e.maxFramerate = screenStream ? 15 : 30; }
+        else { e.maxBitrate = screenStream ? (n <= 2 ? 3000000 : n <= 5 ? 2000000 : 1200000) : camMax; e.scaleResolutionDownBy = screenStream ? 1 : camScale; e.priority = 'low'; e.networkPriority = 'low'; e.maxFramerate = screenStream ? 15 : 30; }
         snd.setParameters(prm).catch(() => {});
       } catch (_) { /* 対応していないブラウザ */ }
     }
@@ -699,7 +708,7 @@ function createPeer(id, name, role, initiator) {
   const stream = new MediaStream();
   const tile = makeTile(id, name, role, false);
   tile.querySelector('video').srcObject = stream;
-  const audio = document.createElement('audio'); audio.className = 'remote'; audio.autoplay = true; audio.dataset.peer = id;
+  const audio = document.createElement('audio'); audio.className = 'remote'; audio.autoplay = true; audio.dataset.peer = id; audio.muted = near;
   if (devices.speaker && audio.setSinkId) audio.setSinkId(devices.speaker).catch(() => {});
   $('audios').appendChild(audio);
   const peer = { pc, name, role, stream, tile, audio, pending: [], state: { mic: true, cam: true, screen: false }, initiator, queue: [], stats: {} };
@@ -1127,7 +1136,7 @@ const handlers = {
     if (!peers.has(id)) createPeer(id, name, role, false);
     waiting.delete(id);
     renderPeople();
-    post('state', { mic: micOn, cam: camOn && !!camTrack(), screen: !!screenStream }).catch(() => {});
+    post('state', { mic: micOn, cam: camOn && !!camTrack(), screen: !!screenStream, near }).catch(() => {});
   },
   'peer-left': ({ id, reason }) => {
     const p = peers.get(id);
@@ -1445,13 +1454,14 @@ function renderPeople() {
       row.append(ok, ng); box.appendChild(row); pane.appendChild(box);
     }
   }
-  const list = [{ id: me.peerId, name: `${me.name}（あなた）`, role: me.role, staff: me.staff, mic: micOn, self: true }, ...[...peers.entries()].map(([id, p]) => ({ id, name: p.name, role: p.role, staff: (rosterInfo.get(id) || {}).staff, mic: p.state.mic !== false, screen: p.state.screen }))];
+  const list = [{ id: me.peerId, name: `${me.name}（あなた）`, role: me.role, staff: me.staff, mic: micOn, near, self: true }, ...[...peers.entries()].map(([id, p]) => ({ id, name: p.name, role: p.role, staff: (rosterInfo.get(id) || {}).staff, mic: p.state.mic !== false, screen: p.state.screen, near: !!p.state.near }))];
   pane.appendChild(el('div', 'sect', `参加中（${list.length}）`));
   for (const x of list) {
     const row = el('div', 'person');
     row.appendChild(el('div', 'dot', initial(x.name)));
     const nm = el('div', 'nm', x.name);
     if (x.role === 'host') nm.appendChild(el('span', 'role', roleLabel(x.role, x.staff)));
+    if (x.near) nm.appendChild(el('span', 'role near-tag', '音声統合'));
     row.appendChild(nm);
     const m = el('div', 'm'); m.innerHTML = x.mic ? '' : ICON.micOff; row.appendChild(m);
     if (isHost() && !x.self && x.role !== 'host') {
@@ -1634,6 +1644,7 @@ function buildMoreMenu() {
     add($('wbBtn').classList.contains('on') ? 'ホワイトボードを閉じる' : 'ホワイトボード', () => $('wbBtn').click());
     if (document.body.classList.contains('is-staff')) add('メモ', () => $('notesBtn').click());
   }
+  add(near ? '音声統合をやめる（この端末で話す）' : '音声統合（同じ部屋の端末と声をまとめる）', () => setNear(!near));
   add('背景とエフェクト', fxDialog);
   add('カメラ・マイクの設定', deviceDialog);
   if (/Android|iPhone|iPad/.test(navigator.userAgent)) add('カメラを切り替える（前・後）', flipCamera);
@@ -1654,6 +1665,20 @@ const fxCustom = () => { try { return localStorage.getItem(FX_CUSTOM) || ''; } c
 const CARD_KEY = 'meet.card';
 const cardTitle = () => { try { return localStorage.getItem(CARD_KEY) || ''; } catch (_) { return ''; } };
 const cardInfo = (theme = 'dark') => ({ name: (myStaff && myStaff.name) || me.name || '', title: cardTitle(), theme });
+
+// 社員のログイン（この打ち合わせのページに戻ってくる）
+const canStaffLogin = () => !!(config && (config.googleLogin || config.staffLogin));
+function staffLoginUrl() {
+  const ret = encodeURIComponent(location.pathname);
+  return config.googleLogin ? `/api/auth/google/start?returnTo=${ret}` : `/?returnTo=${ret}`;
+}
+async function staffLoginFor(what) {
+  if (inCall) {
+    const ok = await modal('社員としてログイン', `${what}を使うには、社員としてログインします。いったんこの画面を離れ、ログインのあと、この打ち合わせに戻ってきます（通話はつなぎ直します）。`, [['やめる', false, 'ghost'], ['ログインする', true, 'primary']]);
+    if (!ok) return;
+  }
+  location.href = staffLoginUrl();
+}
 
 async function applyFx(mode, imageId, quiet) {
   fx.overloaded = false; fx.level = 0; fx.cost = 0;
@@ -1688,9 +1713,10 @@ async function fxDialog() {
   const grid = el('div', 'fx-grid'); wrap.appendChild(grid);
   const cur = fx.active ? { mode: fx.mode, imageId: fx.imageId } : { mode: 'none' };
   const items = [
-    ...(myStaff ? [
-      { mode: 'image', imageId: 'card', label: '名刺・ダーク', img: await cardThumb(cardInfo('dark')).catch(() => '') },
-      { mode: 'image', imageId: 'card-light', label: '名刺・ライト', img: await cardThumb(cardInfo('light')).catch(() => '') },
+    // 名刺は社員だけ（会社のロゴとログインの名前を出すため）。ログインしていない社員には、見本を見せてログインを案内する
+    ...(myStaff || canStaffLogin() ? [
+      { mode: 'image', imageId: 'card', label: '名刺・ダーク', img: await cardThumb(cardInfo('dark')).catch(() => ''), locked: !myStaff },
+      { mode: 'image', imageId: 'card-light', label: '名刺・ライト', img: await cardThumb(cardInfo('light')).catch(() => ''), locked: !myStaff },
     ] : []),
     { mode: 'none', label: 'なし', cls: 'fx-none' },
     { mode: 'blur-light', label: '少しぼかす', cls: 'fx-blur1' },
@@ -1703,7 +1729,8 @@ async function fxDialog() {
   for (const it of items) {
     const b = el('button', `fx-item ${it.cls || ''}`); b.type = 'button'; b.dataset.mode = it.mode; if (it.imageId) b.dataset.image = it.imageId;
     if (it.img) { const im = document.createElement('img'); im.src = it.img; im.alt = ''; b.appendChild(im); }
-    b.appendChild(el('span', '', it.label));
+    b.appendChild(el('span', '', it.locked ? `🔒 ${it.label}` : it.label));
+    if (it.locked) { b.classList.add('locked'); b.onclick = () => staffLoginFor('名刺の背景'); grid.appendChild(b); continue; }
     if (it.mode === cur.mode && (it.imageId || null) === (cur.imageId || null)) b.classList.add('on');
     b.onclick = async () => { mark(b); b.classList.add('busy'); await applyFx(it.mode, it.imageId); b.classList.remove('busy'); setPv(); };
     buttons.push(b); grid.appendChild(b);
@@ -1723,6 +1750,12 @@ async function fxDialog() {
     } catch (e) { toast(e.message || '画像を読み込めませんでした'); }
   };
   grid.append(add, file);
+  if (!myStaff && canStaffLogin()) {
+    const f = el('div', 'fx-card fx-login');
+    f.appendChild(el('p', 'muted small', '名刺の背景は、社員としてログインすると選べます（お名前はログインの名前で出ます）。'));
+    const b = el('button', 'btn sm', '社員としてログインする'); b.type = 'button'; b.onclick = () => staffLoginFor('名刺の背景');
+    f.appendChild(b); wrap.insertBefore(f, grid); // 一覧より上に出す（下だと隠れて気づかれない）
+  }
   if (myStaff) {
     // 名刺の背景に出す肩書き（名前はログインの名前を自動で使う）
     const f = el('div', 'field fx-card');
@@ -1881,13 +1914,14 @@ async function boot() {
   const asHost = !!(staff || hostToken);
   $('pinField').classList.toggle('hidden', !pub.requiresPin || asHost);
   $('hostNote').classList.toggle('hidden', !asHost);
-  if (!asHost && config.googleLogin) {
-    $('staffLogin').href = `/api/auth/google/start?returnTo=${encodeURIComponent(location.pathname)}`;
+  if (!myStaff && !hostToken && canStaffLogin()) {
+    $('staffLogin').href = staffLoginUrl();
+    $('staffLogin').textContent = config.googleLogin ? '担当者・社員の方は、会社の Google アカウントでログインしてから入室してください（名刺の背景・メモが使えます）' : '担当者・社員の方は、ログインしてから入室してください（名刺の背景・メモが使えます）';
     $('staffLogin').classList.remove('hidden');
   }
   let name = '';
   try { name = localStorage.getItem('meet.name') || ''; } catch (_) { /* 無ければ空 */ }
-  $('name').value = staff ? staff.name : name;
+  $('name').value = staff ? staff.name : (myStaff ? myStaff.name : name);
   if (staff) $('name').disabled = true;
   const syncName = () => { const n = $('name').value.trim(); $('previewName').textContent = n; $('pvAvatar').textContent = initial(n); };
   $('name').addEventListener('input', syncName); syncName();
@@ -1895,7 +1929,22 @@ async function boot() {
   await openDevices();
 }
 
-$('pMic').onclick = $('mic').onclick = () => { micOn = !micOn; refreshLocal(); renderPeople(); };
+$('pMic').onclick = $('mic').onclick = async () => {
+  if (near && !micOn) {
+    const ok = await modal('音声統合をやめますか？', 'いまは同じ部屋の端末で声をまとめているため、この端末のマイクとスピーカーを止めています。この端末で話すと、近くの端末と声が重なったり、ハウリングが起きることがあります。', [['このまま', false, 'ghost'], ['この端末で話す', true, 'primary']]);
+    if (!ok) return;
+    near = false;
+  }
+  micOn = !micOn; refreshLocal(); renderPeople();
+};
+// 音声統合の切り替え
+function setNear(on) {
+  near = !!on;
+  if (!near) micOn = !inCall; // 通話中にやめたときは、マイクを切ったまま（話すときにマイクのボタンを押す）
+  refreshLocal(); renderPeople();
+  if (inCall) toast(near ? '音声統合：この端末のマイクとスピーカーを止めました。声は同じ部屋の端末でまとめて届けます' : '音声統合をやめました。この端末で話すときは、マイクのボタンを押してください', null, 6000);
+}
+$('nearChk').onchange = () => setNear($('nearChk').checked);
 $('pCam').onclick = $('cam').onclick = () => { camOn = !camOn; refreshLocal(); };
 $('pSettings').onclick = deviceDialog;
 $('pFx').onclick = fxDialog;

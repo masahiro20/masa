@@ -582,3 +582,15 @@ body.cr .cap-head small { text-align: right; }
 }
 html:has(body.cr), body.cr { height: auto; min-height: 100%; }
 @media (max-width: 560px) { .cr-word { font-size: 80px; } }
+
+/* ---------- 音声統合（同じ部屋の端末と声をまとめる） ---------- */
+.near-opt { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 16px; padding: 12px 14px; border-radius: 16px; background: rgba(59,52,46,.06); cursor: pointer; font-size: 13px; line-height: 1.6; }
+.near-opt input { width: 18px; height: 18px; margin-top: 2px; flex: none; accent-color: #3b342e; }
+.near-opt b { font-weight: 700; }
+.near-opt small { display: block; color: var(--ink-3, #6b645c); font-size: 11.5px; margin-top: 2px; }
+.tile.near .name::after { content: '音声統合'; margin-left: 6px; padding: 0 7px; border-radius: 999px; background: rgba(255,255,255,.9); color: #3b342e; font-size: 10.5px; font-weight: 700; line-height: 18px; }
+.person .near-tag { background: rgba(59,52,46,.1); color: #3b342e; }
+/* 名刺の背景（ログイン前は見本だけ） */
+.fx-item.locked img { filter: grayscale(.5) brightness(.75); }
+.fx-login { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 0 0 12px; padding: 10px 12px; border-radius: 14px; background: rgba(59,52,46,.06); }
+.fx-login p { margin: 0; flex: 1 1 220px; }

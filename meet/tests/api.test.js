@@ -574,7 +574,7 @@ test('4 人（主催者 1・お客様 3）が入り、途中退出・合図の�
   assert.equal(h.body.roster.length, 3);
 });
 
-test('満員（6 名）を超えると断る', async () => {
+test('満員（設定の人数）を超えると断る', async () => {
   const x = await boot({ MAX_PEERS: '3' });
   try {
     const s = await x.login();
@@ -585,6 +585,50 @@ test('満員（6 名）を超えると断る', async () => {
     await host.act('admit', { target: a.peerId });
     await host.act('admit', { target: b.peerId });
     assert.equal((await x.joinAs(room.id, 'C')).res.status, 409, '満員なら待合室にも入れない');
+  } finally { x.close(); }
+});
+
+test('定員は 10 名（設定で 10 名を超えては増やせない）', async () => {
+  assert.equal((await t.call('GET', '/api/config')).body.maxPeers, 10);
+  const x = await boot({ MAX_PEERS: '50' });
+  try { assert.equal((await x.call('GET', '/api/config')).body.maxPeers, 10); } finally { x.close(); }
+});
+
+test('通話中は、予定の時刻を過ぎてもリンクの期限が延びて切れない。待合室の人だけでは延びない', async () => {
+  const x = await boot();
+  try {
+    const s = await x.login();
+    const getRoom = async (id) => JSON.parse((await x.store.pipeline([['GET', `room:${id}`]]))[0]);
+    const setExp = async (id, ms) => { const r = await getRoom(id); r.expiresAt = ms; await x.store.pipeline([['SET', `room:${id}`, JSON.stringify(r)]]); };
+    const room = (await s.as('POST', '/api/rooms', {})).body;
+    const host = (await x.joinAs(room.id, '中谷', {}, { Cookie: s.cookie })).p;
+    const { p: g } = await x.joinAs(room.id, '山田');
+    await host.act('admit', { target: g.peerId });
+    await setExp(room.id, Date.now() + 10 * 60e3); // 期限の 10 分前
+    await new Promise((r) => setTimeout(r, 1100));
+    assert.equal((await host.poll()).body.state, 'joined');
+    assert.ok((await getRoom(room.id)).expiresAt > Date.now() + 90 * 60e3, '2 時間ほど延びる');
+    // 待合室の人の取得では延ばさない
+    const r2 = (await s.as('POST', '/api/rooms', {})).body;
+    const { p: w } = await x.joinAs(r2.id, '待つ人');
+    await setExp(r2.id, Date.now() + 10 * 60e3);
+    await w.poll();
+    assert.ok((await getRoom(r2.id)).expiresAt < Date.now() + 11 * 60e3);
+  } finally { x.close(); }
+});
+
+test('音声統合の状態（near）がほかの参加者に届く', async () => {
+  const x = await boot();
+  try {
+    const s = await x.login();
+    const room = (await s.as('POST', '/api/rooms', {})).body;
+    const host = (await x.joinAs(room.id, '中谷', {}, { Cookie: s.cookie })).p;
+    const { p: g } = await x.joinAs(room.id, '山田');
+    await host.act('admit', { target: g.peerId });
+    assert.equal((await g.act('state', { mic: false, cam: true, screen: false, near: true })).status, 200);
+    await new Promise((r) => setTimeout(r, 1100));
+    const ev = (await host.poll()).body.events.find((e) => e.type === 'peer-state');
+    assert.equal(ev.data.near, true);
   } finally { x.close(); }
 });
 

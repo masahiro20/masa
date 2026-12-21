@@ -67,7 +67,12 @@ async function refreshMe() {
   $('startBox').classList.toggle('hidden', !signed);
   $('whoBox').classList.toggle('hidden', !signed);
   $('modesNav').classList.toggle('hidden', !signed);
-  if (signed) { $('whoName').textContent = `${r.body.staff.name} さん`; loadList(); }
+  if (signed) {
+    // 打ち合わせの画面から「ログインする」で来たときは、その打ち合わせに戻す
+    const ret = new URLSearchParams(location.search).get('returnTo') || '';
+    if (/^\/r\/[a-z]{3}-[a-z]{4}-[a-z]{3}$/.test(ret)) { location.replace(ret); return; }
+    $('whoName').textContent = `${r.body.staff.name} さん`; loadList();
+  }
 }
 
 $('loginForm').onsubmit = async (e) => {
