@@ -2,6 +2,30 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: インターネットアカデミー 評判
+  intent: transactional
+  category: school
+  program: school-ia-genai
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 追加給付 いつ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: claude code 始め方 初心者
+  intent: informational
+  category: school
+  program: learning-ai-coding
+  score: 24000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: 転職エージェント 30代 フリーター
   intent: commercial
   category: career
@@ -29,6 +53,46 @@ keywords:
 - keyword: mos 資格 難易度
   intent: informational
   category: learning
+  program: learning-hello-pc
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva ai 画像 編集
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva 無料 商用利用
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 医療費控除 確定申告 いつから
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: サラリーマン 副業 確定申告 必要書類
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: mos 試験 申し込み 方法
+  intent: informational
+  category: school
   program: learning-hello-pc
   score: 4500.0
   status: queued
