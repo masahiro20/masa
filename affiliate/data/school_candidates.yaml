@@ -243,9 +243,9 @@ candidates:
   checked: '2026-12-14'
 - name: Global Marketing Academy（estra）
   url: https://gma.sizebook.co.jp/
-  status: retry
-  reason: 2026-12-14 は公式ページの本文が少なく（スクリプト表示）、補助の対象講座・条件を確かめられなかった
-  checked: '2026-12-14'
+  status: skipped
+  reason: 公式サイトのトップとコース／料金のページを確認したが、リスキリング事業や給付金・補助金の記載がない（受講料のみ）
+  checked: '2026-12-21'
 - name: STUDIO US（AHGS）
   url: https://studio-us.org/reskilling-movie/
   status: added
