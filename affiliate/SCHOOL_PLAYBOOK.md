@@ -41,6 +41,11 @@ data/school_candidates.yaml から、次の順に3件まで選ぶ。
 - 書かれていない・対象外と書かれている → `status: skipped` と `reason`
 - 指定期間が切れている・新規受付を終えた → `status: skipped` と `reason`
 - ページが開けない（403・503・名前解決できない・本文が読めない） → `status: retry` と `reason`
+- **対象コースと対象者の条件が本文で確かめられない** → 足さずに `status: retry`。タイトルや説明文だけを根拠にしない
+  （2026-12-18 に条件未確認のまま足した Wannabe Academy は、対象コースが公式の一覧と違い、Google にも登録されなかった）
+
+curl で本文が読めないページは、JavaScript で表示されていることが多い。retry にする前に、Playwright（Chromium は導入済み）で開いて
+`document.body.innerText` を読む。料金が画像のときは、画面を撮って確かめる。
 
 ## 3. config/schools.yaml に足す
 

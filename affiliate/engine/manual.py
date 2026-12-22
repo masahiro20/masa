@@ -92,7 +92,7 @@ REWRITE_GUIDE = """既存記事の書き直し（読む人に寄り添う文章�
   rank … title は変えない。冒頭で検索の答えを2〜3文で示し、足りない論点・比較表・よくある質問を補う（+30% まで可）。
           足りない論点は、記事の sources にある公式・公的なページを開いて確かめたことなら、新しい事実として足してよい
           （新しい出典を足すときも公式・公的なページだけ。開けない・確かめられないことは書かない）。
-  index … 検索に一度も出ていない記事（インデックスされていない可能性が高い）。似た記事が他にないかを existing の
+  index … 検索結果に一度も表示されていない記事（登録はされていても、順位がつくほど評価されていない）。似た記事が他にないかを existing の
           タイトルで確かめ、この記事だけが答えられること（比較表・具体的な手順・公式ページの数字）を足して中身を厚くする。
           title は、ほかの記事と同じ型の言い回し（「〜はやめとけ？言われる理由と〜」など）になっていれば、主キーワードを
           前半に残したまま、この記事の中身に合う言い回しに直してよい。似た記事が既にあるときは、そちらへの {{link:…}} を本文に入れ、違いを冒頭で示す。
@@ -135,12 +135,13 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
     by_slug = {a.slug: a for a in articles}
     ops = gsc.opportunities(articles, cfg.site["base_url"], pages)
     ops.sort(key=lambda o: not has_live_ad(by_slug[o["slug"]]))
-    # 公開から4週間以上たっても検索に一度も出ていない記事（インデックスされていない可能性が高い）を、
-    # 伸ばしどころの記事で枠が埋まるときでも1本は回す（2026-12-22 ユーザー「インデックス登録されていない記事も修正して」）
+    # 公開から4週間以上たっても検索結果に一度も表示されていない記事を、
+    # 伸ばしどころの記事で枠が埋まるときでも1本は回す（2026-12-22 ユーザー「インデックス登録されていない記事も修正して」。
+    # 同日の Search Console の確認で、該当の7本はすべて登録済みと分かった。足りないのは登録ではなく中身の評価）
     unseen = _unseen_articles(articles, pages, base)
     unseen.sort(key=lambda a: (not has_live_ad(a), a.published or "", a.slug))
     index_slot = [target(unseen[0], {"kind": "index", "reason": "公開から4週間以上たっても検索に出ていない。"
-                                                               "ほかの記事と違うこの記事だけの答えを足し、インデックスされやすくする"})] \
+                                                               "ほかの記事と違うこの記事だけの答えを足し、検索に表示されるようにする"})] \
         if unseen and args.n >= 2 and len(ops) >= args.n else []
     targets = [target(by_slug[o["slug"]], o) for o in ops[: args.n - len(index_slot)]] + index_slot
     picked = {t["slug"] for t in targets}
@@ -169,7 +170,7 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
         pool += [a for a in unseen if a.slug not in picked and a not in pool]
         def why(a) -> str:
             if not page(a):
-                return "公開から4週間以上たっても検索に出ていない。ほかの記事と違うこの記事だけの答えを足し、インデックスされやすくする"
+                return "公開から4週間以上たっても検索に出ていない。ほかの記事と違うこの記事だけの答えを足し、検索に表示されるようにする"
             pos = page(a)["position"]
             goal = "上位3位" if pos <= 10 else "1ページ目"
             return f"表示{int(impressions(a))}回・平均{pos:.1f}位。答えの補強と内部リンクで{goal}をねらう"
