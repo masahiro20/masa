@@ -92,6 +92,10 @@ REWRITE_GUIDE = """既存記事の書き直し（読む人に寄り添う文章�
   rank … title は変えない。冒頭で検索の答えを2〜3文で示し、足りない論点・比較表・よくある質問を補う（+30% まで可）。
           足りない論点は、記事の sources にある公式・公的なページを開いて確かめたことなら、新しい事実として足してよい
           （新しい出典を足すときも公式・公的なページだけ。開けない・確かめられないことは書かない）。
+  index … 検索に一度も出ていない記事（インデックスされていない可能性が高い）。似た記事が他にないかを existing の
+          タイトルで確かめ、この記事だけが答えられること（比較表・具体的な手順・公式ページの数字）を足して中身を厚くする。
+          title は、ほかの記事と同じ型の言い回し（「〜はやめとけ？言われる理由と〜」など）になっていれば、主キーワードを
+          前半に残したまま、この記事の中身に合う言い回しに直してよい。似た記事が既にあるときは、そちらへの {{link:…}} を本文に入れ、違いを冒頭で示す。
 - 質を上げる点検（毎回）: 検索した人の疑問に冒頭3文で答えているか／同じ話の繰り返しを削ったか／表やリストのあとに
   「結局どうすればいいか」があるか／CTAの直前に、その案件が読者のどんな状況に合うかを1文で書いたか。
 - 手順: rewrite-next で対象を受け取る → 各記事を Read して上の方針で Edit → `python -m engine validate content/articles/<slug>.md` が OK になるまで直す →
@@ -131,7 +135,14 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
     by_slug = {a.slug: a for a in articles}
     ops = gsc.opportunities(articles, cfg.site["base_url"], pages)
     ops.sort(key=lambda o: not has_live_ad(by_slug[o["slug"]]))
-    targets = [target(by_slug[o["slug"]], o) for o in ops[: args.n]]
+    # 公開から4週間以上たっても検索に一度も出ていない記事（インデックスされていない可能性が高い）を、
+    # 伸ばしどころの記事で枠が埋まるときでも1本は回す（2026-12-22 ユーザー「インデックス登録されていない記事も修正して」）
+    unseen = _unseen_articles(articles, pages, base)
+    unseen.sort(key=lambda a: (not has_live_ad(a), a.published or "", a.slug))
+    index_slot = [target(unseen[0], {"kind": "index", "reason": "公開から4週間以上たっても検索に出ていない。"
+                                                               "ほかの記事と違うこの記事だけの答えを足し、インデックスされやすくする"})] \
+        if unseen and args.n >= 2 and len(ops) >= args.n else []
+    targets = [target(by_slug[o["slug"]], o) for o in ops[: args.n - len(index_slot)]] + index_slot
     picked = {t["slug"] for t in targets}
     targets += [target(a) for a in todo if a.slug not in picked][: args.n - len(targets)]
     # 古い書き方の記事が尽きたら、検索に出ていて3〜30位にいる記事を、21日以上更新していないものから表示の多い順に回す
@@ -154,16 +165,43 @@ def cmd_rewrite_next(cfg: Config, args) -> int:
                 and page(a).get("impressions", 0) >= REWRITE_MIN_IMPRESSIONS
                 and REWRITE_POSITION[0] <= (page(a).get("position") or 0) <= REWRITE_POSITION[1]]
         pool.sort(key=lambda a: (-impressions(a), not has_live_ad(a)))
+        # 検索に出ていない記事も、伸ばしどころの記事のあとに回す
+        pool += [a for a in unseen if a.slug not in picked and a not in pool]
         def why(a) -> str:
+            if not page(a):
+                return "公開から4週間以上たっても検索に出ていない。ほかの記事と違うこの記事だけの答えを足し、インデックスされやすくする"
             pos = page(a)["position"]
             goal = "上位3位" if pos <= 10 else "1ページ目"
             return f"表示{int(impressions(a))}回・平均{pos:.1f}位。答えの補強と内部リンクで{goal}をねらう"
 
-        targets += [target(a, {"kind": "rank", "reason": why(a)})
+        targets += [target(a, {"kind": "rank" if page(a) else "index", "reason": why(a)})
                     for a in pool][: args.n - len(targets)]
     print(json.dumps({"targets": targets, "remaining": len(todo), "search_console_targets": len(ops),
                       "guide": REWRITE_GUIDE}, ensure_ascii=False, indent=1))
     return 0
+
+
+def _unseen_articles(articles, pages: dict, base: str) -> list:
+    """Search Console のページ別データに一度も出てこない記事のうち、データを取った日の28日以上前に公開し、
+    21日以上直していないもの。データが無いときは空。"""
+    imported = gsc.pages_imported()
+    if not pages or not imported:
+        return []
+    try:
+        cutoff = date.fromisoformat(imported) - timedelta(days=28)
+    except ValueError:
+        return []
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    out = []
+    for a in articles:
+        try:
+            pub = date.fromisoformat(str(a.published))
+            upd = date.fromisoformat(str(a.updated or a.published))
+        except ValueError:
+            continue
+        if pub <= cutoff and (today - upd).days >= REWRITE_STALE_DAYS and f"{base}/{a.url_path}" not in pages:
+            out.append(a)
+    return out
 
 
 def cmd_rewrite_done(cfg: Config, args) -> int:
