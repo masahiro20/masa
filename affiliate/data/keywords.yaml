@@ -71,17 +71,21 @@ keywords:
   category: fukugyo
   program: tools-accounting
   score: 4500.0
-  status: queued
+  status: rejected
   boost: 1.5
   source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
 - keyword: サラリーマン 副業 確定申告 必要書類
   intent: informational
   category: fukugyo
   program: tools-accounting
   score: 4500.0
-  status: queued
+  status: rejected
   boost: 1.5
   source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
 - keyword: mos 試験 申し込み 方法
   intent: informational
   category: school
