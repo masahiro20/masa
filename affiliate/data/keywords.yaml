@@ -2,6 +2,78 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
+- keyword: 教育訓練修了証明書 どこで もらえる
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 領収書 紛失
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 特定一般教育訓練給付金 流れ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 キャリアコンサルティング
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 分割払い
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 公務員
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 延長 申請
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 退学
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
+- keyword: 教育訓練給付金 委任状
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: queued
+  boost: 3.0
+  source: google-suggest
 - keyword: 専門実践教育訓練給付金 追加給付 いつ
   intent: informational
   category: school
@@ -66,26 +138,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: 医療費控除 確定申告 いつから
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
-- keyword: サラリーマン 副業 確定申告 必要書類
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
 - keyword: mos 試験 申し込み 方法
   intent: informational
   category: school
@@ -2886,6 +2938,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事reskilling-hojokin-itsu-moraeruと検索意図が重複（いつまで申し込めるかを同記事で扱っている）
+- keyword: 医療費控除 確定申告 いつから
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
+- keyword: サラリーマン 副業 確定申告 必要書類
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 4500.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
 - keyword: canva 動画 編集 使い方
   intent: informational
   category: fukugyo
