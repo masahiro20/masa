@@ -43,7 +43,9 @@ let iceServers = [{ urls: ['stun:stun.l.google.com:19302'] }];
 let camStream = null; let screenStream = null;
 let micOn = true; let camOn = true;
 // 音声統合：同じ部屋にほかの端末が参加しているとき、この端末のマイクとスピーカーを止めて映像だけで参加する（声が二重・ハウリングにならない）
-let near = false;
+const NEAR_KEY = `meet.near:${roomId}`;
+let near = (() => { try { return sessionStorage.getItem(NEAR_KEY) === '1'; } catch (_) { return false; } })(); // 開き直しても続ける（急にマイク・スピーカーが入ってハウリングしないように）
+const saveNear = () => { try { if (near) sessionStorage.setItem(NEAR_KEY, '1'); else sessionStorage.removeItem(NEAR_KEY); } catch (_) { /* 保存できなくても続ける */ } };
 let inCall = false; let polling = false; let lastActivity = 0; let failCount = 0;
 let unread = 0; let sideTab = null; let handUp = false; let hostToken = null; let staff = null; let myStaff = null;
 let wbOpen = false; let annOn = false; let sharerId = null;
@@ -1933,13 +1935,13 @@ $('pMic').onclick = $('mic').onclick = async () => {
   if (near && !micOn) {
     const ok = await modal('音声統合をやめますか？', 'いまは同じ部屋の端末で声をまとめているため、この端末のマイクとスピーカーを止めています。この端末で話すと、近くの端末と声が重なったり、ハウリングが起きることがあります。', [['このまま', false, 'ghost'], ['この端末で話す', true, 'primary']]);
     if (!ok) return;
-    near = false;
+    near = false; saveNear();
   }
   micOn = !micOn; refreshLocal(); renderPeople();
 };
 // 音声統合の切り替え
 function setNear(on) {
-  near = !!on;
+  near = !!on; saveNear();
   if (!near) micOn = !inCall; // 通話中にやめたときは、マイクを切ったまま（話すときにマイクのボタンを押す）
   refreshLocal(); renderPeople();
   if (inCall) toast(near ? '音声統合：この端末のマイクとスピーカーを止めました。声は同じ部屋の端末でまとめて届けます' : '音声統合をやめました。この端末で話すときは、マイクのボタンを押してください', null, 6000);
