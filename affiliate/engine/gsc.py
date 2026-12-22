@@ -96,6 +96,13 @@ def load_pages() -> dict[str, dict]:
     return json.loads(PAGES_FILE.read_text(encoding="utf-8")).get("rows", {})
 
 
+def pages_imported() -> str:
+    """ページ別データを取り込んだ日（YYYY-MM-DD）。無ければ空文字。"""
+    if not PAGES_FILE.exists():
+        return ""
+    return str(json.loads(PAGES_FILE.read_text(encoding="utf-8")).get("imported") or "")
+
+
 def _days_since(iso: str, today: date) -> int:
     try:
         return (today - date.fromisoformat(iso)).days

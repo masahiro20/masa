@@ -85,6 +85,8 @@ def test_rewrite_next_prioritises_live_ads_and_skips_done(tmp_path, monkeypatch,
         Article(title="新しい書き方の時代", slug="v2-era", description="", category="school", body="本文", published="2026-10-27"),
     ]
     monkeypatch.setattr(manual, "load_articles", lambda: arts)
+    from engine import gsc
+    monkeypatch.setattr(gsc, "PAGES_FILE", tmp_path / "none.json")  # Search Console のデータが無い状態で確かめる
 
     class A:
         n = 5
@@ -152,3 +154,32 @@ def test_gsc_impressions_only_export_orders_rewrites(tmp_path, monkeypatch, cfg)
     with contextlib.redirect_stdout(buf):
         manual.cmd_rewrite_next(cfg, A())
     assert [t["slug"] for t in json.loads(buf.getvalue())["targets"]] == ["seen", "old"]
+
+
+def test_rewrite_next_keeps_one_slot_for_unseen_articles(tmp_path, monkeypatch, cfg):
+    """伸ばしどころの記事で枠が埋まっても、検索に一度も出ていない記事を1本回す。"""
+    import contextlib
+    import io
+    import json
+    from engine import gsc
+    base = cfg.site["base_url"].rstrip("/")
+    rows = {f"{base}/articles/r{i}/": {"clicks": 0, "impressions": 300, "ctr": 0, "position": 12.0} for i in range(3)}
+    (tmp_path / "gsc_pages.json").write_text(json.dumps({"imported": "2026-12-11", "rows": rows}), encoding="utf-8")
+    monkeypatch.setattr(gsc, "PAGES_FILE", tmp_path / "gsc_pages.json")
+    arts = [Article(title=f"r{i}", slug=f"r{i}", description="", category="school", body="本文", voice=2,
+                    published="2026-09-01", updated="2026-09-01") for i in range(3)]
+    arts.append(Article(title="見えない", slug="unseen", description="", category="school", body="本文", voice=2,
+                        published="2026-10-01", updated="2026-10-01"))
+    arts.append(Article(title="新しい", slug="fresh", description="", category="school", body="本文", voice=2,
+                        published="2026-12-01", updated="2026-12-01"))
+    monkeypatch.setattr(manual, "load_articles", lambda: arts)
+
+    class A:
+        n = 2
+
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        manual.cmd_rewrite_next(cfg, A())
+    targets = json.loads(buf.getvalue())["targets"]
+    assert len(targets) == 2 and targets[-1]["slug"] == "unseen" and targets[-1]["focus"] == "index"
+    assert "fresh" not in [t["slug"] for t in targets]
