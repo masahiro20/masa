@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-11",
+ "imported": "2026-12-22",
  "rows": {
   "2026-09-29": {
    "clicks": 0.0,
@@ -426,6 +426,78 @@
    "impressions": 464.0,
    "ctr": 0.0151,
    "position": 15.1
+  },
+  "2026-12-09": {
+   "clicks": 6.0,
+   "impressions": 506.0,
+   "ctr": 0.011899999999999999,
+   "position": 14.2
+  },
+  "2026-12-10": {
+   "clicks": 4.0,
+   "impressions": 419.0,
+   "ctr": 0.0095,
+   "position": 16.8
+  },
+  "2026-12-11": {
+   "clicks": 6.0,
+   "impressions": 337.0,
+   "ctr": 0.0178,
+   "position": 17.4
+  },
+  "2026-12-12": {
+   "clicks": 5.0,
+   "impressions": 292.0,
+   "ctr": 0.0171,
+   "position": 15.6
+  },
+  "2026-12-13": {
+   "clicks": 12.0,
+   "impressions": 368.0,
+   "ctr": 0.0326,
+   "position": 15.4
+  },
+  "2026-12-14": {
+   "clicks": 9.0,
+   "impressions": 394.0,
+   "ctr": 0.022799999999999997,
+   "position": 19.4
+  },
+  "2026-12-15": {
+   "clicks": 6.0,
+   "impressions": 390.0,
+   "ctr": 0.0154,
+   "position": 15.8
+  },
+  "2026-12-16": {
+   "clicks": 4.0,
+   "impressions": 260.0,
+   "ctr": 0.0154,
+   "position": 11.1
+  },
+  "2026-12-17": {
+   "clicks": 3.0,
+   "impressions": 261.0,
+   "ctr": 0.0115,
+   "position": 12.8
+  },
+  "2026-12-18": {
+   "clicks": 0.0,
+   "impressions": 240.0,
+   "ctr": 0.0,
+   "position": 17.8
+  },
+  "2026-12-19": {
+   "clicks": 5.0,
+   "impressions": 240.0,
+   "ctr": 0.0208,
+   "position": 21.2
+  },
+  "2026-12-20": {
+   "clicks": 5.0,
+   "impressions": 320.0,
+   "ctr": 0.015600000000000001,
+   "position": 18.2
   }
  }
 }
