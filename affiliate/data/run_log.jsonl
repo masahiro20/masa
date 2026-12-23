@@ -314,3 +314,4 @@
 {"ts": "2026-12-22T01:58:31+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["医療費控除 確定申告 いつから"], "errors": ["税金の手続きはサイトのテーマ外（2026-12-22 方針変更）"]}
 {"ts": "2026-12-22T01:58:33+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["サラリーマン 副業 確定申告 必要書類"], "errors": ["税金の手続きはサイトのテーマ外（2026-12-22 方針変更）"]}
 {"ts": "2026-12-22T21:49:35+00:00", "source": "routine", "published": ["kyoiku-kunren-shuryo-shomeisho"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-23T21:49:45+00:00", "source": "routine", "published": ["kyufukin-ryoshusho-funshitsu"], "refreshed": [], "rejected": [], "errors": []}

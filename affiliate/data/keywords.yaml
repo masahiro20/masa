@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 領収書 紛失
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 150000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: 特定一般教育訓練給付金 流れ
   intent: informational
   category: school
@@ -340,6 +332,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: claude-code-school-osusume
+- keyword: 教育訓練給付金 領収書 紛失
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: kyufukin-ryoshusho-funshitsu
 - keyword: 教育訓練修了証明書 どこで もらえる
   intent: informational
   category: school
@@ -1432,15 +1433,6 @@ keywords:
   boost: 3.0
   source: google-suggest
   slug: hello-pasokon-kyoushitsu-hyouban
-- keyword: 弥生 マネーフォワード 比較 個人事業主
-  intent: transactional
-  category: tools
-  program: tools-accounting
-  score: 22500.0
-  status: published
-  boost: 3.0
-  source: google-suggest
-  slug: yayoi-moneyforward-hikaku
 - keyword: chatgpt 資格 試験
   intent: commercial
   category: learning
@@ -1498,15 +1490,6 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: onsuku-jp-hyouban
-- keyword: フリーランス 確定申告 初めて
-  intent: commercial
-  category: fukugyo
-  program: tools-accounting
-  score: 15000.0
-  status: published
-  boost: 2.5
-  source: google-suggest
-  slug: freelance-kakutei-shinkoku-hajimete
 - keyword: canva 講座 オンライン
   intent: transactional
   category: fukugyo
@@ -1516,15 +1499,6 @@ keywords:
   boost: 2.0
   source: google-suggest
   slug: canva-kouza-online
-- keyword: 会計ソフト 個人事業主 初心者 おすすめ
-  intent: transactional
-  category: tools
-  program: tools-accounting
-  score: 15000.0
-  status: published
-  boost: 2.0
-  source: google-suggest
-  slug: kaikei-soft-kojinjigyounushi-shoshinsha
 - keyword: プログラミングスクール 社会人 無料
   intent: commercial
   category: school
@@ -1724,15 +1698,6 @@ keywords:
   score: 8000.0
   status: published
   slug: career-coaching-muryo-yuryo-chigai
-- keyword: 副業 確定申告 やり方 わからない
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 7500.0
-  status: published
-  boost: 2.5
-  source: google-suggest
-  slug: fukugyo-kakutei-shinkoku-wakaranai
 - keyword: 家族でスタートai 評判
   intent: transactional
   category: learning
@@ -1741,15 +1706,6 @@ keywords:
   status: published
   source: サービス名の語（サジェスト未確認）
   slug: kazoku-de-start-ai-hyouban
-- keyword: 副業 確定申告 やり方 スマホ
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 7500.0
-  status: published
-  boost: 2.5
-  source: google-suggest
-  slug: fukugyo-kakutei-shinkoku-sumaho
 - keyword: リスキリング リカレント 違い
   intent: informational
   category: school
@@ -1888,15 +1844,6 @@ keywords:
   score: 4800.0
   status: published
   slug: kyoiku-kunren-kyufukin-shinsei-nagare
-- keyword: 確定申告 個人事業主 必要書類
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: kakutei-shinkoku-kojinjigyounushi-hitsuyou-shorui
 - keyword: mos 資格 勉強時間
   intent: informational
   category: learning
@@ -1906,33 +1853,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: mos-benkyou-jikan
-- keyword: 年末調整 副業 バレる
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: nenmatsu-chousei-fukugyo-bareru
-- keyword: 副業 確定申告 しなかったら
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: fukugyo-kakutei-shinkoku-shinakattara
-- keyword: 副業 開業届 いつ
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: fukugyo-kaigyoutodoke-itsu
 - keyword: canva チラシ 作り方
   intent: informational
   category: fukugyo
@@ -1951,24 +1871,6 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: canva-insta-toukou-tsukurikata
-- keyword: ブログ 確定申告 経費
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: blog-kakutei-shinkoku-keihi
-- keyword: ブログ 確定申告 いくらから
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: published
-  boost: 1.5
-  source: google-suggest
-  slug: blog-kakutei-shinkoku-ikurakara
 - keyword: 未経験 職種 向いている仕事 わからない 診断
   intent: informational
   category: career
@@ -2351,6 +2253,105 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: mikeiken-engineer-tenshoku-shikaku
+- keyword: 弥生 マネーフォワード 比較 個人事業主
+  intent: transactional
+  category: tools
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: yayoi-moneyforward-hikaku
+- keyword: フリーランス 確定申告 初めて
+  intent: commercial
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: freelance-kakutei-shinkoku-hajimete
+- keyword: 会計ソフト 個人事業主 初心者 おすすめ
+  intent: transactional
+  category: tools
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 2.0
+  source: google-suggest
+  slug: kaikei-soft-kojinjigyounushi-shoshinsha
+- keyword: 副業 確定申告 やり方 わからない
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: fukugyo-kakutei-shinkoku-wakaranai
+- keyword: 副業 確定申告 やり方 スマホ
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 2.5
+  source: google-suggest
+  slug: fukugyo-kakutei-shinkoku-sumaho
+- keyword: 確定申告 個人事業主 必要書類
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: kakutei-shinkoku-kojinjigyounushi-hitsuyou-shorui
+- keyword: 年末調整 副業 バレる
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: nenmatsu-chousei-fukugyo-bareru
+- keyword: 副業 確定申告 しなかったら
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: fukugyo-kakutei-shinkoku-shinakattara
+- keyword: 副業 開業届 いつ
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: fukugyo-kaigyoutodoke-itsu
+- keyword: ブログ 確定申告 経費
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: blog-kakutei-shinkoku-keihi
+- keyword: ブログ 確定申告 いくらから
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: blog-kakutei-shinkoku-ikurakara
 - keyword: クリエイターズジャパン 評判
   intent: transactional
   category: fukugyo
@@ -2939,26 +2940,6 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事reskilling-hojokin-itsu-moraeruと検索意図が重複（いつまで申し込めるかを同記事で扱っている）
-- keyword: 医療費控除 確定申告 いつから
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
-- keyword: サラリーマン 副業 確定申告 必要書類
-  intent: informational
-  category: fukugyo
-  program: tools-accounting
-  score: 4500.0
-  status: rejected
-  boost: 1.5
-  source: google-suggest
-  issues:
-  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
 - keyword: canva 動画 編集 使い方
   intent: informational
   category: fukugyo
@@ -3097,3 +3078,23 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kihon-jouhou-mikeiken-dokugakuと検索意図が重複
+- keyword: 医療費控除 確定申告 いつから
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
+- keyword: サラリーマン 副業 確定申告 必要書類
+  intent: informational
+  category: fukugyo
+  program: tools-accounting
+  score: 0.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 税金の手続きはサイトのテーマ外（2026-12-22 方針変更）
