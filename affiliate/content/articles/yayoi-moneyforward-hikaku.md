@@ -13,7 +13,6 @@ tags:
 - 比較
 keyword: 弥生 マネーフォワード 比較 個人事業主
 programs:
-- tools-accounting
 - tools-accounting-yayoi
 published: '2026-11-25'
 updated: '2026-11-25'
@@ -135,9 +134,7 @@ sources:
 
 ## 迷ったときは
 
-月払いで始めたい人や、明細の自動取込を中心に使いたい人は、{{aff:tools-accounting|マネーフォワード クラウド確定申告}}の公式サイトで、プランごとの機能と最新の料金を確認してみてください。
-
-{{aff:tools-accounting}}
+月払いで始めたい人や、明細の自動取込を中心に使いたい人は、[マネーフォワード クラウド確定申告の公式サイト](https://biz.moneyforward.com/tax_return/price/)で、プランごとの機能と最新の料金を確認してみてください。
 
 1年目の費用を抑えて始めたい人や、サポートの範囲でプランを選びたい人は、{{aff:tools-accounting-yayoi|弥生のクラウド確定申告ソフト（やよいの青色申告 オンライン）}}の公式サイトで、キャンペーンの条件と次年度以降の料金を確認してみましょう。
 

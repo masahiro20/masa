@@ -124,9 +124,7 @@ sources:
 
 {{aff:tools-accounting-yayoi|弥生の青色申告ソフトを公式サイトで確認する}}
 
-ほかの会計ソフトも比べたい人は、こちらも確認してみてください。
-
-{{aff:tools-accounting|会計ソフトの料金プランを公式サイトで確認する}}
+ほかの会計ソフトも比べたい人は、{{link:kaikei-soft-kojinjigyounushi-shoshinsha|個人事業主向けの会計ソフトの選び方}}も確認してみてください。
 
 ## 迷ったときの次の一歩
 

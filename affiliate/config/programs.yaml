@@ -161,18 +161,6 @@ programs:
     cta: "お名前.comで使いたいドメインが空いているか調べる"
     # 成果はドメインの注文（1,000円以上で110円、1,000円未満は11%、サーバー同時申込3,100円）。クレジットカード決済のみ
 
-  - id: tools-accounting
-    name: "マネーフォワード クラウド確定申告（個人事業主・副業の会計ソフト）"
-    category: tools
-    asp: "a8"
-    # A8.net（無料登録 1,500円）。もしも（500円）より報酬が高いので A8 を使う。
-    # A8 のバナーは未取得。もしものコード（テキスト pl_id=11374／バナー pl_id=64816）は ASP の管理画面にある
-    url: "https://px.a8.net/svt/ejp?a8mat=4BGR93+D44RHU+4JGQ+BWVTE"
-    pixel: "https://www13.a8.net/0.gif?a8mat=4BGR93+D44RHU+4JGQ+BWVTE"
-    est_reward_jpy: 1500
-    keywords: ["確定申告 ソフト", "会計ソフト 個人事業主", "副業 確定申告", "青色申告", "勘定科目", "経費 記帳", "仕訳"]
-    cta: "マネーフォワード クラウド確定申告の料金と機能を見る"
-
   - id: tools-accounting-yayoi
     name: "弥生のクラウド確定申告ソフト（やよいの青色申告・白色申告 オンライン）"
     category: tools
@@ -185,8 +173,10 @@ programs:
     banner_width: 300
     banner: "https://image.moshimo.com/af-img/0275/000000032450.png"
     est_reward_jpy: 300
-    keywords: ["白色申告", "青色申告 ソフト", "確定申告 初めて", "副業 確定申告 やり方", "開業届"]
+    keywords: ["白色申告", "青色申告 ソフト", "確定申告 初めて", "副業 確定申告 やり方", "開業届", "確定申告 ソフト", "会計ソフト 個人事業主", "副業 確定申告", "青色申告", "勘定科目", "経費 記帳", "仕訳"]
     cta: "弥生のクラウド確定申告ソフトのプランを見る"
+    # A8 のマネーフォワード（クラウド会計・確定申告・会社設立・開業届）は 2026-12-31 18:00 で終了。2026-12-23 に案件ごと外し、枠は弥生に替えた。
+    # もしもにもマネーフォワード（500円、テキスト pl_id=11374／バナー pl_id=64816）があるので、続いていると確かめられたら足す
 
   - id: learning-online-course
     name: "オンライン動画講座（生成AI・IT・資格をスマホで学べる）"
@@ -875,14 +865,3 @@ programs:
     cta: "Notta Brainの内容を確認する"
     # 有料プラン（月間・年間プレミアム）初回決済の30%。PCからの申込のみ対象
 
-  - id: tools-mf-cloud-kaikei
-    name: "マネーフォワード クラウド会計（法人向け）"
-    category: tools
-    asp: "a8"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BIO5J+ADW8OI+4JGQ+5YRHE"
-    pixel: "https://www12.a8.net/0.gif?a8mat=4BIO5J+ADW8OI+4JGQ+5YRHE"
-    est_reward_jpy: 700
-    keywords: []
-    cta: "公式サイトを見る"
-    hold: true
-    # 法人の登録だけが成果。個人向けのこのサイトの読者とは合わないため保管のみ
