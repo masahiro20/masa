@@ -121,8 +121,6 @@ sources:
 
 スマホで申告まで済ませたい人は{{link:fukugyo-kakutei-shinkoku-sumaho}}も参考にしてください。会計ソフトを検討するなら、料金プランと無料で使える範囲を公式サイトで確認しておくと安心です。
 
-{{aff:tools-accounting|会計ソフトの料金プランを公式サイトで確認する}}
-
 {{aff:tools-accounting-yayoi|弥生の確定申告ソフトを公式サイトで確認する}}
 
 ## 迷ったときの次の一歩

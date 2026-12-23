@@ -14,7 +14,7 @@ tags:
 keyword: canva 副業 初心者
 programs:
 - learning-canva
-- tools-accounting
+- tools-accounting-yayoi
 published: '2026-11-28'
 updated: '2026-11-28'
 origin: ai
@@ -144,9 +144,9 @@ Canvaでデザインの基本から学び、添削を受けながら作品の質
 
 {{aff:learning-canva}}
 
-副業の売上と経費の記録を早めに始めたい人は、{{aff:tools-accounting|マネーフォワード クラウド確定申告}}のような会計ソフトで、プランと最新の料金を確認しておくと、確定申告の準備がしやすくなります。
+副業の売上と経費の記録を早めに始めたい人は、{{aff:tools-accounting-yayoi|弥生のクラウド確定申告ソフト}}のような会計ソフトで、プランと最新の料金を確認しておくと、確定申告の準備がしやすくなります。
 
-{{aff:tools-accounting}}
+{{aff:tools-accounting-yayoi}}
 
 編集部としては、**Canvaの副業を始めるなら「デザインの基本を学んで作品を作る」ことと「会社のルールと素材の利用ルールを確認する」こと**をおすすめします。スキルとルールの両方を押さえておけば、安心して小さな仕事から始められるからです。
 

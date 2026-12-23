@@ -116,7 +116,7 @@ sources:
 - 無料期間の長さと、終了後の料金・更新の条件
 :::
 
-たとえば、{{aff:tools-accounting|マネーフォワード クラウド確定申告の料金プランを確認する}}のように、ほかのソフトも料金や無料で試せる範囲を事前に確認できます。弥生とマネーフォワードの違いは{{link:yayoi-moneyforward-hikaku}}で、初心者向けの会計ソフトの選び方は{{link:kaikei-soft-kojinjigyounushi-shoshinsha}}で詳しく整理しています。
+ほかのソフトも、料金や無料で試せる範囲を公式サイトで事前に確認できます。弥生とマネーフォワードの違いは{{link:yayoi-moneyforward-hikaku}}で、初心者向けの会計ソフトの選び方は{{link:kaikei-soft-kojinjigyounushi-shoshinsha}}で詳しく整理しています。
 
 :::merit
 - 会計ソフトを使えば、複式簿記の帳簿を作りやすくなる
