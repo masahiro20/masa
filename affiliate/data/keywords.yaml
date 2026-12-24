@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 特定一般教育訓練給付金 流れ
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 150000.0
-  status: queued
-  boost: 3.0
-  source: google-suggest
 - keyword: 教育訓練給付金 キャリアコンサルティング
   intent: informational
   category: school
@@ -332,6 +324,15 @@ keywords:
   boost: 2.5
   source: google-suggest
   slug: claude-code-school-osusume
+- keyword: 特定一般教育訓練給付金 流れ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 150000.0
+  status: published
+  boost: 3.0
+  source: google-suggest
+  slug: tokutei-ippan-kyufukin-nagare
 - keyword: 教育訓練給付金 領収書 紛失
   intent: informational
   category: school
