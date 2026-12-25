@@ -58,22 +58,6 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
-- keyword: claude code 始め方 初心者
-  intent: informational
-  category: school
-  program: learning-ai-coding
-  score: 24000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: 転職エージェント 30代 フリーター
-  intent: commercial
-  category: career
-  program: career-coaching
-  score: 12000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: excel 資格 どれがいい
   intent: commercial
   category: learning
@@ -1509,6 +1493,15 @@ keywords:
   boost: 1.5
   source: google-suggest
   slug: programming-school-shakaijin-muryo
+- keyword: 転職エージェント 30代 フリーター
+  intent: commercial
+  category: career
+  program: career-coaching
+  score: 12000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: tenshoku-agent-30dai-freeter
 - keyword: フリーランスエンジニア 案件 掛け持ち
   intent: informational
   category: career
@@ -2722,6 +2715,16 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事kikai-sekkei-tenshoku-agent（未経験の節を含む）と検索意図が重複
+- keyword: claude code 始め方 初心者
+  intent: informational
+  category: school
+  program: learning-ai-coding
+  score: 24000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事claude-code-tsukaikataと検索意図が重複
 - keyword: conoha wing 解約
   intent: informational
   category: tools

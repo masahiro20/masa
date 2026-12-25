@@ -316,3 +316,5 @@
 {"ts": "2026-12-22T21:49:35+00:00", "source": "routine", "published": ["kyoiku-kunren-shuryo-shomeisho"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-23T21:49:45+00:00", "source": "routine", "published": ["kyufukin-ryoshusho-funshitsu"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-24T21:49:34+00:00", "source": "routine", "published": ["tokutei-ippan-kyufukin-nagare"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-25T21:48:34+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["claude code 始め方 初心者"], "errors": ["既存記事claude-code-tsukaikataと検索意図が重複"]}
+{"ts": "2026-12-25T21:49:47+00:00", "source": "routine", "published": ["tenshoku-agent-30dai-freeter"], "refreshed": [], "rejected": [], "errors": []}
