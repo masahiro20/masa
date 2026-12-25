@@ -32,9 +32,9 @@ candidates:
   checked: '2026-11-27'
 - name: WorX
   url: https://worx.jp/
-  status: retry
-  reason: 2026-12-18 も公式サイトが403（Cloudflareの確認画面）で開けなかった
-  checked: '2026-12-18'
+  status: skipped
+  reason: 公式サイトが4回連続（12/4・12/11・12/18・12/25）で403（Cloudflareの確認画面）となり、対象かどうかを確かめられない。開けるようになったら確かめ直す
+  checked: '2026-12-25'
 - name: コードキャンプ
   url: https://codecamp.jp/
   status: added
