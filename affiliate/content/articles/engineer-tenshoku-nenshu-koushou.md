@@ -148,7 +148,7 @@ sources:
 
 {{aff:career-it-agent}}
 
-そもそも転職するかどうか迷っている段階なら、{{aff:career-coaching|無料のキャリア相談}}で、年収以外も含めて自分が大切にしたい条件を整理してから応募先を選ぶ方法もあります。在職中に転職活動を進めるときの注意点は {{link:zaishokuchu-tenshoku-katsudou-engineer|在職中の転職活動の進め方}} を参考にしてください。
+そもそも転職するかどうか迷っている段階なら、{{aff:career-myvision|MyVisionのAIキャリア診断}}で、自分に向いている方向を整理してみる方法もあります。在職中に転職活動を進めるときの注意点は {{link:zaishokuchu-tenshoku-katsudou-engineer|在職中の転職活動の進め方}} を参考にしてください。
 
 ## 迷ったときの次の一歩
 

@@ -110,7 +110,13 @@ def expand_shortcodes(body: str, programs: dict[str, dict]) -> str:
         banner_url = (program.get("banner_url") or "").strip()
         has_text_ad = bool(url) and (not banner or bool(banner_url))
         if label:  # 文中リンク
-            return _anchor(url, label, pixel) if has_text_ad else html.escape(label)
+            if has_text_ad:
+                return _anchor(url, label, pixel)
+            # 提携前・掲載終了の案件は、文言だけが残って押せなくなるので、代わりのサイト内ページへつなぐ
+            fallback = (program.get("fallback_path") or "").strip()
+            if fallback and not url:
+                return f'<a class="internal-link" href="{html.escape(fallback, quote=True)}">{html.escape(label)}</a>'
+            return html.escape(label)
         name = html.escape(program["name"])
         cta_seen[pid] = cta_seen.get(pid, 0) + 1
         if banner and not banner_url and cta_total.get(pid, 0) > 2 and 1 < cta_seen[pid] < cta_total[pid]:

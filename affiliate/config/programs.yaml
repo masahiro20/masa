@@ -39,6 +39,7 @@ programs:
     asp: ""
     url: ""
     replaced_by: school-kredo   # 給付金・補助金の記事の広告枠は、補助金の対象スクールの Kredo を1つ出す（kredo.jp/reskilling で対象と案内）
+    fallback_path: /tools/kyufukin-school/   # 広告リンクが無い間、文中リンクの行き先にするサイト内ページ
     est_reward_jpy: 12000
     keywords: ["給付金", "リスキリング", "教育訓練給付", "専門実践教育訓練"]
     cta: "給付金対象講座の条件を確認する"
@@ -80,6 +81,7 @@ programs:
     category: school
     asp: ""
     url: ""
+    fallback_path: /tools/kyufukin-school/webdesign/   # 広告リンクが無い間、文中リンクの行き先にするサイト内ページ
     est_reward_jpy: 10000
     keywords: ["Webデザイン スクール", "Webデザイナー", "Web制作 スクール"]
     cta: "無料カウンセリングで学習プランを相談する"
@@ -106,6 +108,7 @@ programs:
     category: fukugyo
     asp: ""
     url: ""
+    fallback_path: /articles/web-seisaku-fukugyo-anken/   # 広告リンクが無い間、文中リンクの行き先にするサイト内ページ
     est_reward_jpy: 1000
     keywords: ["副業 案件", "クラウドソーシング", "在宅 副業", "初案件"]
     cta: "公開されている副業の案件を見てみる"
@@ -115,6 +118,7 @@ programs:
     category: career
     asp: ""
     url: ""
+    fallback_path: /articles/freelance-engineer-how-to-get-projects/   # 広告リンクが無い間、文中リンクの行き先にするサイト内ページ
     est_reward_jpy: 20000
     keywords: ["フリーランスエンジニア", "案件", "独立", "単価"]
     cta: "公開されている案件を見てみる"
@@ -126,6 +130,7 @@ programs:
     # もしもの掲載期間が 2026/10/01〜2026/11/06 で終了（11/21 の成果レポートで確認）。再開したら set-ad で広告コードを入れ直す
     url: ""
     replaced_by: career-myvision
+    fallback_path: /articles/career-coaching-muryo-yuryo-chigai/   # 広告リンクが無い間、文中リンクの行き先にするサイト内ページ
     est_reward_jpy: 10000
     keywords: ["キャリアコーチング", "キャリア相談", "やりたいこと", "自己分析", "転職 迷う", "向いている仕事"]
     cta: "無料のオンライン面談で方向性を相談する"

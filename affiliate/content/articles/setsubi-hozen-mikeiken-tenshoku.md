@@ -147,7 +147,7 @@ sources:
 
 {{aff:career-maker-agent}}
 
-設備保全が自分に合うのか、方向性から迷っている人は、{{aff:career-coaching|キャリナビ（無料のキャリアコーチング＋転職支援）}}で、これまでの経験と大切にしたい働き方を整理してから応募先を考える方法もあります。
+設備保全が自分に合うのか、方向性から迷っている人は、{{aff:career-myvision|MyVisionのAIキャリア診断}}で、自分に向いている方向を整理してみる方法もあります。
 
 {{aff:career-coaching}}
 
