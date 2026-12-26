@@ -137,8 +137,8 @@ candidates:
 - name: SHIFT TERAS CAMPUS（リスキリング）
   url: https://web-camp.io/reskilling/
   status: retry
-  reason: 2026-12-19 も緊急メンテナンスの表示（503）で本文が読めなかった（12/5から続いている）。経産省の一覧に掲載
-  checked: '2026-12-19'
+  reason: 2026-12-26 は年末年始のシステムメンテナンスの案内（503）で本文が読めなかった。年始に確かめ直す。経産省の一覧に掲載
+  checked: '2026-12-26'
 - name: テックエリート（StockSun）
   url: https://stock-sun.com/school/
   status: retry
