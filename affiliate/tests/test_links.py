@@ -66,3 +66,25 @@ def test_ended_program_box_is_replaced_once():
     assert out.count("{{aff:a}}") == 1 and "{{aff:old}}" not in out and "{{aff:old|旧名}}" in out
     # 代わりの案件がすでに本文にあるときは置き換えない
     assert "{{aff:a}}\n\n" + "" == route_unlinked_ctas("{{aff:a}}\n\n{{aff:old}}", progs, None)
+
+
+def test_unlinked_inline_label_goes_to_fallback_page():
+    progs = {"x": {"id": "x", "name": "未提携", "url": "", "fallback_path": "/tools/kyufukin-school/"}}
+    assert expand_shortcodes("{{aff:x|講座を探す}}", progs) == '<a class="internal-link" href="/tools/kyufukin-school/">講座を探す</a>'
+    progs["x"]["url"] = "https://ad.example/a"
+    assert "https://ad.example/a" in expand_shortcodes("{{aff:x|講座を探す}}", progs)
+
+
+def test_no_dead_inline_links_in_articles():
+    """文中リンクの文言が、押せない文字のまま公開されないようにする。行き先が自分自身のページになるものも不可。"""
+    import re
+    from engine.articles import load_articles
+    from engine.config import load_config
+    progs = load_config().programs_by_id
+    dead = []
+    for a in load_articles():
+        for pid, label in re.findall(r"\{\{aff:([a-z0-9-]+)\|([^}]*)\}\}", a.body):
+            out = expand_shortcodes("{{aff:%s|%s}}" % (pid, label), progs)
+            if "<a " not in out or f'href="/{a.url_path}"' in out:
+                dead.append((a.slug, pid, label))
+    assert dead == []

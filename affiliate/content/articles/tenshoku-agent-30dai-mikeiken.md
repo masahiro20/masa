@@ -134,7 +134,7 @@ IT業界に未経験から挑戦したい人は、{{aff:career-projin|＠PRO人�
 
 {{aff:career-myvision}}
 
-何を目指すかから迷っている人は、{{aff:career-coaching|キャリナビ（無料のキャリアコーチング＋転職支援）}}のように、方向性の整理から相談できるサービスを先に使う方法もあります。
+何を目指すかから迷っている人は、{{aff:career-myvision|MyVisionのAIキャリア診断}}で、自分に向いている方向を整理してみる方法もあります。
 
 {{aff:career-coaching}}
 
