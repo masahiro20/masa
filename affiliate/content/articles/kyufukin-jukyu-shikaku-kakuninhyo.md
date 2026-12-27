@@ -1,8 +1,8 @@
 ---
-title: 教育訓練給付金の受給資格確認票はどこでもらえる？窓口・ネットでの入手と提出期限
+title: 教育訓練給付金の受給資格確認票はどこでもらえる？ハローワーク窓口かネットで入手、提出は受講開始日の2週間前まで
 slug: kyufukin-jukyu-shikaku-kakuninhyo
 audience: 教育訓練給付金の受給資格確認の準備をしている方へ
-description: 教育訓練給付金の受給資格確認の準備をしている方へ。受給資格確認票は、ハローワークの窓口かハローワークインターネットサービスで入手できます。専門実践は受講開始日の2週間前までが期限です。訓練前キャリアコンサルティング、提出書類と提出方法を公式資料で整理します。
+description: 教育訓練給付金の受給資格確認の準備をしている方へ。受給資格確認票は、ハローワークの窓口でもらえるほか、ハローワークインターネットサービスの教育訓練給付金のページから様式を入手できます。必要なのは専門実践・特定一般だけで、提出は受講開始日の2週間前まで。一緒に出す書類と出し方を公式資料で整理します。
 category: school
 tags:
 - 教育訓練給付金
@@ -16,9 +16,10 @@ programs:
 - school-kyufukin
 - career-coaching
 published: '2026-11-04'
-updated: '2026-12-06'
+updated: '2026-12-27'
 origin: ai
 editor_score: null
+voice: 2
 sources:
 - title: 教育訓練給付金｜ハローワークインターネットサービス
   url: https://www.hellowork.mhlw.go.jp/insurance/insurance_education.html
