@@ -319,3 +319,4 @@
 {"ts": "2026-12-25T21:48:34+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["claude code 始め方 初心者"], "errors": ["既存記事claude-code-tsukaikataと検索意図が重複"]}
 {"ts": "2026-12-25T21:49:47+00:00", "source": "routine", "published": ["tenshoku-agent-30dai-freeter"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-26T21:49:58+00:00", "source": "routine", "published": ["kyufukin-career-consulting"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-27T21:49:32+00:00", "source": "routine", "published": ["kyufukin-bunkatsu-barai"], "refreshed": [], "rejected": [], "errors": []}
