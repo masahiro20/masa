@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-22",
+ "imported": "2026-12-28",
  "rows": {
   "2026-09-29": {
    "clicks": 0.0,
@@ -498,6 +498,42 @@
    "impressions": 320.0,
    "ctr": 0.015600000000000001,
    "position": 18.2
+  },
+  "2026-12-21": {
+   "clicks": 6.0,
+   "impressions": 296.0,
+   "ctr": 0.0203,
+   "position": 17.8
+  },
+  "2026-12-22": {
+   "clicks": 6.0,
+   "impressions": 270.0,
+   "ctr": 0.0222,
+   "position": 16.0
+  },
+  "2026-12-23": {
+   "clicks": 4.0,
+   "impressions": 298.0,
+   "ctr": 0.0134,
+   "position": 19.3
+  },
+  "2026-12-24": {
+   "clicks": 8.0,
+   "impressions": 232.0,
+   "ctr": 0.0345,
+   "position": 20.1
+  },
+  "2026-12-25": {
+   "clicks": 4.0,
+   "impressions": 213.0,
+   "ctr": 0.018799999999999997,
+   "position": 17.7
+  },
+  "2026-12-26": {
+   "clicks": 3.0,
+   "impressions": 240.0,
+   "ctr": 0.0125,
+   "position": 22.1
   }
  }
 }

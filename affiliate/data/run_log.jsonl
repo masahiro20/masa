@@ -320,3 +320,5 @@
 {"ts": "2026-12-25T21:49:47+00:00", "source": "routine", "published": ["tenshoku-agent-30dai-freeter"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-26T21:49:58+00:00", "source": "routine", "published": ["kyufukin-career-consulting"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-27T21:49:32+00:00", "source": "routine", "published": ["kyufukin-bunkatsu-barai"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-28T14:58:10+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["教育訓練経費等確認書 記入例"], "errors": ["既存記事 kyoiku-kunren-keihi-kakuninsho と検索意図が重複（この語でも平均8位で表示されている）"]}
+{"ts": "2026-12-28T14:58:14+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["専門実践教育訓練給付金 追加給付 いつ"], "errors": ["既存記事 kyufukin-tsuika-kyufu-kigen と検索意図が重複"]}
