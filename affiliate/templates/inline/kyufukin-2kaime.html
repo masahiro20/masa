@@ -1,0 +1,39 @@
+<div class="inline-tool" id="t2">
+<p class="inline-tool-title">2回目の給付金は、いつ始まる講座から使える？</p>
+<form class="tool-form" onsubmit="return false">
+<fieldset><legend>1. 前回の講座の受講開始日</legend><label><input type="date" id="t2-start" aria-label="前回の講座の受講開始日"></label></fieldset>
+<fieldset><legend>2. 前回、給付金を受けた日</legend><label><input type="date" id="t2-paid" aria-label="前回、給付金を受けた日"></label><p class="tool-hint">何回かに分けて受けたときは、最後に受けた日を入れてください。</p></fieldset>
+<fieldset><legend>3. 前回の受講開始日から今までの雇用保険</legend>
+<label><input type="radio" name="t2-gap" value="none" checked> ずっと入っている</label>
+<label><input type="radio" name="t2-gap" value="short"> 途切れたことがある（空白は1年以内）</label>
+<label><input type="radio" name="t2-gap" value="long"> 1年を超えて途切れたことがある</label>
+<div id="t2-short" hidden><label>途切れていた期間の合計 <input type="number" id="t2-months" min="0" max="12" value="3" inputmode="numeric" aria-label="途切れていた月数"> か月</label></div>
+<div id="t2-long" hidden><label>次に雇用保険に入った日 <input type="date" id="t2-re" aria-label="次に雇用保険に入った日"></label></div>
+</fieldset></form>
+<div id="t2-out" class="inline-tool-out" aria-live="polite"><p>2つの日付を入れると、目安の日が出ます。</p></div>
+<p class="tool-hint">入力した内容は、どこにも送信・保存されません。結果は目安です。退職している人は、離職日の翌日から1年以内などの条件も加わります。申し込む前に、ハローワークの支給要件照会で確かめてください。</p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); }, box = $('t2');
+  function d(v) { if (!v) { return null; } var p = v.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]); }
+  function add(x, y, m, n) {
+    var t = new Date(x.getFullYear() + y, x.getMonth() + m, 1), last = new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate();
+    return new Date(t.getFullYear(), t.getMonth(), Math.min(x.getDate(), last) + n);
+  }
+  function f(x) { return x.getFullYear() + '年' + (x.getMonth() + 1) + '月' + x.getDate() + '日'; }
+  function run() {
+    var g = box.querySelector('input[name=t2-gap]:checked').value;
+    $('t2-short').hidden = g !== 'short'; $('t2-long').hidden = g !== 'long';
+    var s = d($('t2-start').value), p = d($('t2-paid').value), r = d($('t2-re').value), o = $('t2-out');
+    if (!s || !p || (g === 'long' && !r)) { o.innerHTML = '<p>日付を入れると、目安の日が出ます。</p>'; return; }
+    if (p < s || (g === 'long' && r < s)) { o.innerHTML = '<p>日付の前後が合っていません。もう一度確かめてください。</p>'; return; }
+    var gap = Math.max(0, Math.min(12, Number($('t2-months').value) || 0));
+    var a = g === 'long' ? add(r, 3, 0, 0) : add(s, 3, g === 'short' ? gap : 0, 0), b = add(p, 3, 0, 1), e = a > b ? a : b;
+    o.innerHTML = '<p class="inline-tool-answer">' + f(e) + '<span>以降に始まる講座</span></p>' +
+      '<ul><li>条件①（雇用保険に3年以上）を満たす目安：' + f(a) + '</li><li>条件②（前回の給付から3年以上）を満たす目安：' + f(b) + '</li></ul>' +
+      '<p class="tool-hint">2つのうち、遅いほうの日で決まります。' + (e <= new Date() ? 'すでに両方を満たしている見込みです。' : '') + '</p>';
+  }
+  box.addEventListener('input', run); box.addEventListener('change', run);
+})();
+</script>

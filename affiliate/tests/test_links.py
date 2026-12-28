@@ -88,3 +88,11 @@ def test_no_dead_inline_links_in_articles():
             if "<a " not in out or f'href="/{a.url_path}"' in out:
                 dead.append((a.slug, pid, label))
     assert dead == []
+
+
+def test_inline_tool_is_inserted_and_missing_one_fails():
+    import pytest
+    from engine.site import insert_inline_tools
+    assert 'id="t2"' in insert_inline_tools("<p>前</p><p>{{tool:kyufukin-2kaime}}</p>")
+    with pytest.raises(FileNotFoundError):
+        insert_inline_tools("<p>{{tool:nai-tool}}</p>")

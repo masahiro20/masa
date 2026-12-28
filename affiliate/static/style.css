@@ -612,3 +612,17 @@ video.slide-media.ready { opacity: 1; }
 
 .cta-banner + .aff-pixel + .cta-button, .cta-banner + .cta-button { margin-top: 16px; }
 .cta-box > .cta-banner { display: block; }
+
+/* 記事の中に置く計算ツール（templates/inline） */
+.inline-tool { border: 1px solid var(--ink); background: var(--white); padding: 22px 22px 18px; margin: 28px 0 36px; }
+.inline-tool-title { font-family: var(--serif); font-weight: 700; font-size: 18px; margin: 0 0 6px; }
+.inline-tool .tool-form fieldset:first-child { border-top: 0; padding-top: 8px; }
+.tool-form input[type=date] { font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--ink-3); background: var(--white); border-radius: 2px; min-height: 44px; max-width: 100%; }
+.inline-tool-out { background: var(--paper-2); padding: 14px 16px; margin: 4px 0 10px; }
+.inline-tool-out p { margin: 0; }
+.inline-tool-out ul { margin: 10px 0 0; padding-left: 1.2em; font-size: 14.5px; }
+.inline-tool-answer { font-family: var(--serif); font-weight: 700; font-size: 24px; color: var(--accent); line-height: 1.5; }
+.inline-tool-answer span { font-size: 15px; color: var(--ink); margin-left: 6px; }
+.inline-tool .tool-form fieldset { border-top: 0; padding: 10px 0; }
+.inline-tool .tool-form legend { padding-bottom: 2px; }
+.inline-tool .tool-form p, .inline-tool .tool-hint { margin: 6px 0 0; }
