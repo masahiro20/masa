@@ -42,6 +42,38 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
+- keyword: 教育訓練経費等確認書 記入例
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 転職エージェント 面談 何聞かれる
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 動画編集スクール 教育訓練給付金
+  intent: commercial
+  category: school
+  program: learning-moviehacks
+  score: 46152.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: 動画編集 スクール 安い
+  intent: commercial
+  category: fukugyo
+  program: learning-moviehacks
+  score: 46152.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: excel 資格 どれがいい
   intent: commercial
   category: learning
@@ -90,9 +122,41 @@ keywords:
   status: queued
   boost: 1.5
   source: google-suggest
+- keyword: canva ロゴ 作り方
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: canva 使い方 スマホ
+  intent: informational
+  category: fukugyo
+  program: learning-canva
+  score: 4500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
 - keyword: ai 資格 無料
   intent: informational
   category: learning
+  program: learning-online-course
+  score: 1500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: ai 画像生成 副業
+  intent: informational
+  category: fukugyo
+  program: tools-conoha-ai-canvas
+  score: 1500.0
+  status: queued
+  boost: 1.5
+  source: google-suggest
+- keyword: chatgpt 副業 初心者
+  intent: informational
+  category: fukugyo
   program: learning-online-course
   score: 1500.0
   status: queued
