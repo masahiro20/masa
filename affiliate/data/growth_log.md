@@ -75,3 +75,4 @@
 - 2026-12-28: CTR改善 c-gengo-muzukashii-riyuu（8.0位・表示138回・CTR0.7%）と it-passport-sankousho-osusume（9.4位・表示52回・CTR0%）のタイトルと説明文。前者は「C言語が難しい理由5つ」と答えの手がかりを前半に、後者は「初心者向け5つの選び方」を前半に
 - 2026-12-28: 内部リンク3本（→ kyufukin-daigakuin-jouken〈表示487回・リンク3本〉、tenshoku-agent-mendan-fukusou-online〈表示364回・リンク2本〉、20dai-kousotsu-tenshoku-agent〈表示345回・リンク3本〉）
 - 2026-12-28: 提案：書き直しルーチンの対象が尽きている（停止するか対象条件を広げるか）。スクール追加ルーチンも確認できる候補が尽きたため、週1回への間引きを検討してほしい
+- 2026-12-28: スクール追加 0校。確認できる候補がない（残りは SHIFT TERAS CAMPUS のみで、年始のメンテナンス明けまで保留）
