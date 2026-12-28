@@ -1,7 +1,7 @@
 ---
-title: ITパスポートの参考書おすすめの選び方｜初心者が見る5つの基準と過去問の使い方
+title: ITパスポートの参考書おすすめ｜初心者向け5つの選び方と過去問の使い方
 slug: it-passport-sankousho-osusume
-description: ITパスポートの参考書選びに迷う初心者の方へ。テキスト型と問題集型の違い、シラバスの版と出版年の確認、IPA公式の過去問題の使い方、2027年度の新試験制度への注意点を解説します。
+description: ITパスポートの参考書選びに迷う初心者の方へ。参考書を選ぶ5つの基準、テキスト型と問題集型の違い、シラバスの版と出版年の確認、IPA公式の過去問題の使い方、2027年度の新試験制度への注意点を解説します。
 audience: ITパスポートの参考書選びに迷う初心者の方へ
 category: learning
 tags:
@@ -16,7 +16,7 @@ programs:
 - learning-books
 - learning-online-course
 published: '2026-10-17'
-updated: '2026-12-06'
+updated: '2026-12-28'
 origin: ai
 editor_score: null
 voice: 2
