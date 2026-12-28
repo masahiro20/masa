@@ -2,53 +2,93 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 公務員
+- keyword: 教育訓練支援給付金 いつまで
   intent: informational
   category: school
   program: school-kredo
-  score: 150000.0
+  score: 600000.0
   status: queued
-  boost: 3.0
+  boost: 12.0
+  source: google-suggest
+- keyword: 教育訓練支援給付金 いくらもらえる
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 500000.0
+  status: queued
+  boost: 10.0
+  source: google-suggest
+- keyword: 教育訓練支援給付金 アルバイト
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 450000.0
+  status: queued
+  boost: 9.0
+  source: google-suggest
+- keyword: 教育訓練給付金 扶養
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 400000.0
+  status: queued
+  boost: 8.0
+  source: google-suggest
+- keyword: 専門実践教育訓練給付金 受講証明書
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 400000.0
+  status: queued
+  boost: 8.0
+  source: google-suggest
+- keyword: 教育訓練給付金 会社負担
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 400000.0
+  status: queued
+  boost: 8.0
   source: google-suggest
 - keyword: 教育訓練給付金 延長 申請
   intent: informational
   category: school
   program: school-kredo
-  score: 150000.0
+  score: 375000.0
   status: queued
-  boost: 3.0
+  boost: 7.5
   source: google-suggest
 - keyword: 専門実践教育訓練給付金 退学
   intent: informational
   category: school
   program: school-kredo
-  score: 150000.0
+  score: 375000.0
   status: queued
-  boost: 3.0
+  boost: 7.5
+  source: google-suggest
+- keyword: 教育訓練給付金 公務員
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 350000.0
+  status: queued
+  boost: 7.0
   source: google-suggest
 - keyword: 教育訓練給付金 委任状
   intent: informational
   category: school
   program: school-kredo
-  score: 150000.0
+  score: 350000.0
   status: queued
-  boost: 3.0
+  boost: 7.0
   source: google-suggest
-- keyword: 専門実践教育訓練給付金 追加給付 いつ
+- keyword: 教育訓練給付金 入学金
   intent: informational
   category: school
   program: school-kredo
-  score: 75000.0
+  score: 350000.0
   status: queued
-  boost: 1.5
-  source: google-suggest
-- keyword: 教育訓練経費等確認書 記入例
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 75000.0
-  status: queued
-  boost: 1.5
+  boost: 7.0
   source: google-suggest
 - keyword: 転職エージェント 面談 何聞かれる
   intent: informational
@@ -2640,6 +2680,26 @@ keywords:
   source: google-suggest
   issues:
   - 既存記事seisei-ai-school-hikaku・seisei-ai-school-hojokinと検索意図が重複
+- keyword: 専門実践教育訓練給付金 追加給付 いつ
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事 kyufukin-tsuika-kyufu-kigen と検索意図が重複
+- keyword: 教育訓練経費等確認書 記入例
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 75000.0
+  status: rejected
+  boost: 1.5
+  source: google-suggest
+  issues:
+  - 既存記事 kyoiku-kunren-keihi-kakuninsho と検索意図が重複（この語でも平均8位で表示されている）
 - keyword: リスキリング補助金 対象者
   intent: informational
   category: school

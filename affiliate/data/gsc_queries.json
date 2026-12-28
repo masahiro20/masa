@@ -1,17 +1,17 @@
 {
- "imported": "2026-12-22",
+ "imported": "2026-12-28",
  "rows": {
   "スキルコンパス": {
-   "clicks": 24.0,
-   "impressions": 123.0,
-   "ctr": 0.19510000000000002,
-   "position": 5.85
+   "clicks": 25.0,
+   "impressions": 129.0,
+   "ctr": 0.1938,
+   "position": 5.81
   },
   "教育訓練経費等確認書": {
-   "clicks": 5.0,
-   "impressions": 101.0,
-   "ctr": 0.0495,
-   "position": 6.1
+   "clicks": 6.0,
+   "impressions": 124.0,
+   "ctr": 0.0484,
+   "position": 6.06
   },
   "教育訓練給付金受給資格確認票 どこで もらえる": {
    "clicks": 3.0,
@@ -33,15 +33,21 @@
   },
   "教育訓練給付金及び教育訓練支援給付金受給資格確認票": {
    "clicks": 2.0,
-   "impressions": 117.0,
-   "ctr": 0.0171,
-   "position": 8.11
+   "impressions": 126.0,
+   "ctr": 0.0159,
+   "position": 8.1
   },
   "専門実践教育訓練給付金 大学院 一覧": {
    "clicks": 2.0,
-   "impressions": 59.0,
-   "ctr": 0.0339,
-   "position": 5.54
+   "impressions": 60.0,
+   "ctr": 0.0333,
+   "position": 5.63
+  },
+  "教育訓練給付金 大学院 一覧": {
+   "clicks": 1.0,
+   "impressions": 52.0,
+   "ctr": 0.0192,
+   "position": 7.54
   },
   "canva 資格": {
    "clicks": 1.0,
@@ -55,17 +61,23 @@
    "ctr": 0.0208,
    "position": 35.71
   },
-  "教育訓練給付金 大学院 一覧": {
+  "弥生 青色申告": {
    "clicks": 1.0,
    "impressions": 47.0,
    "ctr": 0.0213,
-   "position": 6.66
+   "position": 39.85
   },
   "教育訓練経費等確認書 ダウンロード": {
    "clicks": 1.0,
-   "impressions": 30.0,
-   "ctr": 0.0333,
-   "position": 6.1
+   "impressions": 37.0,
+   "ctr": 0.027000000000000003,
+   "position": 6.11
+  },
+  "教育訓練経費等確認書 どこで もらえる": {
+   "clicks": 1.0,
+   "impressions": 29.0,
+   "ctr": 0.0345,
+   "position": 6.48
   },
   "専門実践教育訓練給付金 失業保険 併用": {
    "clicks": 1.0,
@@ -73,17 +85,11 @@
    "ctr": 0.0345,
    "position": 17.76
   },
-  "教育訓練経費等確認書 どこで もらえる": {
-   "clicks": 1.0,
-   "impressions": 26.0,
-   "ctr": 0.0385,
-   "position": 6.42
-  },
   "c言語 難しい": {
    "clicks": 1.0,
-   "impressions": 22.0,
-   "ctr": 0.0455,
-   "position": 9.55
+   "impressions": 23.0,
+   "ctr": 0.0435,
+   "position": 9.96
   },
   "プログラミングスクール 費用相場": {
    "clicks": 1.0,
@@ -97,29 +103,23 @@
    "ctr": 0.0625,
    "position": 10.19
   },
-  "弥生 青色申告": {
-   "clicks": 1.0,
-   "impressions": 15.0,
-   "ctr": 0.0667,
-   "position": 36.47
-  },
   "教育訓練給付金 電子申請 スマホ": {
    "clicks": 1.0,
-   "impressions": 13.0,
-   "ctr": 0.07690000000000001,
-   "position": 5.85
+   "impressions": 14.0,
+   "ctr": 0.07139999999999999,
+   "position": 6.21
+  },
+  "教育訓練給付金受給資格者証": {
+   "clicks": 1.0,
+   "impressions": 11.0,
+   "ctr": 0.0909,
+   "position": 7.0
   },
   "教育訓練給付金 二回目": {
    "clicks": 1.0,
    "impressions": 11.0,
    "ctr": 0.0909,
    "position": 7.91
-  },
-  "教育訓練給付金受給資格者証": {
-   "clicks": 1.0,
-   "impressions": 9.0,
-   "ctr": 0.11109999999999999,
-   "position": 6.89
   },
   "受給資格確認票": {
    "clicks": 1.0,
@@ -169,6 +169,18 @@
    "ctr": 0.3333,
    "position": 11.67
   },
+  "デイトラ web制作コース": {
+   "clicks": 1.0,
+   "impressions": 3.0,
+   "ctr": 0.3333,
+   "position": 25.67
+  },
+  "専門実践教育訓練給付金 いつ 振り込まれる": {
+   "clicks": 1.0,
+   "impressions": 2.0,
+   "ctr": 0.5,
+   "position": 4.0
+  },
   "php 独学": {
    "clicks": 1.0,
    "impressions": 2.0,
@@ -199,12 +211,6 @@
    "ctr": 1.0,
    "position": 6.0
   },
-  "専門実践教育訓練給付金 いつ 振り込まれる": {
-   "clicks": 1.0,
-   "impressions": 1.0,
-   "ctr": 1.0,
-   "position": 7.0
-  },
   "ai コーディング 無料": {
    "clicks": 1.0,
    "impressions": 1.0,
@@ -219,21 +225,21 @@
   },
   "転職エージェント 高卒": {
    "clicks": 0.0,
-   "impressions": 122.0,
+   "impressions": 132.0,
    "ctr": 0.0,
-   "position": 69.07
+   "position": 70.82
+  },
+  "リスキリング リカレント 違い": {
+   "clicks": 0.0,
+   "impressions": 106.0,
+   "ctr": 0.0,
+   "position": 44.01
   },
   "プログラミング 副業 未経験": {
    "clicks": 0.0,
    "impressions": 100.0,
    "ctr": 0.0,
    "position": 53.45
-  },
-  "リスキリング リカレント 違い": {
-   "clicks": 0.0,
-   "impressions": 99.0,
-   "ctr": 0.0,
-   "position": 44.13
   },
   "react tutorial": {
    "clicks": 0.0,
@@ -247,41 +253,41 @@
    "ctr": 0.0,
    "position": 39.4
   },
+  "プログラミングスクール 料金": {
+   "clicks": 0.0,
+   "impressions": 89.0,
+   "ctr": 0.0,
+   "position": 68.83
+  },
   "プログラミングスクール 対面 オンライン 違い": {
    "clicks": 0.0,
    "impressions": 88.0,
    "ctr": 0.0,
    "position": 23.36
   },
-  "プログラミングスクール 料金": {
+  "転職エージェント line交換": {
    "clicks": 0.0,
-   "impressions": 82.0,
+   "impressions": 77.0,
    "ctr": 0.0,
-   "position": 67.79
+   "position": 9.19
   },
   "転職エージェント 面談 服装": {
    "clicks": 0.0,
-   "impressions": 73.0,
+   "impressions": 74.0,
    "ctr": 0.0,
-   "position": 57.29
+   "position": 57.84
   },
   "プログラミング 副業 始め方": {
    "clicks": 0.0,
-   "impressions": 73.0,
+   "impressions": 74.0,
    "ctr": 0.0,
-   "position": 72.85
-  },
-  "転職エージェント line交換": {
-   "clicks": 0.0,
-   "impressions": 65.0,
-   "ctr": 0.0,
-   "position": 9.85
+   "position": 72.08
   },
   "高卒 転職エージェント": {
    "clicks": 0.0,
-   "impressions": 55.0,
+   "impressions": 64.0,
    "ctr": 0.0,
-   "position": 50.58
+   "position": 56.39
   },
   "プログラミングスクール オンライン": {
    "clicks": 0.0,
@@ -319,6 +325,12 @@
    "ctr": 0.0,
    "position": 55.52
   },
+  "転職エージェント line 交換": {
+   "clicks": 0.0,
+   "impressions": 43.0,
+   "ctr": 0.0,
+   "position": 6.56
+  },
   "pm 副業 土日": {
    "clicks": 0.0,
    "impressions": 43.0,
@@ -349,11 +361,11 @@
    "ctr": 0.0,
    "position": 8.45
   },
-  "転職エージェント line 交換": {
+  "canva 学び方 おすすめ": {
    "clicks": 0.0,
    "impressions": 37.0,
    "ctr": 0.0,
-   "position": 6.86
+   "position": 10.78
   },
   "転職 相談 無料": {
    "clicks": 0.0,
@@ -361,17 +373,35 @@
    "ctr": 0.0,
    "position": 11.58
   },
+  "プログラミング 副業 未経験 難しい": {
+   "clicks": 0.0,
+   "impressions": 36.0,
+   "ctr": 0.0,
+   "position": 18.92
+  },
   "教育訓練給付金 2回目": {
    "clicks": 0.0,
    "impressions": 34.0,
    "ctr": 0.0,
    "position": 6.06
   },
-  "プログラミング 副業 未経験 難しい": {
+  "教育訓練給付金受給資格確認票": {
+   "clicks": 0.0,
+   "impressions": 34.0,
+   "ctr": 0.0,
+   "position": 7.74
+  },
+  "ai コーディング": {
+   "clicks": 0.0,
+   "impressions": 34.0,
+   "ctr": 0.0,
+   "position": 34.74
+  },
+  "教育訓練給付制度 2回目": {
    "clicks": 0.0,
    "impressions": 33.0,
    "ctr": 0.0,
-   "position": 18.7
+   "position": 4.61
   },
   "専門実践教育訓練給付金 2回目": {
    "clicks": 0.0,
@@ -379,11 +409,11 @@
    "ctr": 0.0,
    "position": 6.44
   },
-  "教育訓練給付金受給資格確認票": {
+  "プログラミングスクール ローン": {
    "clicks": 0.0,
    "impressions": 32.0,
    "ctr": 0.0,
-   "position": 7.72
+   "position": 17.44
   },
   "プログラミングスクール 通い放題": {
    "clicks": 0.0,
@@ -391,11 +421,17 @@
    "ctr": 0.0,
    "position": 30.0
   },
-  "教育訓練給付制度 2回目": {
+  "skill compass": {
    "clicks": 0.0,
    "impressions": 31.0,
    "ctr": 0.0,
-   "position": 4.26
+   "position": 5.81
+  },
+  "教育訓練経費等確認書 記入例": {
+   "clicks": 0.0,
+   "impressions": 31.0,
+   "ctr": 0.0,
+   "position": 8.81
   },
   "仕事 何がしたいか分からない 20代": {
    "clicks": 0.0,
@@ -409,17 +445,17 @@
    "ctr": 0.0,
    "position": 69.29
   },
-  "skill compass": {
+  "文賢": {
    "clicks": 0.0,
    "impressions": 30.0,
    "ctr": 0.0,
-   "position": 5.87
+   "position": 61.23
   },
-  "プログラミングスクール ローン": {
+  "転職エージェント ラインでやり取り": {
    "clicks": 0.0,
-   "impressions": 29.0,
+   "impressions": 27.0,
    "ctr": 0.0,
-   "position": 18.1
+   "position": 6.7
   },
   "転職サイト 20代高卒": {
    "clicks": 0.0,
@@ -427,41 +463,35 @@
    "ctr": 0.0,
    "position": 67.96
   },
+  "転職 女性 30代 エンジニア": {
+   "clicks": 0.0,
+   "impressions": 26.0,
+   "ctr": 0.0,
+   "position": 18.46
+  },
   "claude code 講座": {
    "clicks": 0.0,
    "impressions": 26.0,
    "ctr": 0.0,
    "position": 35.38
   },
-  "ai コーディング": {
+  "学び直しとは": {
    "clicks": 0.0,
-   "impressions": 24.0,
+   "impressions": 25.0,
    "ctr": 0.0,
-   "position": 34.29
+   "position": 20.44
   },
-  "文賢": {
+  "メーカーから転職": {
    "clicks": 0.0,
-   "impressions": 24.0,
+   "impressions": 25.0,
    "ctr": 0.0,
-   "position": 63.42
+   "position": 74.88
   },
   "教育訓練給付金 大学院": {
    "clicks": 0.0,
    "impressions": 23.0,
    "ctr": 0.0,
    "position": 9.22
-  },
-  "転職 女性 30代 エンジニア": {
-   "clicks": 0.0,
-   "impressions": 23.0,
-   "ctr": 0.0,
-   "position": 18.87
-  },
-  "学び直しとは": {
-   "clicks": 0.0,
-   "impressions": 23.0,
-   "ctr": 0.0,
-   "position": 20.61
   },
   "プログラミングスクール やめとけ": {
    "clicks": 0.0,
@@ -475,11 +505,11 @@
    "ctr": 0.0,
    "position": 7.59
   },
-  "教育訓練経費等確認書 記入例": {
+  "転職エージェント ライン": {
    "clicks": 0.0,
    "impressions": 22.0,
    "ctr": 0.0,
-   "position": 9.0
+   "position": 14.0
   },
   "向いてる仕事 わからない 20代": {
    "clicks": 0.0,
@@ -487,23 +517,23 @@
    "ctr": 0.0,
    "position": 75.82
   },
-  "転職エージェント ラインでやり取り": {
-   "clicks": 0.0,
-   "impressions": 21.0,
-   "ctr": 0.0,
-   "position": 6.9
-  },
   "仕事 何がしたいかわからない 20代": {
    "clicks": 0.0,
    "impressions": 21.0,
    "ctr": 0.0,
    "position": 7.95
   },
-  "転職エージェント ライン": {
+  "it 40代 リスト": {
    "clicks": 0.0,
    "impressions": 21.0,
    "ctr": 0.0,
-   "position": 14.19
+   "position": 15.24
+  },
+  "学び直し リスキリング": {
+   "clicks": 0.0,
+   "impressions": 21.0,
+   "ctr": 0.0,
+   "position": 38.62
   },
   "転職サイト 高卒 おすすめ": {
    "clicks": 0.0,
@@ -511,29 +541,29 @@
    "ctr": 0.0,
    "position": 62.62
   },
-  "it 40代 リスト": {
-   "clicks": 0.0,
-   "impressions": 20.0,
-   "ctr": 0.0,
-   "position": 15.05
-  },
   "独学 railsapi react": {
    "clicks": 0.0,
    "impressions": 20.0,
    "ctr": 0.0,
    "position": 21.45
   },
-  "学び直し リスキリング": {
+  "社内se 楽すぎ": {
    "clicks": 0.0,
    "impressions": 20.0,
    "ctr": 0.0,
-   "position": 36.9
+   "position": 26.35
   },
   "教育訓練給付制度 必要書類": {
    "clicks": 0.0,
    "impressions": 19.0,
    "ctr": 0.0,
    "position": 5.79
+  },
+  "value ai writer 評判": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 14.74
   },
   "conoha wing": {
    "clicks": 0.0,
@@ -547,17 +577,41 @@
    "ctr": 0.0,
    "position": 22.58
   },
-  "メーカーから転職": {
+  "40代 転職 it 未経験": {
    "clicks": 0.0,
    "impressions": 19.0,
    "ctr": 0.0,
-   "position": 82.47
+   "position": 36.89
+  },
+  "動画編集 副業": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 46.84
+  },
+  "wordpress 難しい": {
+   "clicks": 0.0,
+   "impressions": 19.0,
+   "ctr": 0.0,
+   "position": 51.84
   },
   "教育訓練給付金 郵送申請": {
    "clicks": 0.0,
    "impressions": 18.0,
    "ctr": 0.0,
    "position": 7.72
+  },
+  "プログラミング 副業 レベル": {
+   "clicks": 0.0,
+   "impressions": 18.0,
+   "ctr": 0.0,
+   "position": 21.67
+  },
+  "it転職40代": {
+   "clicks": 0.0,
+   "impressions": 18.0,
+   "ctr": 0.0,
+   "position": 79.33
   },
   "転職サイト いくつ登録": {
    "clicks": 0.0,
@@ -571,17 +625,17 @@
    "ctr": 0.0,
    "position": 7.24
   },
+  "教育訓練給付金 電子申請": {
+   "clicks": 0.0,
+   "impressions": 17.0,
+   "ctr": 0.0,
+   "position": 11.88
+  },
   "動画編集スクール 教育訓練給付金": {
    "clicks": 0.0,
    "impressions": 17.0,
    "ctr": 0.0,
    "position": 17.12
-  },
-  "プログラミング 副業 レベル": {
-   "clicks": 0.0,
-   "impressions": 17.0,
-   "ctr": 0.0,
-   "position": 22.29
   },
   "web制作 副業": {
    "clicks": 0.0,
@@ -589,17 +643,17 @@
    "ctr": 0.0,
    "position": 47.24
   },
-  "wordpress 難しい": {
-   "clicks": 0.0,
-   "impressions": 17.0,
-   "ctr": 0.0,
-   "position": 52.94
-  },
-  "教育訓練給付金 電子申請": {
+  "教育訓練給付金 申請": {
    "clicks": 0.0,
    "impressions": 16.0,
    "ctr": 0.0,
-   "position": 8.38
+   "position": 13.38
+  },
+  "canva 独学": {
+   "clicks": 0.0,
+   "impressions": 16.0,
+   "ctr": 0.0,
+   "position": 15.75
   },
   "独学 react railsapi": {
    "clicks": 0.0,
@@ -607,11 +661,11 @@
    "ctr": 0.0,
    "position": 17.06
   },
-  "40代 転職 it 未経験": {
+  "転職エージェント it 独学": {
    "clicks": 0.0,
    "impressions": 16.0,
    "ctr": 0.0,
-   "position": 40.81
+   "position": 28.81
   },
   "40代 転職サイト 未経験": {
    "clicks": 0.0,
@@ -631,12 +685,6 @@
    "ctr": 0.0,
    "position": 77.88
   },
-  "it転職40代": {
-   "clicks": 0.0,
-   "impressions": 16.0,
-   "ctr": 0.0,
-   "position": 82.81
-  },
   "itパスポート 給付金": {
    "clicks": 0.0,
    "impressions": 15.0,
@@ -649,17 +697,17 @@
    "ctr": 0.0,
    "position": 8.8
   },
-  "canva 独学": {
-   "clicks": 0.0,
-   "impressions": 15.0,
-   "ctr": 0.0,
-   "position": 15.73
-  },
   "転職エージェント メール 返信": {
    "clicks": 0.0,
    "impressions": 15.0,
    "ctr": 0.0,
    "position": 20.73
+  },
+  "it 副業 土日": {
+   "clicks": 0.0,
+   "impressions": 15.0,
+   "ctr": 0.0,
+   "position": 25.2
   },
   "プログラミングオンラインスクール": {
    "clicks": 0.0,
@@ -679,11 +727,23 @@
    "ctr": 0.0,
    "position": 33.47
   },
+  "動画 編集 副業": {
+   "clicks": 0.0,
+   "impressions": 15.0,
+   "ctr": 0.0,
+   "position": 42.07
+  },
   "プログラミングスクール 独学": {
    "clicks": 0.0,
    "impressions": 15.0,
    "ctr": 0.0,
    "position": 73.47
+  },
+  "it 副業": {
+   "clicks": 0.0,
+   "impressions": 15.0,
+   "ctr": 0.0,
+   "position": 75.2
   },
   "プログラミング 独学 挫折": {
    "clicks": 0.0,
@@ -691,11 +751,23 @@
    "ctr": 0.0,
    "position": 78.33
   },
+  "中卒向けの、lineで気軽にやり取りできる転職エージェントはありますか？": {
+   "clicks": 0.0,
+   "impressions": 14.0,
+   "ctr": 0.0,
+   "position": 3.5
+  },
   "やりたい仕事 わからない 20代": {
    "clicks": 0.0,
    "impressions": 14.0,
    "ctr": 0.0,
    "position": 7.14
+  },
+  "教育訓練経費等確認書 書き方": {
+   "clicks": 0.0,
+   "impressions": 14.0,
+   "ctr": 0.0,
+   "position": 9.36
   },
   "runteq やばい": {
    "clicks": 0.0,
@@ -709,17 +781,17 @@
    "ctr": 0.0,
    "position": 21.14
   },
-  "it 副業 土日": {
+  "エンジニア 副業 土日": {
    "clicks": 0.0,
    "impressions": 14.0,
    "ctr": 0.0,
-   "position": 23.64
+   "position": 30.86
   },
-  "it 副業": {
+  "編集 副業": {
    "clicks": 0.0,
    "impressions": 14.0,
    "ctr": 0.0,
-   "position": 78.43
+   "position": 52.07
   },
   "画像系ソフト開発 40代": {
    "clicks": 0.0,
@@ -727,17 +799,17 @@
    "ctr": 0.0,
    "position": 5.69
   },
-  "教育訓練給付金 申請": {
-   "clicks": 0.0,
-   "impressions": 13.0,
-   "ctr": 0.0,
-   "position": 10.31
-  },
   "プログラミング スクール オンライン 注意": {
    "clicks": 0.0,
    "impressions": 13.0,
    "ctr": 0.0,
    "position": 16.23
+  },
+  "aiコーディング": {
+   "clicks": 0.0,
+   "impressions": 13.0,
+   "ctr": 0.0,
+   "position": 18.92
   },
   "プログラミングスクール サブスク": {
    "clicks": 0.0,
@@ -745,17 +817,11 @@
    "ctr": 0.0,
    "position": 19.31
   },
-  "エンジニア 副業 土日": {
+  "webデザイナー 在宅 主婦": {
    "clicks": 0.0,
    "impressions": 13.0,
    "ctr": 0.0,
-   "position": 30.92
-  },
-  "転職エージェント it 独学": {
-   "clicks": 0.0,
-   "impressions": 13.0,
-   "ctr": 0.0,
-   "position": 31.69
+   "position": 35.31
   },
   "webデザイナー 在宅 難しい": {
    "clicks": 0.0,
@@ -787,6 +853,12 @@
    "ctr": 0.0,
    "position": 6.75
   },
+  "弥生 青色申告 福利厚生サービス": {
+   "clicks": 0.0,
+   "impressions": 12.0,
+   "ctr": 0.0,
+   "position": 7.75
+  },
   "高卒 転職 エージェント": {
    "clicks": 0.0,
    "impressions": 12.0,
@@ -811,17 +883,29 @@
    "ctr": 0.0,
    "position": 10.67
   },
-  "webデザイナー 在宅 主婦": {
+  "文賢 評判": {
    "clicks": 0.0,
    "impressions": 12.0,
    "ctr": 0.0,
-   "position": 37.08
+   "position": 34.17
   },
-  "動画編集 副業": {
+  "プログラミング 副業 始め方 注意": {
    "clicks": 0.0,
    "impressions": 12.0,
    "ctr": 0.0,
-   "position": 45.25
+   "position": 41.83
+  },
+  "プログラミングスクール 相場": {
+   "clicks": 0.0,
+   "impressions": 12.0,
+   "ctr": 0.0,
+   "position": 43.25
+  },
+  "プログラミング 副業 始め方 準備": {
+   "clicks": 0.0,
+   "impressions": 12.0,
+   "ctr": 0.0,
+   "position": 45.75
   },
   "30代 未経験 フリーランス": {
    "clicks": 0.0,
@@ -853,11 +937,17 @@
    "ctr": 0.0,
    "position": 7.09
   },
-  "canva 学び方 おすすめ": {
+  "転職 lineでやりとり": {
    "clicks": 0.0,
    "impressions": 11.0,
    "ctr": 0.0,
-   "position": 10.45
+   "position": 7.45
+  },
+  "インターネットアカデミー": {
+   "clicks": 0.0,
+   "impressions": 11.0,
+   "ctr": 0.0,
+   "position": 9.91
   },
   "typescript 難易度": {
    "clicks": 0.0,
@@ -865,17 +955,23 @@
    "ctr": 0.0,
    "position": 10.91
   },
-  "value ai writer 評判": {
+  "ハローパソコン教室 最悪": {
    "clicks": 0.0,
    "impressions": 11.0,
    "ctr": 0.0,
-   "position": 19.73
+   "position": 11.91
   },
   "転職エージェント 返信": {
    "clicks": 0.0,
    "impressions": 11.0,
    "ctr": 0.0,
    "position": 20.36
+  },
+  "教育訓練給付金 申請方法": {
+   "clicks": 0.0,
+   "impressions": 11.0,
+   "ctr": 0.0,
+   "position": 22.36
   },
   "プログラミングスクール分割払い": {
    "clicks": 0.0,
@@ -900,12 +996,6 @@
    "impressions": 11.0,
    "ctr": 0.0,
    "position": 45.09
-  },
-  "プログラミング 副業 始め方 準備": {
-   "clicks": 0.0,
-   "impressions": 11.0,
-   "ctr": 0.0,
-   "position": 47.18
   },
   "コノハウイング 評判": {
    "clicks": 0.0,
@@ -973,11 +1063,11 @@
    "ctr": 0.0,
    "position": 16.6
   },
-  "社内se 楽すぎ": {
+  "高卒 転職エージェント おすすめ": {
    "clicks": 0.0,
    "impressions": 10.0,
    "ctr": 0.0,
-   "position": 20.9
+   "position": 26.2
   },
   "python 独学": {
    "clicks": 0.0,
@@ -1009,17 +1099,11 @@
    "ctr": 0.0,
    "position": 35.4
   },
-  "動画 編集 副業": {
+  "転職エージェント オンライン面談 服装": {
    "clicks": 0.0,
    "impressions": 10.0,
    "ctr": 0.0,
-   "position": 41.9
-  },
-  "プログラミングスクール 相場": {
-   "clicks": 0.0,
-   "impressions": 10.0,
-   "ctr": 0.0,
-   "position": 45.9
+   "position": 35.6
   },
   "コード生成ai 無料 おすすめ": {
    "clicks": 0.0,
@@ -1032,6 +1116,12 @@
    "impressions": 10.0,
    "ctr": 0.0,
    "position": 90.2
+  },
+  "webディレクター 自社サービス 40代": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 5.56
   },
   "専門実践教育訓練給付金 申請 必要書類": {
    "clicks": 0.0,
@@ -1051,12 +1141,6 @@
    "ctr": 0.0,
    "position": 11.33
   },
-  "教育訓練給付金 申請方法": {
-   "clicks": 0.0,
-   "impressions": 9.0,
-   "ctr": 0.0,
-   "position": 11.67
-  },
   "it 40代 リテラシー": {
    "clicks": 0.0,
    "impressions": 9.0,
@@ -1075,23 +1159,17 @@
    "ctr": 0.0,
    "position": 34.67
   },
-  "文賢 評判": {
-   "clicks": 0.0,
-   "impressions": 9.0,
-   "ctr": 0.0,
-   "position": 35.67
-  },
-  "転職エージェント オンライン面談 服装": {
-   "clicks": 0.0,
-   "impressions": 9.0,
-   "ctr": 0.0,
-   "position": 36.56
-  },
   "転職エージェント web面談 服装": {
    "clicks": 0.0,
    "impressions": 9.0,
    "ctr": 0.0,
    "position": 39.33
+  },
+  "大手 メーカー 転職 難しい": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 43.22
   },
   "20代 転職 相談": {
    "clicks": 0.0,
@@ -1111,12 +1189,6 @@
    "ctr": 0.0,
    "position": 46.0
   },
-  "プログラミング 副業 始め方 注意": {
-   "clicks": 0.0,
-   "impressions": 9.0,
-   "ctr": 0.0,
-   "position": 49.11
-  },
   "リスキリング 補助金": {
    "clicks": 0.0,
    "impressions": 9.0,
@@ -1129,11 +1201,23 @@
    "ctr": 0.0,
    "position": 86.56
   },
-  "転職 lineでやりとり": {
+  "副業 20万以下": {
+   "clicks": 0.0,
+   "impressions": 9.0,
+   "ctr": 0.0,
+   "position": 96.0
+  },
+  "教育訓練等経費確認書": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
-   "position": 7.62
+   "position": 7.12
+  },
+  "一般教育訓練給付制度 2回目": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 7.88
   },
   "eラーニング 補助金": {
    "clicks": 0.0,
@@ -1201,17 +1285,17 @@
    "ctr": 0.0,
    "position": 22.5
   },
-  "高卒 転職エージェント おすすめ": {
-   "clicks": 0.0,
-   "impressions": 8.0,
-   "ctr": 0.0,
-   "position": 29.12
-  },
   "プログラミング 留学": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
    "position": 32.0
+  },
+  "生成 ai 副業": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 32.25
   },
   "転職エージェント 面接 服装": {
    "clicks": 0.0,
@@ -1224,6 +1308,12 @@
    "impressions": 8.0,
    "ctr": 0.0,
    "position": 33.88
+  },
+  "aiコーディング やり方": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 36.5
   },
   "フリー ランス エンジニア やめ とけ": {
    "clicks": 0.0,
@@ -1244,6 +1334,12 @@
    "position": 58.5
   },
   "ai 副業 始め方": {
+   "clicks": 0.0,
+   "impressions": 8.0,
+   "ctr": 0.0,
+   "position": 67.0
+  },
+  "デイトラ webデザイン": {
    "clicks": 0.0,
    "impressions": 8.0,
    "ctr": 0.0,
@@ -1291,17 +1387,17 @@
    "ctr": 0.0,
    "position": 5.43
   },
+  "webデザイナー 受託 40代": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 6.71
+  },
   "e-gov 教育訓練給付金": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 7.0
-  },
-  "教育訓練等経費確認書": {
-   "clicks": 0.0,
-   "impressions": 7.0,
-   "ctr": 0.0,
-   "position": 7.29
   },
   "山梨の高卒にお勧めの転職エージェントは？": {
    "clicks": 0.0,
@@ -1309,23 +1405,11 @@
    "ctr": 0.0,
    "position": 8.0
   },
-  "弥生 青色申告 福利厚生サービス": {
-   "clicks": 0.0,
-   "impressions": 7.0,
-   "ctr": 0.0,
-   "position": 8.29
-  },
   "転職エージェント zoom 服装": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 8.57
-  },
-  "教育訓練経費等確認書 書き方": {
-   "clicks": 0.0,
-   "impressions": 7.0,
-   "ctr": 0.0,
-   "position": 9.14
   },
   "教育訓練給付金支給申請書 どこで もらえる": {
    "clicks": 0.0,
@@ -1339,6 +1423,12 @@
    "ctr": 0.0,
    "position": 9.29
   },
+  "ハロートレーニング": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 9.43
+  },
   "webディレクター 受託 40代": {
    "clicks": 0.0,
    "impressions": 7.0,
@@ -1350,12 +1440,6 @@
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 10.0
-  },
-  "ハローパソコン教室 最悪": {
-   "clicks": 0.0,
-   "impressions": 7.0,
-   "ctr": 0.0,
-   "position": 11.14
   },
   "テックアイエス 給付金": {
    "clicks": 0.0,
@@ -1381,11 +1465,29 @@
    "ctr": 0.0,
    "position": 22.0
   },
+  "wordpress 独学": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 22.86
+  },
+  "ワード プレス 難しい": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 23.29
+  },
   "it 副業 初心者": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 23.71
+  },
+  "it 未経験 転職 女性": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 28.14
   },
   "プログラミングスクール 返金": {
    "clicks": 0.0,
@@ -1405,17 +1507,23 @@
    "ctr": 0.0,
    "position": 31.43
   },
-  "生成 ai 副業": {
-   "clicks": 0.0,
-   "impressions": 7.0,
-   "ctr": 0.0,
-   "position": 35.29
-  },
   "エンジニア 英語 勉強法": {
    "clicks": 0.0,
    "impressions": 7.0,
    "ctr": 0.0,
    "position": 39.14
+  },
+  "やよい の 青色 申告": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 39.71
+  },
+  "エンジニア 英語 勉強": {
+   "clicks": 0.0,
+   "impressions": 7.0,
+   "ctr": 0.0,
+   "position": 46.71
   },
   "ウォーターサーバー 勘定科目": {
    "clicks": 0.0,
@@ -1453,12 +1561,6 @@
    "ctr": 0.0,
    "position": 3.17
   },
-  "中卒向けの、lineで気軽にやり取りできる転職エージェントはありますか？": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 3.83
-  },
   "ハイクラス転職エージェント 20代": {
    "clicks": 0.0,
    "impressions": 6.0,
@@ -1483,17 +1585,29 @@
    "ctr": 0.0,
    "position": 6.0
   },
+  "高卒向けの、lineで気軽にやり取りできる転職エージェントはありますか？": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 6.0
+  },
+  "教育訓練修了証明書": {
+   "clicks": 0.0,
+   "impressions": 6.0,
+   "ctr": 0.0,
+   "position": 6.33
+  },
   "転職エージェント ライン 返信": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
    "position": 6.33
   },
-  "webデザイナー 受託 40代": {
+  "資格スマートラーニング": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
-   "position": 7.0
+   "position": 7.17
   },
   "itコンサルタント 40代": {
    "clicks": 0.0,
@@ -1555,12 +1669,6 @@
    "ctr": 0.0,
    "position": 19.33
   },
-  "ワード プレス 難しい": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 19.33
-  },
   "リスキリング補助金": {
    "clicks": 0.0,
    "impressions": 6.0,
@@ -1572,12 +1680,6 @@
    "impressions": 6.0,
    "ctr": 0.0,
    "position": 20.83
-  },
-  "wordpress 独学": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 21.83
   },
   "claude skills 研修": {
    "clicks": 0.0,
@@ -1609,29 +1711,17 @@
    "ctr": 0.0,
    "position": 28.67
   },
-  "aiコーディング": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 30.0
-  },
-  "it 未経験 転職 女性": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 31.17
-  },
   "教育訓練給付制度 45歳以上": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
    "position": 31.83
   },
-  "aiコーディング やり方": {
+  "40代 未経験 プログラマー 転職": {
    "clicks": 0.0,
    "impressions": 6.0,
    "ctr": 0.0,
-   "position": 33.33
+   "position": 33.0
   },
   "会計ソフト 個人事業主 初心者": {
    "clicks": 0.0,
@@ -1663,18 +1753,6 @@
    "ctr": 0.0,
    "position": 42.0
   },
-  "エンジニア 英語 勉強": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 46.83
-  },
-  "大手 メーカー 転職 難しい": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 49.5
-  },
   "itコンサルタント 副業": {
    "clicks": 0.0,
    "impressions": 6.0,
@@ -1692,12 +1770,6 @@
    "impressions": 6.0,
    "ctr": 0.0,
    "position": 55.33
-  },
-  "デイトラ webデザイン": {
-   "clicks": 0.0,
-   "impressions": 6.0,
-   "ctr": 0.0,
-   "position": 61.17
   },
   "エンジニア 未経験 30 代": {
    "clicks": 0.0,
@@ -1747,25 +1819,19 @@
    "ctr": 0.0,
    "position": 5.2
   },
-  "高卒向けの、lineで気軽にやり取りできる転職エージェントはありますか？": {
-   "clicks": 0.0,
-   "impressions": 5.0,
-   "ctr": 0.0,
-   "position": 5.2
-  },
   "就活 伴走 コーチング 無料 比較": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
    "position": 6.4
   },
-  "一般教育訓練給付制度 2回目": {
+  "教育訓練経費等確認書とは": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
-   "position": 7.0
+   "position": 7.2
   },
-  "教育訓練経費等確認書とは": {
+  "教育訓練費等確認書": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
@@ -1777,17 +1843,17 @@
    "ctr": 0.0,
    "position": 7.4
   },
-  "資格スマートラーニング": {
-   "clicks": 0.0,
-   "impressions": 5.0,
-   "ctr": 0.0,
-   "position": 7.4
-  },
   "教育訓練給付制度 大学院 一覧": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
    "position": 8.6
+  },
+  "やよいの青色申告 福利厚生サービス": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 9.0
   },
   "教育訓練給付金 申請 郵送": {
    "clicks": 0.0,
@@ -1818,6 +1884,12 @@
    "impressions": 5.0,
    "ctr": 0.0,
    "position": 10.8
+  },
+  "エンジニア 英語力": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 13.0
   },
   "フィヨルドブートキャンプ 料金": {
    "clicks": 0.0,
@@ -1945,12 +2017,6 @@
    "ctr": 0.0,
    "position": 36.2
   },
-  "やよい の 青色 申告": {
-   "clicks": 0.0,
-   "impressions": 5.0,
-   "ctr": 0.0,
-   "position": 36.6
-  },
   "生成ai資格 スクール どっち": {
    "clicks": 0.0,
    "impressions": 5.0,
@@ -1969,11 +2035,11 @@
    "ctr": 0.0,
    "position": 38.2
   },
-  "40代 未経験 プログラマー 転職": {
+  "メーカー 転職 難しい": {
    "clicks": 0.0,
    "impressions": 5.0,
    "ctr": 0.0,
-   "position": 39.2
+   "position": 39.6
   },
   "初めての青色申告": {
    "clicks": 0.0,
@@ -1993,6 +2059,12 @@
    "ctr": 0.0,
    "position": 43.6
   },
+  "転職 無料相談": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 46.0
+  },
   "転職エージェント 面談 服装 女性": {
    "clicks": 0.0,
    "impressions": 5.0,
@@ -2004,12 +2076,6 @@
    "impressions": 5.0,
    "ctr": 0.0,
    "position": 48.8
-  },
-  "編集 副業": {
-   "clicks": 0.0,
-   "impressions": 5.0,
-   "ctr": 0.0,
-   "position": 52.4
   },
   "プログラミングスクール 補助金": {
    "clicks": 0.0,
@@ -2059,6 +2125,12 @@
    "ctr": 0.0,
    "position": 72.2
   },
+  "mba 教育訓練給付金": {
+   "clicks": 0.0,
+   "impressions": 5.0,
+   "ctr": 0.0,
+   "position": 73.0
+  },
   "会計ソフト 個人事業主 おすすめ": {
    "clicks": 0.0,
    "impressions": 5.0,
@@ -2095,17 +2167,17 @@
    "ctr": 0.0,
    "position": 7.0
   },
+  "転職エージェント lineでやり取り": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 7.0
+  },
   "青色申告 2種類": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 7.25
-  },
-  "webディレクター 自社サービス 40代": {
-   "clicks": 0.0,
-   "impressions": 4.0,
-   "ctr": 0.0,
-   "position": 7.5
   },
   "専門実践教育訓練給付金 追加給付 条件": {
    "clicks": 0.0,
@@ -2118,6 +2190,12 @@
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 8.5
+  },
+  "webマーケティング企画 40代": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 8.75
   },
   "専門実践教育訓練給付金 手続き 必要 な もの": {
    "clicks": 0.0,
@@ -2138,6 +2216,12 @@
    "position": 9.5
   },
   "教育訓練給付金 手続き": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 9.5
+  },
+  "特定一般教育訓練給付金 流れ": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
@@ -2179,17 +2263,35 @@
    "ctr": 0.0,
    "position": 13.0
   },
+  "studio us 料金": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 13.75
+  },
   "プログラミング 学習 働きながら": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 14.5
   },
+  "やよいの青色申告 使い方": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 15.0
+  },
   "転職 分からない": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 15.5
+  },
+  "パソコン教室 口コミ": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 16.0
   },
   "副業 確定申告 ソフト": {
    "clicks": 0.0,
@@ -2293,6 +2395,12 @@
    "ctr": 0.0,
    "position": 27.25
   },
+  "青色申告 弥生": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 27.25
+  },
   "fammスクール": {
    "clicks": 0.0,
    "impressions": 4.0,
@@ -2304,6 +2412,12 @@
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 28.0
+  },
+  "開業届 メリット": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 29.25
   },
   "転職 チャット": {
    "clicks": 0.0,
@@ -2329,6 +2443,12 @@
    "ctr": 0.0,
    "position": 34.25
   },
+  "コーディング ai": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 36.0
+  },
   "テックゴー 評判": {
    "clicks": 0.0,
    "impressions": 4.0,
@@ -2340,6 +2460,12 @@
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 38.0
+  },
+  "webデザイナー 主婦": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 39.25
   },
   "転職エージェント neo": {
    "clicks": 0.0,
@@ -2358,6 +2484,12 @@
    "impressions": 4.0,
    "ctr": 0.0,
    "position": 42.75
+  },
+  "web制作 副業 初心者 案件": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 43.5
   },
   "キャリア相談 20代": {
    "clicks": 0.0,
@@ -2425,12 +2557,6 @@
    "ctr": 0.0,
    "position": 52.0
   },
-  "転職 無料相談": {
-   "clicks": 0.0,
-   "impressions": 4.0,
-   "ctr": 0.0,
-   "position": 53.75
-  },
   "無料ブログ 独自ドメイン メリット": {
    "clicks": 0.0,
    "impressions": 4.0,
@@ -2449,6 +2575,12 @@
    "ctr": 0.0,
    "position": 59.5
   },
+  "デイトラ 評判": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 60.0
+  },
   "コノハウイング": {
    "clicks": 0.0,
    "impressions": 4.0,
@@ -2462,6 +2594,12 @@
    "position": 63.5
   },
   "キャリア 相談 20代 悩み": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 63.75
+  },
+  "プログラミング 副業 稼げない": {
    "clicks": 0.0,
    "impressions": 4.0,
    "ctr": 0.0,
@@ -2521,6 +2659,12 @@
    "ctr": 0.0,
    "position": 86.25
   },
+  "デイトラ 料金": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 86.5
+  },
   "se 種類": {
    "clicks": 0.0,
    "impressions": 4.0,
@@ -2539,6 +2683,12 @@
    "ctr": 0.0,
    "position": 89.75
   },
+  "副業 年末調整": {
+   "clicks": 0.0,
+   "impressions": 4.0,
+   "ctr": 0.0,
+   "position": 98.0
+  },
   "itパスポート シラバス案": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -2551,11 +2701,23 @@
    "ctr": 0.0,
    "position": 4.67
   },
+  "エンジニア 英語 力": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 5.33
+  },
   "既卒向けの、lineで気軽にやり取りできる転職エージェントはありますか？": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 5.67
+  },
+  "35 歳 it 転職": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 6.0
   },
   "リスキリング 転職 しない": {
    "clicks": 0.0,
@@ -2599,19 +2761,13 @@
    "ctr": 0.0,
    "position": 7.0
   },
-  "転職エージェント lineでやり取り": {
+  "it 転職 女性": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 7.0
   },
   "セキュリティエンジニア ネットワークセキュリティ 40代": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 7.33
-  },
-  "教育訓練費等確認書": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -2665,23 +2821,17 @@
    "ctr": 0.0,
    "position": 9.0
   },
-  "特定一般教育訓練給付金 流れ": {
+  "smart合格講座": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 9.0
+   "position": 9.33
   },
   "教育訓練給付金支給申請書 電子申請": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 9.33
-  },
-  "webマーケティング企画 40代": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 9.67
   },
   "ファムデザイン 評判": {
    "clicks": 0.0,
@@ -2701,12 +2851,6 @@
    "ctr": 0.0,
    "position": 10.0
   },
-  "ハロートレーニング": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 10.0
-  },
   "支援金 主婦": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -2720,6 +2864,12 @@
    "position": 10.0
   },
   "教育訓練給付金支給申請書 ダウンロード": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 10.0
+  },
+  "確定申告 青色 白色": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -2755,6 +2905,12 @@
    "ctr": 0.0,
    "position": 10.33
   },
+  "確定申告 20万以下 住民税": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 10.33
+  },
   "it人材 キャリア": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -2773,6 +2929,12 @@
    "ctr": 0.0,
    "position": 12.33
   },
+  "教育訓練給付制度 申請": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 12.33
+  },
   "it 40代 ランキング": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -2786,6 +2948,12 @@
    "position": 12.67
   },
   "webデザイナー 学校": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 13.0
+  },
+  "弥生 青色申告 使い方": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -2851,11 +3019,17 @@
    "ctr": 0.0,
    "position": 18.0
   },
-  "パソコン教室 口コミ": {
+  "dmm webcamp 給付金": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 18.67
+   "position": 18.33
+  },
+  "文賢 料金": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 18.33
   },
   "ヒューマンアカデミー ai": {
    "clicks": 0.0,
@@ -2868,6 +3042,18 @@
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 19.0
+  },
+  "オンスクjp": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 19.0
+  },
+  "転職エージェント 連絡頻度": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 19.67
   },
   "転職相談無料": {
    "clicks": 0.0,
@@ -2935,6 +3121,12 @@
    "ctr": 0.0,
    "position": 22.67
   },
+  "振り込まれる時間 給付金": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 24.0
+  },
   "教育訓練給付金支給申請書": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -2959,13 +3151,19 @@
    "ctr": 0.0,
    "position": 26.67
   },
-  "キャリア コーチング 有料": {
+  "canva講座 オンライン": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 28.33
+   "position": 27.33
   },
-  "青色申告 弥生": {
+  "文賢 使えない": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 27.33
+  },
+  "キャリア コーチング 有料": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -2994,6 +3192,12 @@
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 31.67
+  },
+  "エンジニア 英語 できない": {
+   "clicks": 0.0,
+   "impressions": 3.0,
+   "ctr": 0.0,
+   "position": 32.33
   },
   "確定申告書 無料 ソフト": {
    "clicks": 0.0,
@@ -3067,13 +3271,13 @@
    "ctr": 0.0,
    "position": 38.33
   },
-  "webデザイナー 主婦": {
+  "エージェント面談 服装": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 40.67
+   "position": 41.33
   },
-  "エージェント面談 服装": {
+  "デイトラ web制作": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -3103,12 +3307,6 @@
    "ctr": 0.0,
    "position": 44.0
   },
-  "コーディング ai": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 45.33
-  },
   "itコンサル副業": {
    "clicks": 0.0,
    "impressions": 3.0,
@@ -3127,7 +3325,7 @@
    "ctr": 0.0,
    "position": 49.33
   },
-  "web制作 副業 初心者 案件": {
+  "教育 訓練 給付 金 申請 書 書き方": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
@@ -3144,12 +3342,6 @@
    "impressions": 3.0,
    "ctr": 0.0,
    "position": 53.0
-  },
-  "デイトラ 評判": {
-   "clicks": 0.0,
-   "impressions": 3.0,
-   "ctr": 0.0,
-   "position": 55.67
   },
   "副業 動画 編集": {
    "clicks": 0.0,
@@ -3229,11 +3421,11 @@
    "ctr": 0.0,
    "position": 69.33
   },
-  "mba 教育訓練給付金": {
+  "社内 se 楽 すぎ": {
    "clicks": 0.0,
    "impressions": 3.0,
    "ctr": 0.0,
-   "position": 72.67
+   "position": 70.67
   },
   "開業届副業": {
    "clicks": 0.0,
@@ -3319,6 +3511,12 @@
    "ctr": 0.0,
    "position": 96.33
   },
+  "教育訓練修了証明書とは": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 1.0
+  },
   "まだ振り込まれない": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3379,12 +3577,6 @@
    "ctr": 0.0,
    "position": 5.0
   },
-  "it 転職 女性": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 5.5
-  },
   "sql 本 おすすめ": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3392,6 +3584,18 @@
    "position": 5.5
   },
   "やよいの青色申告オンライン 確定申告 全手順": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 5.5
+  },
+  "ヒューマンアカデミー": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 5.5
+  },
+  "教育訓練経費等確認書(一般)": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3433,18 +3637,6 @@
    "ctr": 0.0,
    "position": 6.5
   },
-  "エンジニア 英語 力": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 7.0
-  },
-  "教育訓練修了証明書": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 7.0
-  },
   "教育訓練給付金受給資格者証 いつ 届く": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3457,7 +3649,19 @@
    "ctr": 0.0,
    "position": 7.5
   },
+  "やよい 青色申告 確定申告書 作成 方法": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 7.5
+  },
   "北海道の高卒にお勧めの転職エージェントは？": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 7.5
+  },
+  "弥生会計 青色": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3505,12 +3709,6 @@
    "ctr": 0.0,
    "position": 8.5
   },
-  "教育訓練給付制度 申請": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 8.5
-  },
   "教育訓練給付金 申請 必要書類": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3522,12 +3720,6 @@
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 8.5
-  },
-  "smart合格講座": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 9.0
   },
   "リスキリング 主婦": {
    "clicks": 0.0,
@@ -3547,13 +3739,13 @@
    "ctr": 0.0,
    "position": 9.0
   },
-  "教育訓練給付金 申請 書類": {
+  "高卒でも親身に対応してくれる転職エージェントを教えてください。": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
-   "position": 9.5
+   "position": 9.0
   },
-  "確定申告 青色 白色": {
+  "教育訓練給付金 申請 書類": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3595,19 +3787,7 @@
    "ctr": 0.0,
    "position": 10.5
   },
-  "確定申告 20万以下 住民税": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 10.5
-  },
   "react 勉強方法": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 11.0
-  },
-  "やよいの青色申告 福利厚生サービス": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3637,6 +3817,12 @@
    "ctr": 0.0,
    "position": 11.0
   },
+  "find me 料金": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 11.5
+  },
   "専門実践教育訓練給付金 手続き 流れ": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3655,7 +3841,19 @@
    "ctr": 0.0,
    "position": 13.0
   },
+  "教育訓練給付制度 電子申請 やり方": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 13.0
+  },
   "it 40代 一覧": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 14.0
+  },
+  "web編集 40代": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3685,11 +3883,17 @@
    "ctr": 0.0,
    "position": 14.5
   },
-  "文賢 料金": {
+  "確定申告 無申告": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 14.5
+  },
+  "studio us 期間": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 15.0
   },
   "教育給付金 申請": {
    "clicks": 0.0,
@@ -3721,6 +3925,12 @@
    "ctr": 0.0,
    "position": 16.5
   },
+  "確定申告 決算書": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 16.5
+  },
   "claude 個人契約": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3739,23 +3949,23 @@
    "ctr": 0.0,
    "position": 17.0
   },
-  "やよいの青色申告 使い方": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 17.5
-  },
   "dmm セミナー": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 18.0
   },
-  "dmm webcamp 給付金": {
+  "プログラミング 独学 仕事": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
-   "position": 18.5
+   "position": 18.0
+  },
+  "弥生会計 青色申告": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 18.0
   },
   "webデザイナー 職業訓練": {
    "clicks": 0.0,
@@ -3763,17 +3973,17 @@
    "ctr": 0.0,
    "position": 18.5
   },
+  "社内 ヘルプ デスク 楽": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 19.0
+  },
   "会計ソフト 初心者": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 19.5
-  },
-  "転職エージェント 連絡頻度": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 20.0
   },
   "ブログ 経費": {
    "clicks": 0.0,
@@ -3792,12 +4002,6 @@
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 22.5
-  },
-  "オンスクjp": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 23.0
   },
   "生成ai 副業": {
    "clicks": 0.0,
@@ -3853,12 +4057,6 @@
    "ctr": 0.0,
    "position": 25.5
   },
-  "エンジニア 英語力": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 25.5
-  },
   "30代 フリーランス": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3872,6 +4070,12 @@
    "position": 26.0
   },
   "プログラミングスクール 副業": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 26.0
+  },
+  "青色 申告 弥生": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -3931,6 +4135,12 @@
    "ctr": 0.0,
    "position": 28.0
   },
+  "やよいの青色申告 機能": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 28.5
+  },
   "+プログラミング +学び +方": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -3966,6 +4176,12 @@
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 29.5
+  },
+  "専門実践教育訓練給付金 法科大学院": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 30.0
   },
   "確定申告 わからない": {
    "clicks": 0.0,
@@ -4099,7 +4315,7 @@
    "ctr": 0.0,
    "position": 39.5
   },
-  "開業届 メリット": {
+  "副業 it": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -4201,6 +4417,12 @@
    "ctr": 0.0,
    "position": 48.5
   },
+  "リスキリング助成金 いつまで": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 48.5
+  },
   "一人親方 確定申告 ソフト": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -4220,12 +4442,6 @@
    "position": 49.5
   },
   "やよい の 青色 申告 使い方": {
-   "clicks": 0.0,
-   "impressions": 2.0,
-   "ctr": 0.0,
-   "position": 50.0
-  },
-  "デイトラ web制作": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -4327,11 +4543,23 @@
    "ctr": 0.0,
    "position": 60.0
   },
+  "動画編集 稼ぐ方法": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 60.0
+  },
   "canva副業": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 60.5
+  },
+  "確定申告 白色申告書": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 61.0
   },
   "sql 独学": {
    "clicks": 0.0,
@@ -4374,6 +4602,12 @@
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 63.0
+  },
+  "conoha ai canvas 使い方": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 63.5
   },
   "教育訓練給付金 講座検索": {
    "clicks": 0.0,
@@ -4471,6 +4705,12 @@
    "ctr": 0.0,
    "position": 86.0
   },
+  "claude code 料金 法人": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 86.5
+  },
   "キャリア相談 オンライン": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -4519,7 +4759,7 @@
    "ctr": 0.0,
    "position": 90.0
   },
-  "デイトラ 料金": {
+  "副業 20 万 超え たら": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
@@ -4549,6 +4789,12 @@
    "ctr": 0.0,
    "position": 95.0
   },
+  "副業 開業届": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 95.0
+  },
   "生成ai 資格 おすすめ": {
    "clicks": 0.0,
    "impressions": 2.0,
@@ -4561,17 +4807,29 @@
    "ctr": 0.0,
    "position": 95.5
   },
-  "副業 20万以下": {
+  "it コンサルタント 副業": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
-   "position": 96.5
+   "position": 97.0
   },
   "プログラミング教室 月謝 相場": {
    "clicks": 0.0,
    "impressions": 2.0,
    "ctr": 0.0,
    "position": 97.0
+  },
+  "リカレント教育 リスキリング 違い": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 98.0
+  },
+  "クロード 課金": {
+   "clicks": 0.0,
+   "impressions": 2.0,
+   "ctr": 0.0,
+   "position": 98.5
   },
   "intitle:プライバシーポリシー": {
    "clicks": 0.0,
@@ -4657,6 +4915,12 @@
    "ctr": 0.0,
    "position": 2.0
   },
+  "技能講習修了証明書発行事務局": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 2.0
+  },
   "案件獲得": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -4717,6 +4981,18 @@
    "ctr": 0.0,
    "position": 3.0
   },
+  "いつもらえる？": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 3.0
+  },
+  "ウェブコーチ 補助金": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 3.0
+  },
   "オンライン": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -4771,6 +5047,12 @@
    "ctr": 0.0,
    "position": 4.0
   },
+  "itハイクラス 転職": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 4.0
+  },
   "どこでもらえるの": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -4784,12 +5066,6 @@
    "position": 4.0
   },
   "ファムデザイン 口コミ": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 4.0
-  },
-  "リスキリング助成金 いつまで": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -4867,7 +5143,7 @@
    "ctr": 0.0,
    "position": 5.0
   },
-  "教育訓練経費等確認書(一般)": {
+  "教育訓練給付金(第101条の2の7第1号及び第2号関係)支給申請書 記入例": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -4957,12 +5233,6 @@
    "ctr": 0.0,
    "position": 6.0
   },
-  "教育訓練給付制度 電子申請 やり方": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 6.0
-  },
   "特定一般教育": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -4994,6 +5264,12 @@
    "position": 7.0
   },
   "webマーケティングスクール 教育訓練給付金": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 7.0
+  },
+  "いつ振り込み": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5059,7 +5335,7 @@
    "ctr": 0.0,
    "position": 8.0
   },
-  "やよい 青色申告 確定申告書 作成 方法": {
+  "typescript 7.1": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5077,7 +5353,7 @@
    "ctr": 0.0,
    "position": 8.0
   },
-  "ヒューマンアカデミー": {
+  "プログラミング 独学 就職": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5102,6 +5378,18 @@
    "position": 8.0
   },
   "日本のit業界で女性エンジニアが転職を考えるとき、どんな企業や職種が狙い目か教えてください。": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 8.0
+  },
+  "経費等確認書": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 8.0
+  },
+  "給付金 振り込み予定日": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5251,12 +5539,6 @@
    "ctr": 0.0,
    "position": 10.0
   },
-  "弥生 青色申告 使い方": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 10.0
-  },
   "教育訓練修了証明書 どこで もらえる": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -5371,6 +5653,12 @@
    "ctr": 0.0,
    "position": 11.0
   },
+  "webディレクター 40代": {
+   "clicks": 0.0,
+   "impressions": 1.0,
+   "ctr": 0.0,
+   "position": 11.0
+  },
   "wordpress 副業 稼げない": {
    "clicks": 0.0,
    "impressions": 1.0,
@@ -5455,7 +5743,7 @@
    "ctr": 0.0,
    "position": 11.0
   },
-  "確定申告 無申告": {
+  "確定申告 青色申告決算書": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5492,12 +5780,6 @@
    "position": 11.0
   },
   "転職相談窓口": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 11.0
-  },
-  "高卒でも親身に対応してくれる転職エージェントを教えてください。": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5546,12 +5828,6 @@
    "position": 12.0
   },
   "ai プログラム 自動生成 無料": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 13.0
-  },
-  "canva講座 オンライン": {
    "clicks": 0.0,
    "impressions": 1.0,
    "ctr": 0.0,
@@ -5724,282 +6000,6 @@
    "impressions": 1.0,
    "ctr": 0.0,
    "position": 17.0
-  },
-  "itパスポート 問題集 いらない": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "パソコン教室 教育訓練給付金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "パソコン関係の仕事 女性": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "リカレント リスキリング 違い": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "手順お願いします": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "支援金 専業主婦": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "生成ai研修 助成金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "資格取得 助成金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 17.0
-  },
-  "claude code 講習": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 18.0
-  },
-  "runteq 分割": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "sql 学習方法": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "プログラミング 未経験 副業": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "レンタルサーバー 必要ない": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "教育訓練給付金 申請書": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "無料 コーディング ai": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "白色申告 デメリット": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "職業訓練給付金 失業保険 併用": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 19.0
-  },
-  "conoha wing やめとけ": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "pmo 転職 プログラミングスクール 無駄": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "副業エンジニア 土日": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "専業主婦 給付金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "給付金 主婦": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "青色 白色 違い": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 20.0
-  },
-  "aiエンジニア 学校": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "dmm aiキャンプ": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "it派遣 40代": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "it留学": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "linux 独学": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "キャリアアドバイザー 面談 服装": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "キャリアコーチング 意味ない": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "開業会計ソフト": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 21.0
-  },
-  "claude法人プラン 料金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "dmm ai camp": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "エージェント 服装": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "エージェント 面談 私服": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "フィヨルドブートキャンプ 評判": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "振り込まれる時間 給付金": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "転職エージェント エンジニア 面接対策": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "転職エージェント 年齢制限": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "適職わからない": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 22.0
-  },
-  "エンジニア 2 年 目 スキル": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
-  },
-  "キカガク 長期コース": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
-  },
-  "ポートフォリオ wordpress": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
-  },
-  "リスキリング 比較": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
-  },
-  "リスキリング補助金 延長": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
-  },
-  "副業 会計ソフト": {
-   "clicks": 0.0,
-   "impressions": 1.0,
-   "ctr": 0.0,
-   "position": 23.0
   }
  }
 }
