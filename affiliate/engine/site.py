@@ -34,6 +34,20 @@ def _slugify(value: str, separator: str) -> str:
     return "h-" + hashlib.md5(value.encode()).hexdigest()[:8]
 
 
+INLINE_TOOL_RE = re.compile(r"<p>\{\{tool:([a-z0-9-]+)\}\}</p>")
+
+
+def insert_inline_tools(body_html: str) -> str:
+    """記事の {{tool:名前}} を、templates/inline/<名前>.html の計算ツールに置き換える（記事の中で使う小さなツール）。"""
+    def replace(m: re.Match) -> str:
+        path = TEMPLATES_DIR / "inline" / f"{m.group(1)}.html"
+        if not path.exists():
+            raise FileNotFoundError(f"記事の中のツールがありません: {path}")
+        return path.read_text(encoding="utf-8")
+
+    return INLINE_TOOL_RE.sub(replace, body_html)
+
+
 def render_markdown(body: str, programs: dict[str, dict],
                     link_targets: dict[str, tuple[str, str]] | None = None) -> tuple[str, str]:
     md = markdown.Markdown(
@@ -397,6 +411,7 @@ def build_site(cfg: Config, *, articles: list[Article] | None = None, out_dir: P
         else:
             body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), cfg.programs_by_id, target)
         body_html, toc = render_markdown(body, cfg.programs_by_id, link_targets)
+        body_html = insert_inline_tools(body_html)
         url = f"{base}/{a.url_path}"
         write(f"{a.url_path}index.html", env.get_template("article.html").render(
             **{**common, "og_image": cover_url(a)}, article=a, body=body_html, toc=toc, url=url, category=cat,
