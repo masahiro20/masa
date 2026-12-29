@@ -82,14 +82,6 @@ keywords:
   status: queued
   boost: 7.0
   source: google-suggest
-- keyword: 転職エージェント 面談 何聞かれる
-  intent: informational
-  category: career
-  program: career-it-agent
-  score: 54000.0
-  status: queued
-  boost: 1.5
-  source: google-suggest
 - keyword: 動画編集スクール 教育訓練給付金
   intent: commercial
   category: school
@@ -206,7 +198,7 @@ keywords:
   intent: commercial
   category: fukugyo
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -214,7 +206,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -222,7 +214,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: queued
   boost: 1.5
   source: google-suggest
@@ -230,7 +222,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -238,7 +230,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -246,7 +238,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -254,7 +246,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -262,7 +254,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -270,7 +262,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -278,7 +270,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
   source: google-suggest
@@ -286,7 +278,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 200.0
+  score: 40.0
   status: queued
   boost: 1.0
 - keyword: 教育訓練支援給付金 いつまで
@@ -996,6 +988,15 @@ keywords:
   score: 60000.0
   status: published
   slug: programming-school-choice-for-workers
+- keyword: 転職エージェント 面談 何聞かれる
+  intent: informational
+  category: career
+  program: career-it-agent
+  score: 54000.0
+  status: published
+  boost: 1.5
+  source: google-suggest
+  slug: tenshoku-agent-mendan-kikareru
 - keyword: プログラミング 独学 就職
   intent: informational
   category: career
@@ -2279,7 +2280,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2288,7 +2289,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2297,7 +2298,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2306,7 +2307,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2315,7 +2316,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2324,14 +2325,14 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 400.0
+  score: 80.0
   status: published
   slug: programming-nyumonsho-erabikata
 - keyword: 基本情報技術者 未経験 独学
   intent: informational
   category: learning
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2340,7 +2341,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -2349,7 +2350,7 @@ keywords:
   intent: informational
   category: career
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: published
   boost: 1.5
   source: google-suggest
@@ -3193,7 +3194,7 @@ keywords:
   intent: commercial
   category: learning
   program: learning-books
-  score: 600.0
+  score: 120.0
   status: rejected
   boost: 1.5
   source: google-suggest
@@ -3203,7 +3204,7 @@ keywords:
   intent: informational
   category: learning
   program: learning-books
-  score: 300.0
+  score: 60.0
   status: rejected
   boost: 1.5
   source: google-suggest
