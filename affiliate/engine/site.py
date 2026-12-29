@@ -18,7 +18,7 @@ from .articles import Article, load_articles
 from .blocks import expand_links, extract_faq, render_blocks
 from .config import PAGES_DIR, PUBLIC_DIR, STATIC_DIR, TEMPLATES_DIR, Config
 from .gsc import load_pages as gsc_pages
-from .links import expand_shortcodes, route_unlinked_ctas, with_early_cta
+from .links import expand_shortcodes, place_boxes_for_inline, route_unlinked_ctas, with_early_cta
 from .schools import SYSTEMS as SCHOOL_SYSTEMS, FIELDS as SCHOOL_FIELDS, FORMATS as SCHOOL_FORMATS, enrich as enrich_schools, load_schools, school_faq
 from .visuals import logo_png, logo_svg, save_cover, site_cover
 
@@ -410,6 +410,7 @@ def build_site(cfg: Config, *, articles: list[Article] | None = None, out_dir: P
             body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), tool_programs, tool_target)
         else:
             body = route_unlinked_ctas(with_early_cta(a.body, cfg.programs_by_id), cfg.programs_by_id, target)
+        body = place_boxes_for_inline(body, cfg.programs_by_id)
         body_html, toc = render_markdown(body, cfg.programs_by_id, link_targets)
         body_html = insert_inline_tools(body_html)
         url = f"{base}/{a.url_path}"

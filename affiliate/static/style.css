@@ -626,3 +626,8 @@ video.slide-media.ready { opacity: 1; }
 .inline-tool .tool-form fieldset { border-top: 0; padding: 10px 0; }
 .inline-tool .tool-form legend { padding-bottom: 2px; }
 .inline-tool .tool-form p, .inline-tool .tool-hint { margin: 6px 0 0; }
+
+/* 広告は ASP のコードのまま載せる（文言や画像を変えない）。見た目だけを整える */
+.cta-text a { display: inline-block; max-width: 100%; font-weight: 700; text-decoration: underline; font-size: 16px; padding: 8px 4px; }
+.cta-box[id] { scroll-margin-top: 24px; }
+.sc .cta-box { margin: 24px 0; }

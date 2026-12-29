@@ -8,7 +8,7 @@
     <p class="tool-hero-kicker">無料ツール</p>
     <h1>{{ tool.title }}</h1>
     <p class="tool-hero-intro">3つの質問に答えると、あなたが使える給付金・補助金と、対象のスクールだけが残ります。各スクールの公式ページで「対象」と確かめたものだけを載せています。</p>
-    <p class="tool-hero-meta">掲載 {{ tool.schools|length }}校・最終確認 <time datetime="{{ tool.updated }}">{{ tool.updated | replace('-', '.') }}</time>・<span class="pr-tag">PR</span>一部に広告を含みます・<a href="#criteria">載せる基準</a></p>
+    <p class="tool-hero-meta">掲載 {{ tool.schools|length }}校・最終確認 <time datetime="{{ tool.updated }}">{{ tool.updated | replace('-', '.') }}</time>・<a href="#criteria">載せる基準</a></p>
   </header>
 
   <form class="quiz" id="filter" onsubmit="return false" aria-label="スクールを絞り込む">
@@ -73,11 +73,7 @@
         </ul>
         <p class="theme-more"><a href="{{ url }}{{ sc.id }}/">{{ sc.short }}の給付金・補助金をくわしく見る →</a></p>
       </details>
-      <div class="school-cta">{% if sc.ad %}
-        <span class="cta-label">PR</span><a class="cta-button" href="{{ sc.ad.url }}" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank">{{ sc.ad.cta }}</a>{% if sc.ad.pixel %}<img class="aff-pixel" src="{{ sc.ad.pixel }}" width="1" height="1" alt="">{% endif %}
-      {% else %}
-        <a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">公式サイトで講座を見る</a>
-      {% endif %}</div>
+      <div class="school-cta"><a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">公式サイトで講座を見る</a></div>
     </article>
   {% endfor %}
   </div>
@@ -123,7 +119,7 @@
       <li>スクールの<strong>公式ページ</strong>に「教育訓練給付金の対象」または「経済産業省のリスキリングを通じたキャリアアップ支援事業の対象」と書かれているものだけを載せています。口コミサイトや比較サイトの情報は使っていません。</li>
       <li>各制度に、記載を確かめた公式ページと確認日を付けています（「対象の講座と条件を見る」から確認できます）。確認から120日を過ぎたものは「再確認中」と表示します。</li>
       <li>対象かどうかは講座ごとに決まります。同じスクールでも、対象でないコースがあります。</li>
-      <li>「PR」と書かれたボタンは広告で、申込があると当サイトに報酬が入ります。一覧の並び順は、受講料を入れたときは戻る額の目安が大きい順、入れないときは使える制度の数と名前の順で、報酬とは関係ありません。</li>
+      <li>この一覧に広告はありません。スクールごとのページには「PR」と書かれた広告が載っていることがあり、申込があると当サイトに報酬が入ります。一覧の並び順は、受講料を入れたときは戻る額の目安が大きい順、入れないときは使える制度の数と名前の順で、報酬とは関係ありません。</li>
       <li>載せてほしいスクールや、情報の誤りに気づいたときは、<a href="{{ base_url }}/contact/">お問い合わせページ</a>からご連絡ください。</li>
     </ul>
   </section>

@@ -45,7 +45,7 @@ python -m engine ideas --n 20        # Search Console に出ている質問と�
 python -m engine rewrite-next --n 2  # 次に書き直す記事（伸ばしどころを優先）
 python -m engine gsc-import <ZIP/CSV>       # Search Console のエクスポートを取り込む（ページ・クエリ・日付）
 python -m engine add-keywords <json>        # テーマを在庫に足す
-python -m engine set-ad <案件ID> <広告コード> [--keep-text]  # もしもの広告コードを programs.yaml に反映
+python -m engine set-ad <案件ID> <広告コード>  # もしも・A8 の広告コード（全文）を programs.yaml に反映。文言・画像は変えない
 python -m engine post-x --dry-run --slugs …  # X投稿の文面確認（X自動投稿は中止。キー未登録なので動かない）
 ```
 
@@ -165,3 +165,10 @@ python -m engine post-x --dry-run --slugs …  # X投稿の文面確認（X自�
 - 広告の行き先を確かめるときは、広告のリンクを押さない（クリックとして数えられる）。バナー画像や公式サイトのURLで確かめる。
 - X の自動投稿は中止（運営者の判断。仕組みはキー未登録で眠っている）。
 - コミットメッセージに Claude のモデル名を書かない。
+
+## 広告コードの決まり（2026-12-29）
+
+もしも（利用規約 第30条）も A8.net（禁止事項「広告素材の改変」）も、広告の文言や素材を許可なく変えることを禁じている。
+- 広告は、公式のバナーか、管理画面のコードにある文言のままのテキストだけを出す（engine/links.py の official_only / official_code）。
+- 記事の {{aff:案件ID|文言}} は広告リンクにはならず、同じページの広告の枠への移動になる。自分で付けた文言を広告リンクにしない。
+- 楽天の技術書（learning-books）は、元の文言が分からないため止めている。コードの全文が届いたら set-ad で入れ直す。

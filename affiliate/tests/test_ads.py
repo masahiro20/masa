@@ -1,5 +1,5 @@
-from engine.ads import guess_asp, parse_ad_code, parse_banner, update_program
-from engine.links import expand_shortcodes
+from engine.ads import guess_asp, parse_ad_code, parse_ad_text, parse_banner, update_program
+from engine.links import expand_shortcodes, official_only
 
 A8_CODE = """<a href="https://px.a8.net/svt/ejp?a8mat=ABC123+DEF" rel="nofollow">テキスト</a>
 <img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=ABC123+DEF" alt="">"""
@@ -55,12 +55,21 @@ def test_update_program_only_touches_target_block():
     assert again.count("pixel:") == 1 and 'url: "https://px.a8.net/y"' in again
 
 
-def test_pixel_is_rendered_next_to_link():
+def test_text_ad_keeps_official_wording_and_pixel():
     programs = {"p": {"id": "p", "name": "案件", "url": "https://px.a8.net/x", "pixel": "https://www13.a8.net/0.gif?a8mat=x",
-                      "cta": "公式サイト"}}
+                      "ad_text": "公式の文言【PR】", "cta": "自分で付けた文言"}}
     box = expand_shortcodes("{{aff:p}}", programs)
-    assert 'class="cta-button"' in box and 'class="aff-pixel" src="https://www13.a8.net/0.gif?a8mat=x"' in box
-    assert 'rel="sponsored noopener"' in expand_shortcodes("{{aff:p|詳細}}", programs)
+    assert '<a href="https://px.a8.net/x" rel="nofollow">公式の文言【PR】</a>' in box and "自分で付けた文言" not in box
+    assert 'class="aff-pixel" src="https://www13.a8.net/0.gif?a8mat=x"' in box
+    assert parse_ad_text(A8_CODE) == "テキスト" and parse_ad_text(BANNER_CODE) == ""
+
+
+def test_official_only_drops_text_ads_without_official_wording():
+    text = {"id": "t", "name": "T", "url": "https://t.example/a", "pixel": "x"}
+    assert official_only(text)["url"] == "" and text["url"]  # 元の設定は変えない
+    assert official_only({**text, "ad_text": "公式"})["url"] == "https://t.example/a"
+    both = official_only({**text, "banner": "https://img.example/b.png", "banner_url": "https://t.example/b", "banner_pixel": "bp"})
+    assert (both["url"], both["pixel"]) == ("https://t.example/b", "bp") and "banner_url" not in both
 
 
 BANNER_CODE = (
@@ -83,21 +92,6 @@ def test_banner_code_is_parsed_and_rendered_as_image():
     assert 'class="cta-banner"' in box and 'width="300" height="250"' in box and "aff-pixel" in box
     assert "cta-button" not in box
     assert expand_shortcodes("{{aff:s|公式サイト}}", programs) == "公式サイト"
-
-
-def test_banner_shown_only_for_first_cta_when_text_ad_exists():
-    programs = {"c": {"id": "c", "name": "相談", "url": "https://t.example/text", "pixel": "https://t.example/px",
-                      "banner_url": "https://t.example/banner", "banner_pixel": "https://t.example/bpx",
-                      "banner": "https://img.example/b.jpg", "banner_width": 600, "banner_height": 500,
-                      "cta": "無料で相談する"}}
-    out = expand_shortcodes("{{aff:c}}\n本文\n{{aff:c}}", programs)
-    first, second = out.split("本文")
-    assert 'class="cta-banner"' in first and "https://t.example/banner" in first and "bpx" in first
-    # バナーの下にテキスト広告のボタンも添える（画像が出ない環境でも押せるように）
-    assert 'class="cta-button"' in first and 'href="https://t.example/text"' in first and "無料で相談する" in first
-    assert 'class="cta-button"' in second and "https://t.example/text" in second and "cta-banner" not in second
-    # テキスト広告があるので文中リンクはテキスト広告のURLになる
-    assert 'href="https://t.example/text"' in expand_shortcodes("{{aff:c|相談する}}", programs)
 
 
 def test_banner_only_program_is_not_repeated_in_the_middle():

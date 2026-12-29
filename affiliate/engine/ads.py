@@ -63,6 +63,14 @@ def parse_banner(code: str) -> dict:
     return {}
 
 
+def parse_ad_text(code: str) -> str:
+    """テキスト広告のコードから、リンクの文言をそのまま取り出す（ASP の決まりで1文字も変えられない）。"""
+    m = re.search(r"<a\b[^>]*>(.*?)</a>", code, re.S | re.I)
+    if not m or "<img" in m.group(1).lower():
+        return ""
+    return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+
+
 def guess_asp(url: str) -> str:
     for marker, name in (("a8.net", "a8"), ("moshimo.com", "moshimo"), ("afi-b.com", "afb"),
                          ("valuecommerce", "valuecommerce"), ("accesstrade", "accesstrade")):
@@ -103,6 +111,11 @@ def cmd_set_ad(cfg, args) -> int:
         return 1
     path = CONFIG_DIR / "programs.yaml"
     banner = parse_banner(code)
+    ad_text = parse_ad_text(code)
+    if not banner and not ad_text:
+        # URL だけでは元の文言が分からず、自分で付けた文言は ASP の規約違反になる
+        print("テキスト広告は、文言が入った <a …>文言</a> のコード全体が必要です（URL だけでは登録できません）")
+        return 1
     if args.keep_text:
         if not banner:
             print("--keep-text はバナー広告のコードにだけ使えます")
@@ -113,6 +126,7 @@ def cmd_set_ad(cfg, args) -> int:
     else:
         fields = {"asp": args.asp or guess_asp(url), "url": url, "pixel": pixel,
                   # バナー広告はコードどおり画像で表示する（テキストリンクに作り替えない）
+                  "ad_text": ad_text,
                   "banner": banner.get("src", ""), "banner_width": banner.get("width", 0),
                   "banner_height": banner.get("height", 0)}
     if args.name:

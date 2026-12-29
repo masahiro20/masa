@@ -21,7 +21,7 @@ def test_validate_catches_missing_source_and_hold(cfg):
 
 
 def test_enrich_marks_ads_and_stale_entries():
-    programs = {"p-live": {"url": "https://example.com/a", "pixel": "https://example.com/p", "cta": "見る"},
+    programs = {"p-live": {"name": "案件", "ad_text": "公式の文言", "url": "https://example.com/a", "pixel": "https://example.com/p", "cta": "見る"},
                 "p-hold": {"url": "https://example.com/b", "hold": True}}
     schools = [
         {"id": "a", "name": "A", "official": "https://a.example", "program": "p-live", "fields": ["ai"], "format": ["online"],
@@ -34,7 +34,7 @@ def test_enrich_marks_ads_and_stale_entries():
     assert [s["id"] for s in out] == ["b", "a"]  # 制度の多い順。広告の有無では並べない
     a = next(s for s in out if s["id"] == "a")
     b = next(s for s in out if s["id"] == "b")
-    assert a["ad"]["url"] == "https://example.com/a" and b["ad"] is None  # 保管のみの案件は広告にしない
+    assert 'href="https://example.com/a"' in a["ad"]["html"] and ">公式の文言</a>" in a["ad"]["html"] and b["ad"] is None  # 保管のみの案件は広告にしない
     assert a["subsidies"][0]["stale"] and not b["subsidies"][0]["stale"]
     assert a["field_names"] == ["AI・生成AI"] and a["format_names"] == ["オンライン"]
 

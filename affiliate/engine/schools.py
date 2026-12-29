@@ -10,6 +10,7 @@ from datetime import date
 from pathlib import Path
 
 from .config import CONFIG_DIR, load_yaml
+from .links import official_code
 
 SCHOOLS_FILE = CONFIG_DIR / "schools.yaml"
 
@@ -91,7 +92,7 @@ def enrich(schools: list[dict], programs: dict[str, dict], today: date | None = 
             subs.append({**sub, "info": SYSTEMS[sub["system"]], "stale": (today - checked).days > STALE_DAYS})
         ad = None
         if _live(program):
-            ad = {"url": program["url"], "pixel": program.get("pixel") or "", "cta": s.get("cta") or program.get("cta") or "公式サイトで詳しく見る"}
+            ad = {"name": program["name"], "html": official_code(program)}  # ASP のコードのまま出す
         out.append({
             **s,
             "short": s.get("short") or s["name"],

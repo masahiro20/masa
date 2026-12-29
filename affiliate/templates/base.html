@@ -30,7 +30,7 @@
 {% if site.ga4_measurement_id %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4_measurement_id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.ga4_measurement_id }}');
-document.addEventListener('click',function(e){var a=e.target.closest('a[rel~="sponsored"]');if(a){gtag('event','affiliate_click',{link_url:a.href,page_path:location.pathname});}});</script>
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="af.moshimo.com/af/c/click"],a[href*="px.a8.net/"]');if(a){gtag('event','affiliate_click',{link_url:a.href,page_path:location.pathname});}});</script>
 {% endif %}
 </head>
 <body>

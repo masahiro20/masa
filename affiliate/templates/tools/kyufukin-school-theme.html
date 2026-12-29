@@ -7,7 +7,7 @@
     <p class="tool-hero-kicker">給付金・補助金が使えるスクール</p>
     <h1>{{ theme.title }}</h1>
     <p class="tool-hero-intro">{{ theme.intro }}各スクールのページで、対象の講座・条件・戻る額の目安を確かめられます。</p>
-    <p class="tool-hero-meta">{% if members | selectattr("ad") | list %}<span class="pr-tag">PR</span>一部に広告を含みます・{% endif %}<a href="{{ list_url }}#criteria">載せる基準</a></p>
+    <p class="tool-hero-meta"><a href="{{ list_url }}#criteria">載せる基準</a></p>
   </header>
   <div class="school-list">{% for sc in members %}
     <article class="school-card">
@@ -18,7 +18,7 @@
       <p class="school-badges">{% for sub in sc.subsidies %}{{ badge(sub) }}{% endfor %}</p>
       {% if sc.summary %}<p class="school-summary">{{ sc.summary }}</p>{% endif %}
       <p class="theme-more"><a href="{{ list_url }}{{ sc.id }}/">{{ sc.short }}の対象講座と条件を見る →</a></p>
-      <div class="school-cta">{% if sc.ad %}<span class="cta-label">PR</span><a class="cta-button" href="{{ sc.ad.url }}" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank">{{ sc.ad.cta }}</a>{% if sc.ad.pixel %}<img class="aff-pixel" src="{{ sc.ad.pixel }}" width="1" height="1" alt="">{% endif %}{% else %}<a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">公式サイトで講座を見る</a>{% endif %}</div>
+      <div class="school-cta"><a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">公式サイトで講座を見る</a></div>
     </article>{% endfor %}
   </div>
   <section class="tool-section">

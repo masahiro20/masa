@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% macro badge(sub) %}<span class="sys-badge sys-{{ sub.system }}">{{ sub.info.short }}</span>{% endmacro %}
-{% macro cta(sc) %}{% if sc.ad %}<span class="cta-label">PR</span><a class="cta-button" href="{{ sc.ad.url }}" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank">{{ sc.ad.cta }}</a>{% if sc.ad.pixel %}<img class="aff-pixel" src="{{ sc.ad.pixel }}" width="1" height="1" alt="">{% endif %}{% else %}<a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">{{ sc.short }}の公式サイトで講座を見る</a>{% endif %}{% endmacro %}
+{% macro cta(sc) %}<a class="school-official" href="{{ sc.official }}" target="_blank" rel="noopener">{{ sc.short }}の公式サイトで講座を見る</a>{% endmacro %}
 {% block content %}
 <div class="wrap sc sc-detail">
   <nav class="breadcrumb" aria-label="パンくずリスト"><a href="{{ base_url }}/">ホーム</a><span>/</span><a href="{{ list_url }}">給付金・補助金が使えるITスクール一覧</a><span>/</span>{{ sc.short }}</nav>
@@ -31,7 +31,7 @@
     <p class="tool-hint">条件をすべて満たした場合の目安です（専門実践は1年分、リスキリング補助金は税抜の受講料で計算）。</p>
   </section>
 
-  <div class="detail-cta">{{ cta(sc) }}</div>
+  {% if sc.ad %}<div class="cta-box"><span class="cta-label">PR</span><p class="cta-name">{{ sc.ad.name }}</p>{{ sc.ad.html | safe }}</div>{% else %}<div class="detail-cta">{{ cta(sc) }}</div>{% endif %}
 
   <section class="tool-section">
     <h2 class="section-title"><span>対象の講座と条件（公式ページより）</span></h2>

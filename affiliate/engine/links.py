@@ -69,35 +69,88 @@ def find_shortcodes(body: str) -> list[str]:
     return [m.group(1) for m in SHORTCODE_RE.finditer(body)]
 
 
-def _anchor(url: str, text: str, pixel: str = "") -> str:
-    # pixel は ASP の広告コードに含まれる 1×1 の表示回数計測用画像。規約上、リンクと一緒に残す
-    tracker = (
-        f'<img class="aff-pixel" src="{html.escape(pixel, quote=True)}" width="1" height="1" alt="">'
-        if pixel else ""
-    )
-    return (
-        f'<a href="{html.escape(url, quote=True)}" rel="sponsored noopener" '
-        f'referrerpolicy="no-referrer-when-downgrade" target="_blank">{html.escape(text)}</a>{tracker}'
-    )
+def official_only(program: dict) -> dict:
+    """ASP が発行したコードのまま載せられる広告だけを残す。
+
+    もしも（利用規約 第30条）も A8.net（禁止事項「広告素材の改変」）も、テキスト広告の文言を許可なく変えることを禁じている。
+    2026-12-29 に、文言を変えたテキスト広告をすべてやめ、次の2つだけを使うことにした。
+    - バナー（banner）… 画像とリンクをそのまま使う。
+    - テキスト（ad_text）… 管理画面のコードに書かれている文言を、1文字も変えずに programs.yaml の ad_text に入れた案件だけ。
+    どちらも無い案件は、提携前と同じ扱い（url を空）にする。
+    """
+    p = dict(program)
+    if (p.get("banner") or "").strip():
+        if (p.get("banner_url") or "").strip():
+            p["url"], p["pixel"] = p["banner_url"], p.get("banner_pixel") or ""
+        p.pop("banner_url", None)
+        p.pop("banner_pixel", None)
+        p.pop("ad_text", None)
+    elif not (p.get("ad_text") or "").strip():
+        p["url"], p["pixel"] = "", ""
+    return p
+
+
+def official_code(program: dict) -> str:
+    """ASP の広告コードを、発行されたときの形で書き出す（属性や文言を足したり変えたりしない）。"""
+    url = html.escape(program["url"], quote=True)
+    moshimo = "moshimo.com" in program["url"]
+    attrs = ' rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc' if moshimo else ' rel="nofollow"'
+    banner = (program.get("banner") or "").strip()
+    if banner:
+        w, h = int(program.get("banner_width") or 0), int(program.get("banner_height") or 0)
+        size = f' width="{w}" height="{h}"' if w and h else ""
+        extra = ' style="border:none;"' if moshimo else ' border="0"'
+        inner = f'<img src="{html.escape(banner, quote=True)}"{size} alt=""{extra}>'
+    else:
+        inner = html.escape(program["ad_text"])
+    pixel = (program.get("pixel") or "").strip()
+    tracker = (f'<img class="aff-pixel" src="{html.escape(pixel, quote=True)}" width="1" height="1" alt="">' if pixel else "")
+    kind = "cta-banner" if banner else "cta-text"
+    return f'<span class="{kind}"><a href="{url}"{attrs}>{inner}</a></span>{tracker}'
+
+
+# 1つの記事に出す広告の枠の上限（文中で触れた案件のために枠を足すときに使う）
+MAX_BOXES = 3
+_BLOCK_START = re.compile(r"^(?:[-*|>#:]|\d+\.\s|<|\s)")
+
+
+def place_boxes_for_inline(body: str, programs: dict[str, dict]) -> str:
+    """文中リンク（{{aff:ID|文言}}）で触れた案件の公式の広告を、その段落のすぐ下に置く。
+
+    文言を変えた広告リンクは使えないので、文中の言葉は同じページの広告の枠への移動にする（expand_shortcodes）。
+    枠がまだ無い案件だけ、段落の下に1つ足す。表・箇条書き・図解ブロックの中には足さない。
+    """
+    boxes = {m.group(1) for m in SHORTCODE_RE.finditer(body) if not m.group(2)}
+    count = len({b for b in boxes if (programs.get(b, {}).get("url") or "").strip()})
+    out, in_block = [], False
+    for line in body.split("\n"):
+        out.append(line)
+        if line.startswith(":::"):
+            in_block = line.strip() != ":::"
+            continue
+        if in_block or not line.strip() or _BLOCK_START.match(line):
+            continue
+        for m in SHORTCODE_RE.finditer(line):
+            pid = m.group(1)
+            if m.group(2) and pid not in boxes and count < MAX_BOXES and (programs.get(pid, {}).get("url") or "").strip():
+                boxes.add(pid)
+                count += 1
+                out += ["", "{{aff:%s}}" % pid, ""]
+    return "\n".join(out)
 
 
 def expand_shortcodes(body: str, programs: dict[str, dict]) -> str:
-    """Markdown 変換前に呼ぶ。未知のIDや未提携（url空）の案件はリンクなしで表示する。
+    """Markdown 変換前に呼ぶ。{{aff:ID}} は公式の広告コードの枠、{{aff:ID|文言}} は同じページの枠への移動にする。
 
-    案件の広告は2通りある。
-    - テキスト広告（url / pixel）… 文中リンクとCTAボタンに使う。
-    - バナー広告（banner / banner_width / banner_height）… CTAボックスに画像のまま表示する（コードは作り替えない）。
-      バナーに専用のリンク（banner_url / banner_pixel）がある案件は、バナーを記事内の最初のCTAだけに出し、
-      2回目以降はテキスト広告のボタンにする（広告だらけに見せない）。
-      バナーしかない案件は、文中リンクを文字だけにし、CTAはバナーで表示する（同じ記事で3回以上あるときは最初と最後だけ）。
+    - 枠 … official_code をそのまま出す。同じ記事に3回以上あるときは、最初と最後だけ。
+    - 文中の文言 … その案件の枠がページにあれば枠へ移動するリンク。無ければ、提携前の案件は fallback_path のページへ、
+      それも無ければただの文字。
     """
-
-    shown_banner: set[str] = set()
-    cta_total: dict[str, int] = {}
+    total: dict[str, int] = {}
     for mm in SHORTCODE_RE.finditer(body):
         if not mm.group(2):
-            cta_total[mm.group(1)] = cta_total.get(mm.group(1), 0) + 1
-    cta_seen: dict[str, int] = {}
+            total[mm.group(1)] = total.get(mm.group(1), 0) + 1
+    seen: dict[str, int] = {}
 
     def replace(m: re.Match) -> str:
         pid, label = m.group(1), m.group(2)
@@ -105,54 +158,22 @@ def expand_shortcodes(body: str, programs: dict[str, dict]) -> str:
         if program is None:
             return html.escape(label or "")
         url = (program.get("url") or "").strip()
-        pixel = (program.get("pixel") or "").strip()
-        banner = (program.get("banner") or "").strip()
-        banner_url = (program.get("banner_url") or "").strip()
-        has_text_ad = bool(url) and (not banner or bool(banner_url))
-        if label:  # 文中リンク
-            if has_text_ad:
-                return _anchor(url, label, pixel)
-            # 提携前・掲載終了の案件は、文言だけが残って押せなくなるので、代わりのサイト内ページへつなぐ
+        if label:
+            if url and total.get(pid):
+                return f'<a class="to-ad" href="#ad-{pid}">{html.escape(label)}</a>'
             fallback = (program.get("fallback_path") or "").strip()
             if fallback and not url:
                 return f'<a class="internal-link" href="{html.escape(fallback, quote=True)}">{html.escape(label)}</a>'
             return html.escape(label)
+        seen[pid] = seen.get(pid, 0) + 1
+        if total[pid] > 2 and 1 < seen[pid] < total[pid]:
+            return ""
         name = html.escape(program["name"])
-        cta_seen[pid] = cta_seen.get(pid, 0) + 1
-        if banner and not banner_url and cta_total.get(pid, 0) > 2 and 1 < cta_seen[pid] < cta_total[pid]:
-            return ""  # バナーしかない案件は、同じ画像を何度も並べない（最初と最後だけ）
-        use_banner = bool(banner) and (banner_url or url) and not (banner_url and pid in shown_banner)
-        if use_banner:
-            shown_banner.add(pid)
-            b_url = banner_url or url
-            b_pixel = (program.get("banner_pixel") or "").strip() if banner_url else pixel
-            w, h = int(program.get("banner_width") or 0), int(program.get("banner_height") or 0)
-            size = f' width="{w}" height="{h}"' if w and h else ""
-            tracker = (f'<img class="aff-pixel" src="{html.escape(b_pixel, quote=True)}" width="1" height="1" alt="">'
-                       if b_pixel else "")
-            # バナーだけだと、画像が読み込まれない環境（広告ブロックなど）で押せる所が無くなり、
-            # 画像を広告と見て読み飛ばす人も多い。テキスト広告があればボタンも下に添える
-            under = ""
-            if banner_url and url:
-                under = _anchor(url, program.get("cta") or "公式サイトを見る", pixel).replace(
-                    "<a ", '<a class="cta-button" ', 1)
-            return (
-                f'\n\n<div class="cta-box"><span class="cta-label">PR</span><p class="cta-name">{name}</p>'
-                f'<a class="cta-banner" href="{html.escape(b_url, quote=True)}" rel="sponsored noopener" '
-                f'referrerpolicy="no-referrer-when-downgrade" target="_blank">'
-                f'<img src="{html.escape(banner, quote=True)}"{size} alt="{name}" loading="lazy" decoding="async"></a>'
-                f'{tracker}{under}</div>\n\n'
-            )
-        cta = program.get("cta") or "公式サイトを見る"
-        button = (
-            _anchor(url, cta, pixel).replace("<a ", '<a class="cta-button" ', 1)
-            if url
-            else f'<span class="cta-button is-disabled">{html.escape(cta)}</span>'
-        )
+        ad = (official_code(program) if url
+              else f'<span class="cta-button is-disabled">{html.escape(program.get("cta") or "公式サイトを見る")}</span>')
+        anchor = f' id="ad-{pid}"' if url and seen[pid] == 1 else ""
         # 前後を空行で囲み、Markdown の段落と混ざらない HTML ブロックにする
-        return (
-            f'\n\n<div class="cta-box"><span class="cta-label">PR</span>'
-            f'<p class="cta-name">{name}</p>{button}</div>\n\n'
-        )
+        return (f'\n\n<div class="cta-box"{anchor}><span class="cta-label">PR</span>'
+                f'<p class="cta-name">{name}</p>{ad}</div>\n\n')
 
     return SHORTCODE_RE.sub(replace, body)
