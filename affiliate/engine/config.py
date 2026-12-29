@@ -41,7 +41,8 @@ class Config:
 
     @property
     def programs_by_id(self) -> dict[str, dict]:
-        return {p["id"]: p for p in self.programs}
+        from .links import official_only  # 循環 import を避けるため、ここで読む
+        return {p["id"]: official_only(p) for p in self.programs}
 
     @property
     def category_names(self) -> dict[str, str]:
