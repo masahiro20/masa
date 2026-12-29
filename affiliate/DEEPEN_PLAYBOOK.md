@@ -11,7 +11,7 @@
 | kyufukin-daigakuin-jouken | 対象148講座の分野別一覧 | 2026-12-29 |
 | kyufukin-2kaime-jouken | いつから使えるかの計算ツール | 2026-12-29 |
 | kyoiku-kunren-kyufukin-shinsei-nagare | 書類・場面別の案内表（中心の記事） | 2026-12-29 |
-| kyufukin-jukyu-shikaku-kakuninhyo | 公式様式の欄ごとの記入例 | |
+| kyufukin-jukyu-shikaku-kakuninhyo | 公式様式の欄ごとの記入例 | 2026-12-29 |
 | kyufukin-shikyu-shinseisho-kakikata | 公式様式の欄ごとの記入例（一般・特定一般・専門実践の違い） | |
 | kyufukin-denshi-shinsei-yarikata | e-Gov の手順と、郵送が要る書類の一覧 | |
 | tenshoku-agent-line-henshin | 場面別のそのまま使える返信文 | |
