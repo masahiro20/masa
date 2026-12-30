@@ -324,3 +324,6 @@
 {"ts": "2026-12-28T14:58:14+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["専門実践教育訓練給付金 追加給付 いつ"], "errors": ["既存記事 kyufukin-tsuika-kyufu-kigen と検索意図が重複"]}
 {"ts": "2026-12-28T21:49:41+00:00", "source": "routine", "published": ["kyoiku-kunren-shien-kyufukin-itsumade"], "refreshed": [], "rejected": [], "errors": []}
 {"ts": "2026-12-29T21:49:57+00:00", "source": "routine", "published": ["tenshoku-agent-mendan-kikareru"], "refreshed": [], "rejected": [], "errors": []}
+{"ts": "2026-12-30T21:48:23+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["教育訓練支援給付金 いくらもらえる"], "errors": ["既存記事kyoiku-kunren-shien-kyufukin-itsumadeと検索意図が重複（金額の節・FAQで回答済み）"]}
+{"ts": "2026-12-30T21:48:38+00:00", "source": "routine", "published": [], "refreshed": [], "rejected": ["教育訓練支援給付金 アルバイト"], "errors": ["既存記事kyoiku-kunren-shien-kyufukin-itsumadeと検索意図が重複（受講中の就労はハローワーク確認と案内済み）"]}
+{"ts": "2026-12-30T21:50:54+00:00", "source": "routine", "published": ["kyufukin-fuyou"], "refreshed": [], "rejected": [], "errors": []}
