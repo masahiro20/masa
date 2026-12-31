@@ -13,7 +13,7 @@
 | kyoiku-kunren-kyufukin-shinsei-nagare | 書類・場面別の案内表（中心の記事） | 2026-12-29 |
 | kyufukin-jukyu-shikaku-kakuninhyo | 公式様式の欄ごとの記入例 | 2026-12-29 |
 | kyufukin-shikyu-shinseisho-kakikata | 公式様式の欄ごとの記入例（一般・特定一般・専門実践の違い） | 2026-12-30 |
-| kyufukin-denshi-shinsei-yarikata | e-Gov の手順と、郵送が要る書類の一覧 | |
+| kyufukin-denshi-shinsei-yarikata | e-Gov の手順と、郵送が要る書類の一覧 | 2026-12-31 |
 | tenshoku-agent-line-henshin | 場面別のそのまま使える返信文 | |
 | kyufukin-jukyu-shikakushasho-itsu | 見本の項目の読み方、届かないときの連絡文 | |
 | kyufukin-furikomi-itsu | 申請日から入金までの日程表（種類別） | |
