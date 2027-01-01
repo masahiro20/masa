@@ -2,14 +2,6 @@
 # status: queued（未着手） / published（公開済み） / rejected（品質基準を満たせず見送り）
 # intent: transactional（申込直前） / commercial（比較検討） / informational（情報収集）
 keywords:
-- keyword: 教育訓練給付金 会社負担
-  intent: informational
-  category: school
-  program: school-kredo
-  score: 400000.0
-  status: queued
-  boost: 8.0
-  source: google-suggest
 - keyword: 教育訓練給付金 延長 申請
   intent: informational
   category: school
@@ -258,6 +250,15 @@ keywords:
   boost: 12.0
   source: google-suggest
   slug: kyoiku-kunren-shien-kyufukin-itsumade
+- keyword: 教育訓練給付金 会社負担
+  intent: informational
+  category: school
+  program: school-kredo
+  score: 400000.0
+  status: published
+  boost: 8.0
+  source: google-suggest
+  slug: kyufukin-kaisha-futan
 - keyword: 専門実践教育訓練給付金 受講証明書
   intent: informational
   category: school
