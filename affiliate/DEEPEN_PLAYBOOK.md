@@ -15,7 +15,7 @@
 | kyufukin-shikyu-shinseisho-kakikata | 公式様式の欄ごとの記入例（一般・特定一般・専門実践の違い） | 2026-12-30 |
 | kyufukin-denshi-shinsei-yarikata | e-Gov の手順と、郵送が要る書類の一覧 | 2026-12-31 |
 | tenshoku-agent-line-henshin | 場面別のそのまま使える返信文 | 2027-01-01 |
-| kyufukin-jukyu-shikakushasho-itsu | 見本の項目の読み方、届かないときの連絡文 | |
+| kyufukin-jukyu-shikakushasho-itsu | 見本の項目の読み方、届かないときの連絡文 | 2027-01-02 |
 | kyufukin-furikomi-itsu | 申請日から入金までの日程表（種類別） | |
 | shitsugyou-teate-kyufukin-heiyou | 状況別の併用可否の早見表 | |
 | reskilling-hojokin-itsu-moraeru | 受講開始日から受け取りまでの日程例 | |
